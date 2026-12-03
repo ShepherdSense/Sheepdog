@@ -1,0 +1,20 @@
+name: Publish Sheepdog Dec 03
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move new edition into place
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git mv -f interactive-us-local-events-map-2026-12-03-morning.html index.html
+          git commit -m "Sheepdog Dec 3 morning edition: 497 pins"
+          git push
