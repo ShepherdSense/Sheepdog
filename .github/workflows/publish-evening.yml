@@ -1,0 +1,20 @@
+name: Publish Sheepdog evening edition
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish evening edition
+        run: |
+          git config user.name "ShepherdSense"
+          git config user.email "shepherdsense@users.noreply.github.com"
+          git mv -f interactive-us-local-events-map-2026-12-03-evening.html index.html
+          git commit -m "Sheepdog Dec 3 evening edition: 506 pins"
+          git push
