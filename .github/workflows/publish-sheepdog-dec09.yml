@@ -1,0 +1,10 @@
+name: Publish Sheepdog Dec 9 morning
+on: [workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  swap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: 'git config user.name "ShepherdSense" && git config user.email "shepherdsense@users.noreply.github.com" && git mv -f interactive-us-local-events-map-2026-12-09-morning.html index.html && git commit -m "Sheepdog December 9, 2026 morning edition: 619 pins" && git push'
