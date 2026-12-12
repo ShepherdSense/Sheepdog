@@ -1,0 +1,12 @@
+name: Publish Sheepdog Dec 12 morning
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Swap morning export to index.html
+        run: 'git mv -f interactive-us-local-events-map-2026-12-12-morning.html index.html && git config user.name "github-actions[bot]" && git config user.email "github-actions[bot]@users.noreply.github.com" && git commit -m "Sheepdog December 12, 2026 morning edition - 693 pins" && git push'
