@@ -407,7 +407,7 @@
   <div class="topbar-in">
     <span class="live-dot" aria-hidden="true"></span>
     <h1>SHEEPDOG</h1>
-    <span class="snap mono">SNAPSHOT · <b>Wed Dec 16, 2026 · Morning sweep (~06:30 EST)</b> · police blotters, NWS, USGS, NIFC, FEMA &amp; local news</span>
+    <span class="snap mono">SNAPSHOT · <b>Wed Dec 16, 2026 · Evening sweep (~18:30 EST)</b> · police blotters, NWS, USGS, NIFC, FEMA &amp; local news</span>
     <div class="top-actions">
       <button class="btn primary" id="btn-area" type="button">📍 Your area — find me</button>
       <button class="btn" id="btn-all" type="button">Show whole US</button>
@@ -502,7 +502,7 @@
       <div class="sweepcell"><b>Weather — every county, every state.</b> The National Weather Service issues alerts <b>by county and zone for all 50 states, DC, and the territories</b> — all 3,100+ counties and county-equivalents (Louisiana parishes, Alaska boroughs and census areas, independent cities). This page pulls the <b>complete national active-alerts feed</b>, not a state subset — an alert issued for any county in America is in the sweep the moment NWS publishes it.</div>
       <div class="sweepcell"><b>Earthquakes — every state.</b> The USGS feed is the <b>complete national catalog</b> (M2.5+, past day). Every quake USGS places in a US state or territory is eligible for a pin — nothing is filtered to a home region.</div>
       <div class="sweepcell"><b>Federal declarations — every state, county by county.</b> The FEMA check queries <b>all declarations nationwide</b> (emergency + major disaster, last 60 days). FEMA designates aid <b>by county</b>, and each declaration on this page names its designated counties.</div>
-      <div class="sweepcell"><b>Blotters, DOT &amp; news — an honest limit.</b> There is <b>no single public feed</b> that sweeps every county's police blotter, sheriff's log, and DOT board in real time — anyone claiming otherwise is overselling. The snapshot pins (1–816) are a <b>curated national sample</b> gathered from blotters, DOTs, wire services, and local news across the states shown — labeled as a snapshot, dated, and never presented as a live county-by-county sweep. The <b>live</b> county-level sweep is the NWS / USGS / FEMA layer above.</div>
+      <div class="sweepcell"><b>Blotters, DOT &amp; news — an honest limit.</b> There is <b>no single public feed</b> that sweeps every county's police blotter, sheriff's log, and DOT board in real time — anyone claiming otherwise is overselling. The snapshot pins (1–830) are a <b>curated national sample</b> gathered from blotters, DOTs, wire services, and local news across the states shown — labeled as a snapshot, dated, and never presented as a live county-by-county sweep. The <b>live</b> county-level sweep is the NWS / USGS / FEMA layer above.</div>
     </div></div></div>
     <div class="livegrid">
       <div class="livecell"><b>National Weather Service — active alerts</b><br><span id="live-nws-status">Loading the live feed…</span><br><span class="mono" id="live-nws-time"></span><br><a href="https://api.weather.gov/alerts/active" target="_blank" rel="noopener">api.weather.gov/alerts/active ↗</a></div>
@@ -515,7 +515,7 @@
 
   <section class="dangerlane" aria-label="Dangerous activity lane — shootings and fires">
     <h2>🚨 Dangerous activity — shootings &amp; structure fires</h2>
-    Also new this edition — 13 new pins (804–816): five Northeast airports FAA ground stops Tue evening, lifted overnight (804, Tier 1, RESOLVED); northern Maine Winter Storm Warning (805); NE Vermont Winter Storm Warning (806); Colorado high wind (807); Alaska Kodiak/Haines winter storm (808); Seattle Capitol Hill officer-involved shooting (809); SE Lincoln fatal house fire, separate from Pin 796 (810); South Fulton restaurant shooting (811); Cleveland two fatal West Side shootings, not announced linked (812); Cincinnati snow/ice interstate closures, transient (813); Zebulon town-wide outage largely restored (814); Bossier City boil advisory (815); Green Lake house fire (816). <b>Updates in place —</b> FL St. Johns major flooding ONGOING, Sanford forecast 9.0 ft (Pin 739, Tier 1); I-64 rockslide still closed indefinitely (Pin 793, Tier 1); Bloomington College Mall suspect ARRESTED, manhunt closed (Pin 721); Grant County WV evacuation LIFTED/CLOSED (Pin 792); Port of LA container removed, safety zone to Dec 20 (Pin 776); Naperville domestic update (Pin 790); Acton cause undetermined (Pin 791); SPC Marginal CLOSED, no severe areas Dec 16 (Pin 774); freeze second night NE FL/SE GA (Pin 777); Montana wind CLOSED (Pin 755); Wyoming wind/I-80 restrictions ONGOING (Pin 756); Geauga advisory to 1 p.m. (Pin 759); DE Flash Flood CLOSED (Pin 794); Marsh 2 55% contained (Pin 716); SR-67 Poway reopened/CLOSED (Pin 800); Harrison boil-water LIFTED/CLOSED (Pin 788); Boston Logan delay CLOSED (Pin 801). West Magic ID evacuation lifted per derivative reporting, primary source still unread — not pinned, not upgraded. FEMA: no new declaration Dec 15–16 found (search-supported, absence not proven). No active official evacuation order found overnight. <b>Status —</b> NO ongoing active-shooter situation found anywhere in the US in this sweep (search-limited absence, not proof). No official ZIP-level alert guidance beyond county/zone NWS products — stated plainly, not an all-clear; 816 pins total, 50 states.<p>Honest limit: there is <b>NO single nationwide live crime database</b>, so this lane runs on <b>sweeps</b>, not a 10-minute live trigger like quakes and weather. Only law-enforcement / fire-department statements or 2+ reputable news outlets are pinned — never scanner chatter or social rumors alone. Active-shooter pins are shown only while police say an incident is ongoing.</p>
+    Also new this edition — 14 new pins (817-830): Channelview plant fire shelter lifted hot-spot watch (817 Tier1); M5.7 Rat Islands no tsunami (818 Tier1); Northeast FAA wind delays (819 Tier1); Aleutians East blizzard (820); Marietta fatal shooting (821); Columbus child critical townhome fire (822); Cherokee ladder truck station fire (823); Charlotte standoff resolved (824); Topeka fatal fire (825); San Antonio officer-involved shooting (826); Mundelein fatal shooting (827); CO Hwy72 closed trestle strike (828); Columbus I-70 reopened (829); Chicago West Pullman fatal shooting (830). <b>Updates —</b> I-64 still closed EB maybe Fri (793 Tier1); FL St Johns major (739); Maine/Vermont snow raised (805/806); Colorado wind closing (807); Kodiak cancelled/Haines ongoing (808); Cincinnati/Zebulon CLOSED (813/814); Port LA stood down crew pending (776); Naperville suspect died (790). FEMA no new Dec16 declaration found (search-supported). No new evacuation order; Channelview shelter lifted. <b>Status —</b> NO ongoing active-shooter situation found (search-limited). No ZIP-level guidance beyond county/zone — not all-clear; 830 pins total, 50 states.<p>Honest limit: there is <b>NO single nationwide live crime database</b>, so this lane runs on <b>sweeps</b>, not a 10-minute live trigger like quakes and weather. Only law-enforcement / fire-department statements or 2+ reputable news outlets are pinned — never scanner chatter or social rumors alone. Active-shooter pins are shown only while police say an incident is ongoing.</p>
     <p><b>Two-tier pins:</b> the national map shows Tier 1 (biggest) events only. Tier 2 state/county events appear when you set your area (ZIP, GPS, or state pick) or zoom in — and they are always in the feed and in “Closest reports to you” once your area is set.</p>
   </section>
   <div class="grid2" style="margin-top:0;margin-bottom:14px">
@@ -523,7 +523,7 @@
       <details id="fresh-details">
         <summary class="boxsum">Source freshness — when each feed was actually retrieved</summary>
         <div style="margin-top:8px">
-<div class="freshrow"><span><b>Snapshot board</b> (pins 1–816) — police blotters, DOTs, NIFC, FEMA &amp; news</span><span class="when">Retrieved ~06:30 EST Dec 16 · Fixed snapshot — Wed Dec 16, 2026 · Morning sweep (~06:30 EST) · TOP ITEM: Northeast FAA ground stops lifted (Pin 804, Tier 1); I-64 rockslide closed (Pin 793, Tier 1); FL St. Johns major flooding (Pin 739, Tier 1); 13 new pins</span></div>
+<div class="freshrow"><span><b>Snapshot board</b> (pins 1–830) — police blotters, DOTs, NIFC, FEMA &amp; news</span><span class="when">Retrieved ~18:30 EST Dec 16 · Fixed snapshot — Wed Dec 16, 2026 · Evening sweep (~18:30 EST) · TOP ITEM: Channelview plant fire (Pin 817, Tier 1); I-64 rockslide closed (Pin 793, Tier 1); Northeast FAA wind delays (Pin 819, Tier 1); 14 new pins</span></div>
           <div class="freshrow"><span><b>National Weather Service</b> — active alerts (LIVE)</span><span class="when" id="fresh-nws">First check running…</span></div>
           <div class="freshrow"><span><b>USGS</b> — earthquakes M2.5+, past day (LIVE)</span><span class="when" id="fresh-usgs">First check running…</span></div>
           <div class="freshrow"><span><b>FEMA Open Data</b> — emergency &amp; disaster declarations (LIVE)</span><span class="when" id="fresh-fema">First check running…</span></div>
@@ -566,8 +566,9 @@
       <button class="chip" type="button" data-filter="infra" aria-pressed="false"><span class="cdot" style="background:var(--infra)"></span>Power &amp; utilities</button>
       <button class="chip" type="button" data-filter="fema" aria-pressed="false"><span class="cdot" style="background:var(--fema)"></span>Federal declarations (FEMA)</button>
     </div>
-    <p class="feed-note" id="feed-note">Showing <b>all 816 events</b> in the feed — <b>816 snapshot events (Dec 16)</b>. <b>Filters narrow the feed only — pins never disappear from the map.</b> One report can raise a flag; it never erases another. No pin near you means <b>no report in this snapshot</b>, not “all clear.”</p>
-  <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">Snapshot methodology — how this board was built</button><div class="explain-body hidden"><p class="feed-note mono" id="retrieval">SNAPSHOT — WED DEC 16, 2026 · MORNING SWEEP (~06:30 EST): 803 pins carried forward from the Dec 15 evening board (updated in place where noted) plus 13 new pins (Pins 804–816) — Northeast FAA ground stops lifted (804, Tier 1); Maine/Vermont winter storm (805/806); Colorado/Alaska wind-storm (807/808). Updates: FL St. Johns major (739); I-64 closed (793); Bloomington suspect ARRESTED (721); Grant Co evacuation LIFTED (792); SPC/DE flood/Montana/Harrison/Boston CLOSED. No ongoing active-shooter situation found. FEMA: no new declarations found. 816 pins total, 50 states.
+    <p class="feed-note" id="feed-note">Showing <b>all 830 events</b> in the feed — <b>830 snapshot events (Dec 16)</b>. <b>Filters narrow the feed only — pins never disappear from the map.</b> One report can raise a flag; it never erases another. No pin near you means <b>no report in this snapshot</b>, not “all clear.”</p>
+  <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">Snapshot methodology — how this board was built</button><div class="explain-body hidden"><p class="feed-note mono" id="retrieval">SNAPSHOT — WED DEC 16, 2026 · EVENING SWEEP (~18:30 EST): 816 pins carried forward plus 14 new pins (817-830) — Channelview fire (817 Tier1); Rat Islands M5.7 (818); Northeast FAA wind delays (819). Updates I-64/FL/Maine/Vermont. No ongoing active-shooter found. FEMA no new declaration found. 830 pins total, 50 states.
+Prior check — SNAPSHOT — WED DEC 16, 2026 · MORNING SWEEP (~06:30 EST): 803 pins carried forward from the Dec 15 evening board (updated in place where noted) plus 13 new pins (Pins 804–816) — Northeast FAA ground stops lifted (804, Tier 1); Maine/Vermont winter storm (805/806); Colorado/Alaska wind-storm (807/808). Updates: FL St. Johns major (739); I-64 closed (793); Bloomington suspect ARRESTED (721); Grant Co evacuation LIFTED (792); SPC/DE flood/Montana/Harrison/Boston CLOSED. No ongoing active-shooter situation found. FEMA: no new declarations found. 816 pins total, 50 states.
 Prior check — SNAPSHOT — TUE DEC 15, 2026 · EVENING SWEEP (~18:30 EST): 788 pins carried forward from the Dec 15 morning board (updated in place where noted) plus 15 new pins (Pins 789–803) — Charleston Ashley Crossing shooting (789, Tier 1); Acton ME fire (791, Tier 1); Grant County WV evacuation (792, Tier 1); I-64 rockslide (793, Tier 1); DE Flash Flood Warning (794, Tier 1). West Magic ID HELD, no primary sheriff source. Updates: FL Flood Watch CANCELLED/river major (739); Burke CLOSED (754); WA outages CLOSE (775); Marsh 2 40% (716). No ongoing active-shooter situation found. FEMA: no new declarations found. 803 pins total, 50 states.
 Prior check — SNAPSHOT — TUE DEC 15, 2026 · MORNING SWEEP (~06:30 EST): 773 pins carried forward from the Dec 14 evening board (updated in place where noted) plus 15 new pins (Pins 774–788) — SPC Marginal Risk South FL/Mid-Atlantic (774, Tier 1); WA outages restoring (775, Tier 1); Port of LA methyl bromide hazmat (776, Tier 1); freeze Gulf Coast/N Florida (777, Tier 1); Harrison NJ boil-water (788). Updates: FL flooding ONGOING (739); Watch 727/729 CLOSED (753); Keys/MCO/NYC CLOSE (760-762); Buda CLOSE (772); Geauga DOWNGRADE (759). No ongoing active-shooter situation found. FEMA: no new declarations found. 788 pins total, 50 states.
 Prior check — SNAPSHOT — MON DEC 14, 2026 · EVENING SWEEP (~18:30 EST): 752 pins carried forward from the Dec 14 morning board (updated in place where noted) plus 21 new pins (Pins 753–773) — Tornado Watch 727 FL (753, Tier 1, to 7 p.m. EST); WNC flooding/Burke voluntary evac (754, Tier 1); Montana wind (755, Tier 1); Wyoming wind (756, Tier 1); SE Alaska storm (757, Tier 1); Keys outage restoring (760, Tier 1); MCO GDP (761, Tier 1); JFK/EWR ground stops (762, Tier 1); Baton Rouge (763); Buda gas leak no lift found (772). Updates: Watch 726 EXPIRED (738); SW Missouri CANCELLED (741); Dominion restored (742); Marsh 2 30% (716); I-84 REOPENED (725); Liberty RESCINDED (715). No ongoing active-shooter situation found. FEMA: no new declarations. 773 pins total, 50 states.
@@ -659,7 +660,7 @@ Prior check — SNAPSHOT — FRI DEC 11, 2026 · MORNING SWEEP (~06:30 EST): 648
           </div>
         </div>
       </details>
-            <div class="tiernote"><b>How the two tiers work:</b> Zoomed out on the whole US, the map shows <b>Tier 1 — the biggest national events</b> only, so it stays uncluttered. Enter a ZIP, use GPS, pick a state, or zoom into an area and <b>Tier 2 — state &amp; county events for that area</b> appear on the map too. An area lookup reveals local pins in that state and within about 500 miles of it, so you may also see local pins from neighboring states. The feed below always lists <b>all 816 pins</b> with a Tier 1 / Tier 2 tag — nothing is hidden from the feed. <b>No official ZIP-level alerts found from official guidance in this sweep.</b></div>
+            <div class="tiernote"><b>How the two tiers work:</b> Zoomed out on the whole US, the map shows <b>Tier 1 — the biggest national events</b> only, so it stays uncluttered. Enter a ZIP, use GPS, pick a state, or zoom into an area and <b>Tier 2 — state &amp; county events for that area</b> appear on the map too. An area lookup reveals local pins in that state and within about 500 miles of it, so you may also see local pins from neighboring states. The feed below always lists <b>all 830 pins</b> with a Tier 1 / Tier 2 tag — nothing is hidden from the feed. <b>No official ZIP-level alerts found from official guidance in this sweep.</b></div>
       <div class="basemap-note hidden" id="basemap-note" role="status" aria-live="polite"></div>
       <div id="map" role="application" aria-label="Interactive map of local events across the United States"></div>
       <div class="pointpanel hidden" id="point-panel">
@@ -741,7 +742,7 @@ Prior check — SNAPSHOT — FRI DEC 11, 2026 · MORNING SWEEP (~06:30 EST): 648
       <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">Read the house rules — confidence &amp; claim strength explained</button><div class="explain-body hidden"><ul>
         <li><b>Official warnings win.</b> If the National Weather Service, your sheriff, or your city says move, shelter, or avoid an area — do that. This board never overrules them.</li>
         <li><b>Your area is wherever you are.</b> The board opens on the whole US and never assumes a home state. The Your area panel personalizes from your device's location (with your permission), a state you pick, or a ZIP you check — in any state. Your coordinates are never stored.</li>
-        <li><b>The live sweep is national and county-level; the snapshot is a sample.</b> Live NWS alerts cover every county in every state; live USGS and FEMA checks are nationwide. The 816 snapshot pins are a curated, dated sample from blotters, DOTs, and news — no honest page can claim a real-time sweep of every county blotter, and this one doesn't.</li>
+        <li><b>The live sweep is national and county-level; the snapshot is a sample.</b> Live NWS alerts cover every county in every state; live USGS and FEMA checks are nationwide. The 830 snapshot pins are a curated, dated sample from blotters, DOTs, and news — no honest page can claim a real-time sweep of every county blotter, and this one doesn't.</li>
         <li><b>Corroborate, never veto.</b> Every pin shows its confidence: <b>Verified</b> (official source in its own lane), <b>Corroborated</b> (2+ independent origins), or <b>Single-source</b> (one report — treat as a flag to check, not a fact). Ten outlets repeating one post still count as one origin.</li>
         <li><b>No pin ≠ all clear.</b> This is a snapshot of what blotters, wire services, and agencies had published by the morning sweep (~06:30 EST) on Dec 13 — 705 of them carried forward from the Dec 12 evening board, updated in place where each pin notes it.</li>
         <li><b>Two tiers.</b> Tier 1 pins are the biggest national events and show on the zoomed-out US map. Tier 2 pins are state/county events — hidden on the national map, revealed for your area by ZIP, GPS, state pick, or zoom-in, and always listed in the feed with a Tier tag.</li>
@@ -758,7 +759,7 @@ Prior check — SNAPSHOT — FRI DEC 11, 2026 · MORNING SWEEP (~06:30 EST): 648
       <h2>The national picture, Dec 11</h2>
 <p><b>St. Johns River — still at record flood.</b> NWS Melbourne flood warnings were reissued Fri Dec 11 about 10:44–10:52 a.m. EST until further notice. Astor 4.1 ft (major flood), DeLand 6.2 ft (several weeks to fall below major flood), above Lake Harney 11.7 ft; Cocoa was 17.08 ft at 3:15 a.m. EST Fri (provisional via Nivelmap mirror), still above flood stage (16.00 ft) and in major flood, declining very slowly. No evacuation order found. Crest was 18.77 ft ~1:30 a.m. Nov 21 (provisional, above the 1953 record 17.55 ft). Flood Warnings for all five St. Johns River points (Astor, DeLand, Sanford, Geneva, Cocoa) have expired, but the river remains in major flood. Point readings (Dec 2 statements, latest readable): DeLand 6.5 ft, forecast crest 6.6 ft late this week, above the former record crest; Sanford 9.2 ft (record exceeded, steady through Sat); Above Lake Harney (Geneva) 12.8 ft (record exceeded, very slow decline); Astor 4.3 ft (flood stage 2.3 ft), steady into the weekend, falling to ~4.1 ft mid-next week; SR-46 water-covered near Jungle/Prevatt Rds. DR-4956-FL was DECLARED Nov 24 (Individual Assistance for Brevard, Indian River, Martin, Okeechobee, Palm Beach and St. Lucie; debris removal and emergency protective measures also approved; FEMA press release Nov 24). DR-4957-FL was DECLARED Nov 26 — Florida's second request (Nov 17–20 flooding) APPROVED: Individual Assistance for Brevard and Broward counties ONLY; Public Assistance for Brevard, Broward, Flagler, Indian River, Orange, Putnam, Seminole and Volusia (incident begin Nov 16). Palm Bay Estates evacuations: mandatory evacuation for ~65 homes ordered Thu Nov 19; NOT verified whether the order is still in effect as of Dec 6 — last confirmation of 'still in effect' is Tue Nov 24; do not report it as current or lifted. Seminole County officials say flooding may not fully recede until Christmas. (Pin 23.)</p>
 <p><b>Severe weather — Thanksgiving nor'easter moved on; recovery continues; outages ~222 in PA; WSSC lift CONFIRMED.</b> The storm peaked Thu Nov 26 and has moved on. Power outages fell from ~935,000 at the Thu-evening peak to 671,178 Fri 6:09 a.m. CT, ~335,000–357,000 Fri evening, ~185,000–201,000 Sat morning (MassOutage 200,789 at 09:50 UTC; weatheralertsmap 185,286 at 2:28 a.m. EST), ~31,500 in PA at ~4:29 p.m. EST Sat, and ~12,373 in PA at ~4:38 a.m. EST Sun (Steagall tracker: PECO 3,308; PPL 7,193), and ~2,961 in PA at ~6:32 p.m. EST Sun (Steagall tracker), and ~4,834 in PA at ~6:27 a.m. EST Mon (Steagall tracker: FirstEnergy PA 2,901; PECO 1,100; PPL 830) — new wind-related outages overnight, and ~3,686 in PA at ~6:27 p.m. CST Mon (Steagall tracker: PPL 1,555; FirstEnergy 1,409; PECO 721; Duquesne Light 1) — DOWN from this morning, and ~1,907 in PA at ~6:32 p.m. EST Tue (Steagall tracker, 84 active outages) — DOWN from ~3,686 Mon evening, and ~1,745 in PA at ~6:30 a.m. EST Wed Dec 2 (Steagall tracker) — DOWN from ~1,907 Tue evening, and ~617 in PA at ~6:30 p.m. EST Wed Dec 2 (Steagall tracker) — DOWN from ~1,745 Wed morning, and ~135 in PA at ~6:30 a.m. EST Thu Dec 3 (Steagall tracker) — DOWN from ~617 Wed evening, and ~694 in PA at ~6:30 p.m. EST Thu Dec 3 (Steagall tracker) — UP from ~135 this morning, and ~238 in PA at ~6:30 a.m. EST Fri Dec 4 (Steagall tracker) — DOWN from ~694 Thu evening, and ~1,109 in PA at ~6:27 p.m. EST Fri Dec 4 (Steagall tracker, 47 active outages) — UP sharply from ~238 this morning, and ~688 in PA at ~6:30 a.m. EST Sat Dec 5 (Steagall tracker, 36 active outages) — DOWN from ~1,109 Fri evening, and ~562 in PA at ~6:32 p.m. EST Sat Dec 5 (Steagall tracker, 35 active outages) — DOWN from ~688 this morning, and ~231 in PA at ~6:27 a.m. EST Sun Dec 6 (Steagall tracker, 34 active outages) — DOWN from ~562 Sat evening, and ~2,224 in PA at ~6:32 p.m. EST Sun Dec 6 (Steagall tracker, 51 active outages) — UP sharply from ~231 this morning, and ~14,748 in PA at ~6:27 a.m. EST Mon Dec 7 (Steagall tracker, 243 active outages) — UP sharply from ~2,224 Sun evening, and ~26,703 in PA at ~6:28 p.m. EST Mon Dec 7 (Steagall tracker, 912 active outages) — UP sharply from ~14,748 this morning, and ~9,363 in PA at ~6:22 a.m. EST Tue Dec 8 (Steagall tracker, 430 active outages) — DOWN sharply from ~26,703 Mon evening; 48h peak 28,252, and ~1,839 in PA at ~6:35 p.m. EST Tue Dec 8 (Steagall tracker, 102 active outages) — DOWN sharply from ~9,363 this morning, and ~2,499 in PA at ~6:30 a.m. EST Wed Dec 9 (Steagall tracker, 43 active outages) — UP from ~1,839 Tue evening, and ~900 in PA at ~6:30 p.m. EST Wed Dec 9 (Steagall tracker, 48 active outages) — DOWN sharply from ~2,499 this morning, and ~488 in PA at ~6:30 a.m. EST Thu Dec 10 (Steagall tracker, 25 active outages) — DOWN sharply from ~900 Wed evening, and ~1,595 in PA at ~6:30 p.m. EST Thu Dec 10 (Steagall tracker, 24 active outages) — UP sharply from ~488 this morning. This morning PA outages were down sharply to ~222 customers across 10 active outages. Restoration: PPL says &gt;181,000 customers lost power since Thu; full restoration could run to Mon Nov 30 for some. WSSC Water LIFTED its Essential Water Use Only request at 8:30 a.m. Fri Nov 27 for all 1.9M customers in Montgomery and Prince George's counties, MD — CONFIRMED from WSSC's own final-update page — both filtration plants are producing safe drinking water and the system is operating normally. (The Philadelphia boil-water advisory is a SEPARATE item — Pin 420: ~18,000 accounts in upper West Philadelphia; LIFTED Sat morning Nov 28 after clean second-round tests — pin CLOSED.) New Jersey's statewide State of Emergency ran through Fri Nov 27. SPC Day 1 (Sun Dec 6, valid 061200Z–071200Z): ENHANCED RISK of severe thunderstorms across portions of the Southeast into the Ohio and Tennessee Valleys — several damaging wind gusts possible east of the lower Mississippi Valley into the Appalachians and Mid-Atlantic; a few tornadoes (one or two potentially strong) possible over the Tennessee Valley into the Southeast. The outbreak is over: SPC Dec 9 reports (reporting day closed 1159Z Dec 10; zero at the last read): ZERO tornado, ZERO hail, ZERO wind reports filed. SPC Dec 10 reports (reporting day still open): 0 tornado, 0 hail, 1 wind (Grover, NC — possible tornado, trees/power lines down); ONE Tornado Warning was active at the 18:30 read (Union County, NC) — expired by the evening build; ZERO Tornado Watches, ZERO Flash Flood Warnings at the 18:30 read. SPC Dec 8 reports (reporting day closed): ZERO tornado, ZERO hail, ZERO wind reports filed. SPC Dec 6 reports (final): 15 unique tornadoes (16 rows) — 3 late filings: brief EF0s near Pittsburg IL and Midway IL, and a confirmed EF0 at Canton MI (75 mph, 0.5 mi); hail final 6 reports; wind 152 rows. SPC Day 1 TODAY (Thu Dec 10): NO SEVERE THUNDERSTORM AREAS FORECAST — no severe threat anywhere in the CONUS. SPC Day 2 (Fri Dec 11): NO SEVERE THUNDERSTORM AREAS FORECAST — thunderstorms not expected anywhere in the CONUS. SPC storm reports for Dec 4 (now complete, 1200Z–1159Z): 11 tornado reports (8 MS — Clinton ×4 incl. the 1251 UTC report, Ratliff Ferry, Johns, Cross Roads, Polkville — + 2 GA, Saffold + Hentown — + 1 AL, Silverhill/Clay City, 11:42 UTC, pinned as 522), 0 hail, 0 wind. SPC Dec 5 reports (reporting day closed 1159Z Dec 6): 11 tornado (Snyder, TX filed; Randlett, OK and Shreveport, LA still NOT filed), 44 hail (largest 4.00 in at Ravia, OK), 24 wind. Tornadoes: Burkburnett, TX (5:03 p.m. CST; 10 homes severely damaged); Davis/Sulphur, OK (6:25 p.m.; 5 homes destroyed); Marlow, OK (6:33 p.m.; structural damage, semi overturned on US-81); Maysville/Wayne, OK (4:29 p.m.; captured on live broadcast); Roff/northwestern Ada, OK (7:12 p.m.; 1 home destroyed); Toltec Mounds, AR (9:52 p.m.; garage roof blown off, outbuilding destroyed); Siloam Springs, AR (~12:25 a.m. Dec 6; now rated EF3, 200+ buildings damaged/destroyed, 36 injured, no deaths — NWS Tulsa survey issued Sun evening: 135–145 mph, 5.4-mile path); Kamay, TX (5:39 p.m.) and Iowa Park, TX (5:50 p.m.), brief, no damage reported; Snyder, TX (3:08 p.m.; Scurry County EM dashcam video). No deaths reported anywhere in the outbreak as of the read. SPC Dec 6 reports (final): 15 unique tornadoes (16 rows), hail max 2.00 in (Patterson/Des Arc, Wayne Co MO), 152 wind reports (mostly trees/power lines down across GA/AL/TN/SC/KY/NC/OH/PA), wind max 64 mph (Lakefront New Orleans ASOS). Tornadoes: Birmingport, AL (1:15 p.m. CST; structure damage, likely tornado; Jefferson County tornado rated at least EF0); Legion Field/Birmingham, AL (1:49 p.m. CST; warehouse roof off Finley Blvd, TDS; now survey-confirmed EF0, 1.5 mi, 70 mph); Gordonville, AL (5:22 p.m. CST; TDS only, no damage reported; EF rating pending); plus 3 late filings: brief EF0s near Pittsburg, IL and Midway, IL, and a confirmed EF0 at Canton, MI (75 mph, 0.5 mi) — HELD, SPC-only, not pinned. SPC Dec 7 reports (reporting day closed): ZERO tornado, ZERO hail, ZERO wind reports filed. SPC Dec 3 storm reports (now complete): 1 tornado — Silverhill/Clay City, Baldwin Co AL, 11:42 UTC (5:42 a.m. CST). CORRECTION to the Dec 4 morning file: the morning sweep's 'ZERO tornado reports Dec 3' was correct at its 11:30 UTC read time, but the Silverhill tornado touched down at 11:42 UTC, twelve minutes later; it is pinned as 522, not a morning miss. Also 1 hail report (Harrison Co TX) and 7 wind reports on the Dec 3 page. A Tornado Warning ran 5:20–5:45 p.m. CST for south central Walton County, FL (Santa Rosa Beach; radar-indicated rotation, no touchdown or damage confirmed) — EXPIRED, past event; pin CLOSED Nov 30 (Pin 447). NHC Tropical Weather Outlook (Central Pacific, issued 8:00 p.m. HST Mon Nov 30): no tropical cyclone formation expected in the next 7 days; this is the last regularly scheduled outlook of the 2026 hurricane season — special outlooks only if conditions warrant. Flash Flood Warnings: 0 active at ~06:27 EST Fri; Flood Warnings: 11 in effect (Skokomish River at Potlatch, WA until Dec 11, 10:00 p.m. PST, minor; FL St. Johns basin five points, major flood until further notice; Cache River, AR; Big Black River at West, MS until Dec 12 noon CT; Maricopa, AZ dam-release warnings until Dec 12, 11:00 a.m. MST). Winter Storm Warning: 8 in the WA/OR Cascades until Dec 11, 10:00 p.m. PST; High Wind Warning: 6. The Coconino/Navajo, AZ warning (until Dec 9, 11:00 p.m. MST) is GONE from the feed — treat as expired. The St. Johns River gauges in FL remain in major flood. The George/Greene County and Wolf River flood warnings in Mississippi are NO LONGER LISTED (expired or cancelled). NWS filtered morning read: ZERO Tornado Warnings, ZERO Flash Flood Warnings, ZERO Severe Thunderstorm Warnings, ZERO Tsunami/Hurricane Warnings. Flood Warnings: 11. Winter Storm Warning: 8; High Wind Warning: 6. Records (unchanged): Cape May, NJ broke its all-time record high-water mark; Norfolk, VA (Sewell's Point) measured its highest storm tide since Hurricane Isabel in Sep 2003; Wachapreague, VA topped its 2006 record by 1.5+ ft; Duck, NC tidal gauge set a preliminary all-time record. Macy's Thanksgiving Day Parade RAN Sat Nov 28, 8:30 a.m. ET — postponed from Thu, first time in its 100-year history; no incidents in sources read. (Pin 305.)</p>
-<p><b>Also new this edition — 13 new pins (804–816):</b> 13 new pins (804–816): five Northeast airports FAA ground stops Tue evening, lifted overnight (804, Tier 1, RESOLVED); northern Maine Winter Storm Warning (805); NE Vermont Winter Storm Warning (806); Colorado high wind (807); Alaska Kodiak/Haines winter storm (808); Seattle Capitol Hill officer-involved shooting (809); SE Lincoln fatal house fire, separate from Pin 796 (810); South Fulton restaurant shooting (811); Cleveland two fatal West Side shootings, not announced linked (812); Cincinnati snow/ice interstate closures, transient (813); Zebulon town-wide outage largely restored (814); Bossier City boil advisory (815); Green Lake house fire (816). <b>Updates in place —</b> FL St. Johns major flooding ONGOING, Sanford forecast 9.0 ft (Pin 739, Tier 1); I-64 rockslide still closed indefinitely (Pin 793, Tier 1); Bloomington College Mall suspect ARRESTED, manhunt closed (Pin 721); Grant County WV evacuation LIFTED/CLOSED (Pin 792); Port of LA container removed, safety zone to Dec 20 (Pin 776); Naperville domestic update (Pin 790); Acton cause undetermined (Pin 791); SPC Marginal CLOSED, no severe areas Dec 16 (Pin 774); freeze second night NE FL/SE GA (Pin 777); Montana wind CLOSED (Pin 755); Wyoming wind/I-80 restrictions ONGOING (Pin 756); Geauga advisory to 1 p.m. (Pin 759); DE Flash Flood CLOSED (Pin 794); Marsh 2 55% contained (Pin 716); SR-67 Poway reopened/CLOSED (Pin 800); Harrison boil-water LIFTED/CLOSED (Pin 788); Boston Logan delay CLOSED (Pin 801). West Magic ID evacuation lifted per derivative reporting, primary source still unread — not pinned, not upgraded. FEMA: no new declaration Dec 15–16 found (search-supported, absence not proven). No active official evacuation order found overnight. <b>Status —</b> NO ongoing active-shooter situation found anywhere in the US in this sweep (search-limited absence, not proof). No official ZIP-level alert guidance beyond county/zone NWS products — stated plainly, not an all-clear; 816 pins total, 50 states.</p>
+<p><b>Also new this edition — 14 new pins (817-830): Channelview plant fire shelter lifted hot-spot watch (817 Tier1); M5.7 Rat Islands no tsunami (818 Tier1); Northeast FAA wind delays (819 Tier1); Aleutians East blizzard (820); Marietta fatal shooting (821); Columbus child critical townhome fire (822); Cherokee ladder truck station fire (823); Charlotte standoff resolved (824); Topeka fatal fire (825); San Antonio officer-involved shooting (826); Mundelein fatal shooting (827); CO Hwy72 closed trestle strike (828); Columbus I-70 reopened (829); Chicago West Pullman fatal shooting (830). <b>Updates —</b> I-64 still closed EB maybe Fri (793 Tier1); FL St Johns major (739); Maine/Vermont snow raised (805/806); Colorado wind closing (807); Kodiak cancelled/Haines ongoing (808); Cincinnati/Zebulon CLOSED (813/814); Port LA stood down crew pending (776); Naperville suspect died (790). FEMA no new Dec16 declaration found (search-supported). No new evacuation order; Channelview shelter lifted. <b>Status —</b> NO ongoing active-shooter situation found (search-limited). No ZIP-level guidance beyond county/zone — not all-clear; 830 pins total, 50 states.</p>
 <p><b>Fire — Dugger, AL 567 ac / 90% contained; Little Ridge, VA 1,507 ac / 100% contained; Apperson fire, OK 311 ac / 50% (Dec 1 IMSR); White Oak Flat 100% CONTAINED, closure lifted; Bee Haven + Wild River off the large-uncontained list but still active.</b> Little Ridge (Highland Co., VA): 1,507 acres, 100% contained (WFIGS feed, Dec 6, 07:30 UTC) — 12 miles SW of Monterey, VA; no longer in the Dec 5 IMSR incident table (routine reporting ended). Dugger Fire (Cleburne Co., AL): 567 acres, 90% contained (WFIGS feed, Dec 6; was 87% in the Dec 4 assessment); 5 miles SE of Piedmont, AL; threatened residences and trail closures; staffing down to 37 personnel. White Oak Flat (Alleghany Co., VA): 2,237 acres, 100% contained (NIFC feed, since Nov 27; final report Dec 1); the Forest Service closure order has been lifted. The Dec 1 IMSR figure (~1,000 ac, est. containment Dec 5) is superseded. Bee Haven (2), FL: 2,060 acres, 90% contained (Nov 26 data) — still listed active Nov 27, 4:43 p.m.; off the NIFC large-uncontained list but still active, NOT contained. Wild River, NH: 821 acres, 75% contained (Nov 24 data) — “winding down,” no measurable growth in 24h, 7 personnel; Wild River Road closure still in effect; off the NIFC large-uncontained list but still active, NOT contained. Nationally: NIFC National Fire News (read Dec 5) — Hagen Fire, OR, 61,380 acres, the largest active fire nationally; page still not directly readable (JS-rendered); NW FireWatch's latest IMSR article is still the Dec 2 piece (Dec 1 figures); 373 firefighters/support personnel assigned nationwide (Nov 27 figures); large fires named are Dugger (AL) and Little Ridge (VA) — White Oak Flat is now 100% contained. Apperson, OK (Osage Agency/BIA, 2 mi W of Burbank) — 311 ac, 50% contained (Dec 1 IMSR). Berry Farm West, TX (167 ac) is 100% contained; National Preparedness Level 1. YTD: 70,751 fires, 9,505,092 acres (Nov 27 report — not re-read this sweep). SPC Day 1 + Day 2 Fire Weather Outlooks: NO CRITICAL AREAS — fire-weather concerns low across CONUS. Hagen Fire, OR (61,380 acres) is NOT pinned — not verified as new; noted here only. (Pins 2, 7, 256, 272, 361.)</p>
 <p><b>FEMA —</b> Open API VERIFIED this morning via v2 (v1 still returns 404); filtered query for declarations dated Dec 3–11 returned count 0. CORRECTION: nine declarations are dated Dec 1, 2026 — DR-4958-KS (severe storms/straight-line winds), DR-4959-WA (wildfires — pinned as Pin 506), DR-4960-SD (severe storm/straight-line winds), DR-4961-WA (wildfires, tribal), DR-4962-WA (wildfires, tribal), DR-4963-AL (Hurricane Isaias, incident period Oct 7–12; Public Assistance for 23 Alabama counties — Baldwin, Barbour, Butler, Choctaw, Clarke, Coffee, Conecuh, Covington, Crenshaw, Dale, Dallas, Escambia, Geneva, Henry, Houston, Lowndes, Marengo, Monroe, Perry, Pike, Sumter, Washington and Wilcox; Individual Assistance and Hazard Mitigation funding remain under review), DR-4964-NM (severe storms/flooding associated with Hurricane Polo), DR-4965-KS (severe storms, straight-line winds, tornadoes, flooding), DR-4966-CO (severe storms, flooding, landslides, mudslides). The Dec 3 morning edition's 'no new declarations Dec 1–Dec 3' was based on a top-5-by-date query that returned only DR-4963 rows. DR-4967-NJ was declared Dec 2 (severe storms Sep 25–27; Atlantic, Cape May, Monmouth). No declarations dated Dec 3, 4, 5, 6, 7, 8, 9, 10 or 11. DR-4957-FL was DECLARED Nov 26 (severe storms and flooding, incident begin Nov 16; Individual Assistance for Brevard and Broward counties ONLY; Public Assistance for Brevard, Broward, Flagler, Indian River, Orange, Putnam, Seminole and Volusia — Florida's second flooding request, APPROVED). DR-4956-FL DECLARED Nov 24 (Individual Assistance for Brevard, Indian River, Martin, Okeechobee, Palm Beach and St. Lucie; debris removal + emergency protective measures also approved; FEMA press release Nov 24). A Dec 3 story about '$100M FEMA flood aid for Florida' re-announces the Nov 24 (DR-4956-FL) and Nov 26 (DR-4957-FL) declarations — not a new declaration. President Trump held a signing event at Mar-a-Lago on Thu Nov 26 expediting ~$100M in FEMA funding — the DR-4956 declaration itself was approved Nov 24; do NOT report Nov 26 as the DR-4956 declaration date. EM-3661-IA emergency declaration covers the Middletown, IA detonation (lead-azide response; all-clear confirmed evening Nov 25). (Pins 23, 233, 491, 506.)</p>
 <p><b>TFRs —</b> notable Dec 11 evening: Doral, FL G20 restrictions Dec 13–14 (NORAD/FAA; some news windows differ — use the NOTAM); Palm Beach VIP TFR Sat Dec 12–Jan 3, 2027 (end date WIDELY REPORTED); Aiken, SC hazard TFR 6/2595 Dec 11–13, cause not stated and not speculated on; Lisbon, ND incident TFR 6/2525 still in effect to Dec 12, 7:00 p.m. CT, incident still unidentified and held. (Pin 362.)</p>
@@ -806,7 +807,7 @@ Prior check — SNAPSHOT — FRI DEC 11, 2026 · MORNING SWEEP (~06:30 EST): 648
   </section>
 
   <footer>
-    <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">About this snapshot — full notes</button><div class="explain-body hidden"><p style="margin:0">Snapshot built Wednesday, December 16, 2026 — morning sweep (~06:30 EST) — from the public sources above: 803 pins carried forward from the Dec 15 evening board (updated in place where noted) plus 13 new pins (Pins 804–816) — 816 pins total. The snapshot pins (1–816) do not change; the LIVE layer refreshes itself in your browser every 10 minutes from the NWS and USGS feeds, with the retrieval time shown on each live pin and in the live panel. The live sweep covers all 50 states and every county through those national feeds; the snapshot is a curated national sample gathered from blotters, DOTs, wire services, and local news across the states. Your-area personalization uses your device location only in your browser for the current session — it is never stored or sent anywhere except the public place-name lookups named in Sources. This page is not an emergency service — for anything urgent, use 911, weather.gov, and your local emergency management. Event locations are city/county-level except USGS epicenters. Allegations in police items are charges or reports, not findings — everyone named is presumed innocent unless a court says otherwise.</p></div></div>
+    <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">About this snapshot — full notes</button><div class="explain-body hidden"><p style="margin:0">Snapshot built Wednesday, December 16, 2026 — evening sweep (~18:30 EST) — from the public sources above: 816 pins carried forward from the Dec 16 morning board (updated in place where noted) plus 14 new pins (Pins 817–830) — 830 pins total. The snapshot pins (1–830) do not change; the LIVE layer refreshes itself in your browser every 10 minutes from the NWS and USGS feeds, with the retrieval time shown on each live pin and in the live panel. The live sweep covers all 50 states and every county through those national feeds; the snapshot is a curated national sample gathered from blotters, DOTs, wire services, and local news across the states. Your-area personalization uses your device location only in your browser for the current session — it is never stored or sent anywhere except the public place-name lookups named in Sources. This page is not an emergency service — for anything urgent, use 911, weather.gov, and your local emergency management. Event locations are city/county-level except USGS epicenters. Allegations in police items are charges or reports, not findings — everyone named is presumed innocent unless a court says otherwise.</p></div></div>
   </footer>
 </div>
 
@@ -15744,11 +15745,11 @@ var EVENTS = [
   "loc": "Westbound Carlin Tunnel, I-80 mile marker 286, Carlin/Elko, NV",
   "lat": 40.73,
   "lng": -116.1,
-  "time": "Fri Dec 11, 2026, about 10:47 a.m. PST; still burning Fri evening, projected 24-48 hours \u00b7 update Dec 12, 2026 (evening) \u00b7 update Dec 13, 2026 (morning) \u00b7 update Dec 13, 2026 (evening) \u00b7 update Dec 14, 2026 (morning) \u00b7 update Dec 14, 2026 (evening) \u00b7 update Dec 15, 2026 (morning) \u00b7 update Dec 15, 2026 (evening) \u00b7 update Dec 16, 2026 (morning)",
-  "src": "Nevada Department of Transportation Dec 11 \u00b7 Gephardt Daily Dec 12 (Elko County Fire Protection District) \u00b7 Nevada 511/NDOT via DeepArrival Dec 12 \u00b7 Gephardt Daily Dec 12 \u00b7 Nevada DOT Dec 12 (official) \u00b7 The Second Headline Dec 12 \u00b7 Battle Mountain Bugle Dec 13 \u00b7 Nevada Governor Dec 12 \u00b7 Second Headline/GRX/FireRescue1 Dec 13 \u00b7 NDOT via Truckers News Dec 14 \u00b7 Nevada DOT Dec 12 \u00b7 Second Headline Dec 14 \u00b7 Second Headline Dec 15 \u00b7 Nevada DOT Dec 12 \u00b7 Second Headline Dec 15",
+  "time": "Fri Dec 11, 2026, about 10:47 a.m. PST; still burning Fri evening, projected 24-48 hours \u00b7 update Dec 12, 2026 (evening) \u00b7 update Dec 13, 2026 (morning) \u00b7 update Dec 13, 2026 (evening) \u00b7 update Dec 14, 2026 (morning) \u00b7 update Dec 14, 2026 (evening) \u00b7 update Dec 15, 2026 (morning) \u00b7 update Dec 15, 2026 (evening) \u00b7 update Dec 16, 2026 (morning) \u00b7 update Dec 16, 2026 (evening)",
+  "src": "Nevada Department of Transportation Dec 11 \u00b7 Gephardt Daily Dec 12 (Elko County Fire Protection District) \u00b7 Nevada 511/NDOT via DeepArrival Dec 12 \u00b7 Gephardt Daily Dec 12 \u00b7 Nevada DOT Dec 12 (official) \u00b7 The Second Headline Dec 12 \u00b7 Battle Mountain Bugle Dec 13 \u00b7 Nevada Governor Dec 12 \u00b7 Second Headline/GRX/FireRescue1 Dec 13 \u00b7 NDOT via Truckers News Dec 14 \u00b7 Nevada DOT Dec 12 \u00b7 Second Headline Dec 14 \u00b7 Second Headline Dec 15 \u00b7 Nevada DOT Dec 12 \u00b7 Second Headline Dec 15 \u00b7 NDOT Dec16",
   "url": "https://www.dot.nv.gov/Home/Components/News/News/8787/16",
-  "sum": "Update Dec 16, 2026 (morning): ONGOING: westbound bore still closed, Carlin Canyon bypass 35 mph, no reopening date; eastbound open since Dec 12. Update Dec 15, 2026 (evening): ONGOING Dec 15 evening: westbound bore closed, canyon detour, no reopening date; HOS waiver rescinded Dec 14. Update Dec 15, 2026 (morning): ONGOING Dec 15: westbound bore still closed, Carlin Canyon detour speeds to 35 mph, NO reopening date; eastbound open. Update Dec 14, 2026 (evening): ONGOING, no change: eastbound open through tunnel, westbound bore closed, Carlin Canyon detour to 35 mph, NO reopening estimate. Update Dec 14, 2026 (morning): ONGOING: both directions reopened Sat evening Dec 12 (eastbound via tunnel, westbound via ~3-mile Carlin Canyon detour, speeds to 35 mph); westbound bore still closed Sun, NO reopening date. Gov. Lombardo Dec 12 emergency declaration (45 days); Carlin shelter closed Sun 9 a.m. PST. Update Dec 13, 2026 (evening): No Sunday change: eastbound through tunnel, westbound Carlin Canyon detour until further notice, no reopen date. Update Dec 13, 2026 (morning): PARTIALLY REOPENED Sat evening: NDOT Dec 12, 5:40 p.m. PT \u2014 eastbound I-80 reopened both lanes through its tunnel (inspectors found no major structural damage); westbound detoured through adjacent Carlin Canyon (speeds as low as 35 mph) for an undetermined time while crews assess damage, clear debris and plan repairs. Westbound bore still shut, no reopening date; no source read says the fire is formally declared out \u2014 do not state either. Gov. Lombardo state emergency declaration (45 days) and Elko County local emergency remain; nine hospitalized released. Update Dec 12, 2026 (evening): STILL ONGOING: I-80 closed both directions Carlin-Elko as of early Sat Dec 12 per Nevada 511/NDOT reporting; no reopening time; NDOT inspection after fire-out; 9 minor injuries released, no deaths reported. No Sat-evening update confirming fire status found \u2014 Friday 24-48 hour projection is not a Saturday confirmation; do not state the fire is out. 14-vehicle crash (5 semis including propane and fuel trucks, 1 U-Haul, 8 passenger vehicles) set the westbound tunnel ablaze with explosions heard inside; 9 people treated for minor injuries and released, no deaths reported, portions of tunnel structurally compromised/partially collapsed. I-80 closed both directions Carlin-Elko, tunnel bypass closed to general traffic, no reopening estimate; engineering assessment pending fire-out. Official NDOT detour: U.S. 93 south from Wells to Ely, then U.S. 50 west to State Route 278 toward Carlin or State Route 305 toward Battle Mountain. Avoid unmaintained shortcuts. ONGOING.",
-  "changed": "UPDATE Dec 16 morning: ONGOING: westbound bore still closed, Carlin Canyon bypass 35 mph, no reopening date; eastbound open since Dec 12. UPDATE Dec 15 evening: ONGOING Dec 15 evening: westbound bore closed, canyon detour, no reopening date; HOS waiver rescinded Dec 14. UPDATE Dec 15 morning: ONGOING Dec 15: westbound bore still closed, Carlin Canyon detour speeds to 35 mph, NO reopening date; eastbound open. UPDATE Dec 14 evening: ONGOING, no change: eastbound open through tunnel, westbound bore closed, Carlin Canyon detour to 35 mph, NO reopening estimate. UPDATE Dec 14 morning: ONGOING: both directions reopened Sat evening Dec 12 (eastbound via tunnel, westbound via ~3-mile Carlin Canyon detour, speeds to 35 mph); westbound bore still closed Sun, NO reopening date. Gov. Lombardo Dec 12 emergency declaration (45 days); Carlin shelter closed Sun 9 a.m. PST. UPDATE Dec 13 evening: No Sunday change: eastbound through tunnel, westbound Carlin Canyon detour until further notice, no reopen date. UPDATE Dec 13 morning: PARTIALLY REOPENED Sat evening: NDOT Dec 12, 5:40 p.m. PT \u2014 eastbound I-80 reopened both lanes through its tunnel (inspectors found no major structural damage); westbound detoured through adjacent Carlin Canyon (speeds as low as 35 mph) for an undetermined time while crews assess damage, clear debris and plan repairs. Westbound bore still shut, no reopening date; no source read says the fire is formally declared out \u2014 do not state either. Gov. Lombardo state emergency declaration (45 days) and Elko County local emergency remain; nine hospitalized released. UPDATE Dec 12 evening: STILL ONGOING: I-80 closed both directions Carlin-Elko as of early Sat Dec 12 per Nevada 511/NDOT reporting; no reopening time; NDOT inspection after fire-out; 9 minor injuries released, no deaths reported. No Sat-evening update confirming fire status found \u2014 Friday 24-48 hour projection is not a Saturday confirmation; do not state the fire is out. New pin in the Dec 12 morning sweep. (Sweep item 728.) Tier 1 \u2014 NDOT official plus county fire statement.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE ONGOING: WB bore closed, bypass 35mph, no reopening estimate. Update Dec 16, 2026 (morning): ONGOING: westbound bore still closed, Carlin Canyon bypass 35 mph, no reopening date; eastbound open since Dec 12. Update Dec 15, 2026 (evening): ONGOING Dec 15 evening: westbound bore closed, canyon detour, no reopening date; HOS waiver rescinded Dec 14. Update Dec 15, 2026 (morning): ONGOING Dec 15: westbound bore still closed, Carlin Canyon detour speeds to 35 mph, NO reopening date; eastbound open. Update Dec 14, 2026 (evening): ONGOING, no change: eastbound open through tunnel, westbound bore closed, Carlin Canyon detour to 35 mph, NO reopening estimate. Update Dec 14, 2026 (morning): ONGOING: both directions reopened Sat evening Dec 12 (eastbound via tunnel, westbound via ~3-mile Carlin Canyon detour, speeds to 35 mph); westbound bore still closed Sun, NO reopening date. Gov. Lombardo Dec 12 emergency declaration (45 days); Carlin shelter closed Sun 9 a.m. PST. Update Dec 13, 2026 (evening): No Sunday change: eastbound through tunnel, westbound Carlin Canyon detour until further notice, no reopen date. Update Dec 13, 2026 (morning): PARTIALLY REOPENED Sat evening: NDOT Dec 12, 5:40 p.m. PT \u2014 eastbound I-80 reopened both lanes through its tunnel (inspectors found no major structural damage); westbound detoured through adjacent Carlin Canyon (speeds as low as 35 mph) for an undetermined time while crews assess damage, clear debris and plan repairs. Westbound bore still shut, no reopening date; no source read says the fire is formally declared out \u2014 do not state either. Gov. Lombardo state emergency declaration (45 days) and Elko County local emergency remain; nine hospitalized released. Update Dec 12, 2026 (evening): STILL ONGOING: I-80 closed both directions Carlin-Elko as of early Sat Dec 12 per Nevada 511/NDOT reporting; no reopening time; NDOT inspection after fire-out; 9 minor injuries released, no deaths reported. No Sat-evening update confirming fire status found \u2014 Friday 24-48 hour projection is not a Saturday confirmation; do not state the fire is out. 14-vehicle crash (5 semis including propane and fuel trucks, 1 U-Haul, 8 passenger vehicles) set the westbound tunnel ablaze with explosions heard inside; 9 people treated for minor injuries and released, no deaths reported, portions of tunnel structurally compromised/partially collapsed. I-80 closed both directions Carlin-Elko, tunnel bypass closed to general traffic, no reopening estimate; engineering assessment pending fire-out. Official NDOT detour: U.S. 93 south from Wells to Ely, then U.S. 50 west to State Route 278 toward Carlin or State Route 305 toward Battle Mountain. Avoid unmaintained shortcuts. ONGOING.",
+  "changed": "UPDATE Dec 16 evening: UPDATE ONGOING: WB bore closed, bypass 35mph, no reopening estimate. UPDATE Dec 16 morning: ONGOING: westbound bore still closed, Carlin Canyon bypass 35 mph, no reopening date; eastbound open since Dec 12. UPDATE Dec 15 evening: ONGOING Dec 15 evening: westbound bore closed, canyon detour, no reopening date; HOS waiver rescinded Dec 14. UPDATE Dec 15 morning: ONGOING Dec 15: westbound bore still closed, Carlin Canyon detour speeds to 35 mph, NO reopening date; eastbound open. UPDATE Dec 14 evening: ONGOING, no change: eastbound open through tunnel, westbound bore closed, Carlin Canyon detour to 35 mph, NO reopening estimate. UPDATE Dec 14 morning: ONGOING: both directions reopened Sat evening Dec 12 (eastbound via tunnel, westbound via ~3-mile Carlin Canyon detour, speeds to 35 mph); westbound bore still closed Sun, NO reopening date. Gov. Lombardo Dec 12 emergency declaration (45 days); Carlin shelter closed Sun 9 a.m. PST. UPDATE Dec 13 evening: No Sunday change: eastbound through tunnel, westbound Carlin Canyon detour until further notice, no reopen date. UPDATE Dec 13 morning: PARTIALLY REOPENED Sat evening: NDOT Dec 12, 5:40 p.m. PT \u2014 eastbound I-80 reopened both lanes through its tunnel (inspectors found no major structural damage); westbound detoured through adjacent Carlin Canyon (speeds as low as 35 mph) for an undetermined time while crews assess damage, clear debris and plan repairs. Westbound bore still shut, no reopening date; no source read says the fire is formally declared out \u2014 do not state either. Gov. Lombardo state emergency declaration (45 days) and Elko County local emergency remain; nine hospitalized released. UPDATE Dec 12 evening: STILL ONGOING: I-80 closed both directions Carlin-Elko as of early Sat Dec 12 per Nevada 511/NDOT reporting; no reopening time; NDOT inspection after fire-out; 9 minor injuries released, no deaths reported. No Sat-evening update confirming fire status found \u2014 Friday 24-48 hour projection is not a Saturday confirmation; do not state the fire is out. New pin in the Dec 12 morning sweep. (Sweep item 728.) Tier 1 \u2014 NDOT official plus county fire statement.",
   "action": "Follow NDOT and Nevada Highway Patrol; use the official detour.",
   "prec": "I-80 MM286 tunnel (area-level)"
 },
@@ -16558,11 +16559,11 @@ var EVENTS = [
   "loc": "About 17 mi north of Yuma, west of Yuma Proving Ground, south of Imperial Dam Road, AZ",
   "lat": 32.85,
   "lng": -114.45,
-  "time": "Reported Fri Dec 11, 2026 about 2:18 a.m. MST; status checked Sat Dec 12 morning \u00b7 update Dec 13, 2026 (evening) \u00b7 update Dec 14, 2026 (morning) \u00b7 update Dec 14, 2026 (evening) \u00b7 update Dec 15, 2026 (morning) \u00b7 update Dec 15, 2026 (evening) \u00b7 update Dec 16, 2026 (morning)",
-  "src": "Yuma Informed Dec 12 citing NIFC incident 2026-AZCRD-001093/BLM \u00b7 NIFC IMSR Dec 12 \u00b7 NIFC/WFIGS feed Dec 13 \u00b7 NIFC sitrep Dec 13 \u00b7 NIFC Dec 14 \u00b7 NIFC WFIGS Dec 15 \u00b7 KYMA (BLM) Dec 15 \u00b7 NIFC Dec 15 \u00b7 NIFC Dec 15-16",
+  "time": "Reported Fri Dec 11, 2026 about 2:18 a.m. MST; status checked Sat Dec 12 morning \u00b7 update Dec 13, 2026 (evening) \u00b7 update Dec 14, 2026 (morning) \u00b7 update Dec 14, 2026 (evening) \u00b7 update Dec 15, 2026 (morning) \u00b7 update Dec 15, 2026 (evening) \u00b7 update Dec 16, 2026 (morning) \u00b7 update Dec 16, 2026 (evening)",
+  "src": "Yuma Informed Dec 12 citing NIFC incident 2026-AZCRD-001093/BLM \u00b7 NIFC IMSR Dec 12 \u00b7 NIFC/WFIGS feed Dec 13 \u00b7 NIFC sitrep Dec 13 \u00b7 NIFC Dec 14 \u00b7 NIFC WFIGS Dec 15 \u00b7 KYMA (BLM) Dec 15 \u00b7 NIFC Dec 15 \u00b7 NIFC Dec 15-16 \u00b7 NICC Dec16",
   "url": "https://yumainformed.com/articles/marsh-2-fire-mittry-lake-december-2026",
-  "sum": "Update Dec 16, 2026 (morning): UPDATE 55% contained: 908 acres, minimal smoldering, Laguna Dam Rd closed, no evacuations, est. containment Dec 20. Update Dec 15, 2026 (evening): UPDATE 40% contained: >900 acres, lines holding, no evacuations; NIFC morning report lagged at 908 ac/30%. Update Dec 15, 2026 (morning): No change Dec 15: 908 acres, 30% contained, no evacuation orders, Laguna Dam Road closed/restricted. Update Dec 14, 2026 (evening): 908 acres, containment 25% -> 30%, 50 personnel, minimal creeping (NIFC Dec 14 21:50 UTC); Laguna Dam Rd closures still in effect. Update Dec 14, 2026 (morning): 908 acres, 25% contained, 50 personnel, minimal behavior (Dec 13 23:15 UTC). Laguna Dam Road closed; campers urged ready to leave \u2014 NO formal evacuation order. Update Dec 13, 2026 (evening): ONGOING, no material change: 900 acres, feed-listed 0% contained Dec 13, 40 personnel, Laguna Dam Rd closed, no evacuation orders found Sun. Estimated 900 acres of river marsh by Fri evening, partly from intentional burnout operations; BLM managing, north/west lines holding Fri, moving mainly south. Mittry Lake campers told stay alert/be ready \u2014 no mandatory evacuation order seen. No containment percentage in federal record Sat morning \u2014 blank is not zero. Cause under investigation.",
-  "changed": "UPDATE Dec 16 morning: UPDATE 55% contained: 908 acres, minimal smoldering, Laguna Dam Rd closed, no evacuations, est. containment Dec 20. UPDATE Dec 15 evening: UPDATE 40% contained: >900 acres, lines holding, no evacuations; NIFC morning report lagged at 908 ac/30%. UPDATE Dec 15 morning: No change Dec 15: 908 acres, 30% contained, no evacuation orders, Laguna Dam Road closed/restricted. UPDATE Dec 14 evening: 908 acres, containment 25% -> 30%, 50 personnel, minimal creeping (NIFC Dec 14 21:50 UTC); Laguna Dam Rd closures still in effect. UPDATE Dec 14 morning: 908 acres, 25% contained, 50 personnel, minimal behavior (Dec 13 23:15 UTC). Laguna Dam Road closed; campers urged ready to leave \u2014 NO formal evacuation order. UPDATE Dec 13 evening: ONGOING, no material change: 900 acres, feed-listed 0% contained Dec 13, 40 personnel, Laguna Dam Rd closed, no evacuation orders found Sun. New pin in the Dec 13 morning sweep. (Sweep item 766.) Tier 2.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE no change: 908ac 55% contained, est Dec20, Laguna Dam Rd closed, no evacuations. Update Dec 16, 2026 (morning): UPDATE 55% contained: 908 acres, minimal smoldering, Laguna Dam Rd closed, no evacuations, est. containment Dec 20. Update Dec 15, 2026 (evening): UPDATE 40% contained: >900 acres, lines holding, no evacuations; NIFC morning report lagged at 908 ac/30%. Update Dec 15, 2026 (morning): No change Dec 15: 908 acres, 30% contained, no evacuation orders, Laguna Dam Road closed/restricted. Update Dec 14, 2026 (evening): 908 acres, containment 25% -> 30%, 50 personnel, minimal creeping (NIFC Dec 14 21:50 UTC); Laguna Dam Rd closures still in effect. Update Dec 14, 2026 (morning): 908 acres, 25% contained, 50 personnel, minimal behavior (Dec 13 23:15 UTC). Laguna Dam Road closed; campers urged ready to leave \u2014 NO formal evacuation order. Update Dec 13, 2026 (evening): ONGOING, no material change: 900 acres, feed-listed 0% contained Dec 13, 40 personnel, Laguna Dam Rd closed, no evacuation orders found Sun. Estimated 900 acres of river marsh by Fri evening, partly from intentional burnout operations; BLM managing, north/west lines holding Fri, moving mainly south. Mittry Lake campers told stay alert/be ready \u2014 no mandatory evacuation order seen. No containment percentage in federal record Sat morning \u2014 blank is not zero. Cause under investigation.",
+  "changed": "UPDATE Dec 16 evening: UPDATE no change: 908ac 55% contained, est Dec20, Laguna Dam Rd closed, no evacuations. UPDATE Dec 16 morning: UPDATE 55% contained: 908 acres, minimal smoldering, Laguna Dam Rd closed, no evacuations, est. containment Dec 20. UPDATE Dec 15 evening: UPDATE 40% contained: >900 acres, lines holding, no evacuations; NIFC morning report lagged at 908 ac/30%. UPDATE Dec 15 morning: No change Dec 15: 908 acres, 30% contained, no evacuation orders, Laguna Dam Road closed/restricted. UPDATE Dec 14 evening: 908 acres, containment 25% -> 30%, 50 personnel, minimal creeping (NIFC Dec 14 21:50 UTC); Laguna Dam Rd closures still in effect. UPDATE Dec 14 morning: 908 acres, 25% contained, 50 personnel, minimal behavior (Dec 13 23:15 UTC). Laguna Dam Road closed; campers urged ready to leave \u2014 NO formal evacuation order. UPDATE Dec 13 evening: ONGOING, no material change: 900 acres, feed-listed 0% contained Dec 13, 40 personnel, Laguna Dam Rd closed, no evacuation orders found Sun. New pin in the Dec 13 morning sweep. (Sweep item 766.) Tier 2.",
   "action": "Follow BLM/Yuma County alerts.",
   "prec": "Mittry Lake (area-level)"
 },
@@ -17064,11 +17065,11 @@ var EVENTS = [
   "loc": "NE FL/SE GA, east-central FL (DeLand, Sanford, Orlando, Daytona), west-central FL (Tampa, Lakeland)",
   "lat": 29.01,
   "lng": -81.38,
-  "time": "Flood watches Dec 13-15, 2026; St. Johns at DeLand warning from 10:30 p.m. EST Dec 13 until further notice \u00b7 update Dec 14, 2026 (evening) \u00b7 update Dec 15, 2026 (morning) \u00b7 update Dec 15, 2026 (evening) \u00b7 update Dec 16, 2026 (morning)",
-  "src": "NWS Jacksonville/Melbourne Dec 13-14 \u00b7 Palm Beach Post Dec 14 \u00b7 NWS via Weather.com Dec 14 \u00b7 Florida Today Dec 15 \u00b7 NWS Melbourne Dec 15 \u00b7 TCPalm Dec 15 \u00b7 Florida Today Dec 15 \u00b7 NWS Melbourne Dec 15-16 \u00b7 0400 Report Dec 16",
+  "time": "Flood watches Dec 13-15, 2026; St. Johns at DeLand warning from 10:30 p.m. EST Dec 13 until further notice \u00b7 update Dec 14, 2026 (evening) \u00b7 update Dec 15, 2026 (morning) \u00b7 update Dec 15, 2026 (evening) \u00b7 update Dec 16, 2026 (morning) \u00b7 update Dec 16, 2026 (evening)",
+  "src": "NWS Jacksonville/Melbourne Dec 13-14 \u00b7 Palm Beach Post Dec 14 \u00b7 NWS via Weather.com Dec 14 \u00b7 Florida Today Dec 15 \u00b7 NWS Melbourne Dec 15 \u00b7 TCPalm Dec 15 \u00b7 Florida Today Dec 15 \u00b7 NWS Melbourne Dec 15-16 \u00b7 0400 Report Dec 16 \u00b7 NWS Melbourne Dec16",
   "url": "https://www.palmbeachpost.com/story/weather/2026/12/14/florida-in-for-waves-of-storms-as-el-nino-stoked-systems-hit-the-state/93217477007/",
-  "sum": "Update Dec 16, 2026 (morning): UPDATE ONGOING Tier 1: NWS Melbourne Flood Warning reissued Dec 15 11:57 p.m. EST until further notice; Sanford 8.7 ft late Tue, forecast 9.0 ft late week approaching record; Astor crest ~4.4 ft Wed afternoon (major 4.0 ft); SR-46 covered above Lake Harney. No evacuation order found. Update Dec 15, 2026 (evening): UPDATE ONGOING Tier 1; Flood Watch CANCELLED 8:28 a.m. EST Dec 15 (did not run to 7 p.m.). River Flood Warnings remain, major flood: St. Johns near Astor 4.3 ft, DeLand major, Sanford/Lake Monroe forecast ~9.0 ft late week approaching record, Cocoa crest 17.1 ft Tue evening holding major through week. 48-hr rainfall max 14.21 in.; five school districts closed Dec 15. No evacuation order found. Update Dec 15, 2026 (morning): ONGOING Tue Dec 15: Flood Watch through 7 p.m. EST, 25 central FL counties; Flood Warning 22 counties; another 1-3 in., locally 4-6 east-central. St. Johns near Sanford forecast through major flood to ~9.0 ft late week approaching record, DeLand toward flood of record. Citrus/Hernando schools closed Dec 15. Update Dec 14, 2026 (evening): ONGOING Mon evening: River Flood Warning, Flood Watch until Tue 7 p.m. EST, Tornado Watch 727 until 7 p.m.; flash/coastal flood warnings Mon afternoon/evening. See Pin 753. Storm totals 3-6 in., locally 9-11 in. St. Johns near DeLand 6.0 ft Sun 9:30 p.m. EST (flood stage 4.0, major 5.3), declining very slowly; Sanford 8.4 ft, Lake Harney 11.5 ft major. St. Marys River forecast above flood stage Tue to 13.6 ft Wed. No evacuation order/route in sources read. Update to Pin 706.",
-  "changed": "UPDATE Dec 16 morning: UPDATE ONGOING Tier 1: NWS Melbourne Flood Warning reissued Dec 15 11:57 p.m. EST until further notice; Sanford 8.7 ft late Tue, forecast 9.0 ft late week approaching record; Astor crest ~4.4 ft Wed afternoon (major 4.0 ft); SR-46 covered above Lake Harney. No evacuation order found. UPDATE Dec 15 evening: UPDATE ONGOING Tier 1; Flood Watch CANCELLED 8:28 a.m. EST Dec 15 (did not run to 7 p.m.). River Flood Warnings remain, major flood: St. Johns near Astor 4.3 ft, DeLand major, Sanford/Lake Monroe forecast ~9.0 ft late week approaching record, Cocoa crest 17.1 ft Tue evening holding major through week. 48-hr rainfall max 14.21 in.; five school districts closed Dec 15. No evacuation order found. UPDATE Dec 15 morning: ONGOING Tue Dec 15: Flood Watch through 7 p.m. EST, 25 central FL counties; Flood Warning 22 counties; another 1-3 in., locally 4-6 east-central. St. Johns near Sanford forecast through major flood to ~9.0 ft late week approaching record, DeLand toward flood of record. Citrus/Hernando schools closed Dec 15. UPDATE Dec 14 evening: ONGOING Mon evening: River Flood Warning, Flood Watch until Tue 7 p.m. EST, Tornado Watch 727 until 7 p.m.; flash/coastal flood warnings Mon afternoon/evening. See Pin 753. New pin in the Dec 14 morning sweep. (Sweep item 789.) Tier 1 \u2014 ONGOING.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE ONGOING Tier1: warnings reissued Wed; Astor 4.4ft declining, Sanford 8.7ft forecast 9.0ft, no evacuation. Update Dec 16, 2026 (morning): UPDATE ONGOING Tier 1: NWS Melbourne Flood Warning reissued Dec 15 11:57 p.m. EST until further notice; Sanford 8.7 ft late Tue, forecast 9.0 ft late week approaching record; Astor crest ~4.4 ft Wed afternoon (major 4.0 ft); SR-46 covered above Lake Harney. No evacuation order found. Update Dec 15, 2026 (evening): UPDATE ONGOING Tier 1; Flood Watch CANCELLED 8:28 a.m. EST Dec 15 (did not run to 7 p.m.). River Flood Warnings remain, major flood: St. Johns near Astor 4.3 ft, DeLand major, Sanford/Lake Monroe forecast ~9.0 ft late week approaching record, Cocoa crest 17.1 ft Tue evening holding major through week. 48-hr rainfall max 14.21 in.; five school districts closed Dec 15. No evacuation order found. Update Dec 15, 2026 (morning): ONGOING Tue Dec 15: Flood Watch through 7 p.m. EST, 25 central FL counties; Flood Warning 22 counties; another 1-3 in., locally 4-6 east-central. St. Johns near Sanford forecast through major flood to ~9.0 ft late week approaching record, DeLand toward flood of record. Citrus/Hernando schools closed Dec 15. Update Dec 14, 2026 (evening): ONGOING Mon evening: River Flood Warning, Flood Watch until Tue 7 p.m. EST, Tornado Watch 727 until 7 p.m.; flash/coastal flood warnings Mon afternoon/evening. See Pin 753. Storm totals 3-6 in., locally 9-11 in. St. Johns near DeLand 6.0 ft Sun 9:30 p.m. EST (flood stage 4.0, major 5.3), declining very slowly; Sanford 8.4 ft, Lake Harney 11.5 ft major. St. Marys River forecast above flood stage Tue to 13.6 ft Wed. No evacuation order/route in sources read. Update to Pin 706.",
+  "changed": "UPDATE Dec 16 evening: UPDATE ONGOING Tier1: warnings reissued Wed; Astor 4.4ft declining, Sanford 8.7ft forecast 9.0ft, no evacuation. UPDATE Dec 16 morning: UPDATE ONGOING Tier 1: NWS Melbourne Flood Warning reissued Dec 15 11:57 p.m. EST until further notice; Sanford 8.7 ft late Tue, forecast 9.0 ft late week approaching record; Astor crest ~4.4 ft Wed afternoon (major 4.0 ft); SR-46 covered above Lake Harney. No evacuation order found. UPDATE Dec 15 evening: UPDATE ONGOING Tier 1; Flood Watch CANCELLED 8:28 a.m. EST Dec 15 (did not run to 7 p.m.). River Flood Warnings remain, major flood: St. Johns near Astor 4.3 ft, DeLand major, Sanford/Lake Monroe forecast ~9.0 ft late week approaching record, Cocoa crest 17.1 ft Tue evening holding major through week. 48-hr rainfall max 14.21 in.; five school districts closed Dec 15. No evacuation order found. UPDATE Dec 15 morning: ONGOING Tue Dec 15: Flood Watch through 7 p.m. EST, 25 central FL counties; Flood Warning 22 counties; another 1-3 in., locally 4-6 east-central. St. Johns near Sanford forecast through major flood to ~9.0 ft late week approaching record, DeLand toward flood of record. Citrus/Hernando schools closed Dec 15. UPDATE Dec 14 evening: ONGOING Mon evening: River Flood Warning, Flood Watch until Tue 7 p.m. EST, Tornado Watch 727 until 7 p.m.; flash/coastal flood warnings Mon afternoon/evening. See Pin 753. New pin in the Dec 14 morning sweep. (Sweep item 789.) Tier 1 \u2014 ONGOING.",
   "action": "Follow NWS; never drive through floodwater.",
   "prec": "Florida/SE Georgia (area-level)"
 },
@@ -17438,11 +17439,11 @@ var EVENTS = [
   "loc": "North Snowy Range Foothills, Laramie Range, I-80 Summit, Bordeaux/I-25, WY",
   "lat": 41.3,
   "lng": -105.6,
-  "time": "NWS Cheyenne, 11:00 p.m. MST Dec 14-5:00 p.m. MST Wed Dec 16, 2026 \u00b7 update Dec 15, 2026 (morning) \u00b7 update Dec 15, 2026 (evening) \u00b7 update Dec 16, 2026 (morning)",
-  "src": "NWS Cheyenne via ReadyAtlas Dec 14 \u00b7 AreaZine Dec 14 \u00b7 NWS Cheyenne Dec 15 \u00b7 NWS Cheyenne Dec 15 \u00b7 NWS Cheyenne Dec 16 \u00b7 WYDOT Dec 16",
+  "time": "NWS Cheyenne, 11:00 p.m. MST Dec 14-5:00 p.m. MST Wed Dec 16, 2026 \u00b7 update Dec 15, 2026 (morning) \u00b7 update Dec 15, 2026 (evening) \u00b7 update Dec 16, 2026 (morning) \u00b7 update Dec 16, 2026 (evening)",
+  "src": "NWS Cheyenne via ReadyAtlas Dec 14 \u00b7 AreaZine Dec 14 \u00b7 NWS Cheyenne Dec 15 \u00b7 NWS Cheyenne Dec 15 \u00b7 NWS Cheyenne Dec 16 \u00b7 WYDOT Dec 16 \u00b7 WYDOT Dec16",
   "url": "https://alerts.readyatlas.org/wyoming",
-  "sum": "Update Dec 16, 2026 (morning): UPDATE ONGOING: reissued Dec 16 12:48 a.m. MST to 5 p.m. MST today, I-80 summit gusts to 65 mph; WYDOT high-profile restrictions Rawlins-Cheyenne. Update Dec 15, 2026 (evening): UPDATE ONGOING Wed: reissued 11:35 a.m. MST Dec 15, I-80 Summit gusts to 70 mph official, to 5 p.m. MST Dec 16. Update Dec 15, 2026 (morning): EXTENDED to 5 p.m. MST Wed Dec 16, gusts 65 mph (70 mph I-80 summit secondary); hazardous for high-profile vehicles. West winds 30-45 mph, gusts to 65 mph; mainly interstate transportation hazard.",
-  "changed": "UPDATE Dec 16 morning: UPDATE ONGOING: reissued Dec 16 12:48 a.m. MST to 5 p.m. MST today, I-80 summit gusts to 65 mph; WYDOT high-profile restrictions Rawlins-Cheyenne. UPDATE Dec 15 evening: UPDATE ONGOING Wed: reissued 11:35 a.m. MST Dec 15, I-80 Summit gusts to 70 mph official, to 5 p.m. MST Dec 16. UPDATE Dec 15 morning: EXTENDED to 5 p.m. MST Wed Dec 16, gusts 65 mph (70 mph I-80 summit secondary); hazardous for high-profile vehicles. New pin in the Dec 14 evening sweep. (Sweep item 806.) Tier 1.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE: WYDOT Wed afternoon extreme blow-over, I-80 high-profile restrictions; warning extension unverified. Update Dec 16, 2026 (morning): UPDATE ONGOING: reissued Dec 16 12:48 a.m. MST to 5 p.m. MST today, I-80 summit gusts to 65 mph; WYDOT high-profile restrictions Rawlins-Cheyenne. Update Dec 15, 2026 (evening): UPDATE ONGOING Wed: reissued 11:35 a.m. MST Dec 15, I-80 Summit gusts to 70 mph official, to 5 p.m. MST Dec 16. Update Dec 15, 2026 (morning): EXTENDED to 5 p.m. MST Wed Dec 16, gusts 65 mph (70 mph I-80 summit secondary); hazardous for high-profile vehicles. West winds 30-45 mph, gusts to 65 mph; mainly interstate transportation hazard.",
+  "changed": "UPDATE Dec 16 evening: UPDATE: WYDOT Wed afternoon extreme blow-over, I-80 high-profile restrictions; warning extension unverified. UPDATE Dec 16 morning: UPDATE ONGOING: reissued Dec 16 12:48 a.m. MST to 5 p.m. MST today, I-80 summit gusts to 65 mph; WYDOT high-profile restrictions Rawlins-Cheyenne. UPDATE Dec 15 evening: UPDATE ONGOING Wed: reissued 11:35 a.m. MST Dec 15, I-80 Summit gusts to 70 mph official, to 5 p.m. MST Dec 16. UPDATE Dec 15 morning: EXTENDED to 5 p.m. MST Wed Dec 16, gusts 65 mph (70 mph I-80 summit secondary); hazardous for high-profile vehicles. New pin in the Dec 14 evening sweep. (Sweep item 806.) Tier 1.",
   "action": "Follow NWS Cheyenne / WYDOT.",
   "prec": "SE Wyoming (area-level)"
 },
@@ -17878,11 +17879,11 @@ var EVENTS = [
   "loc": "Fenix Marine Services, Port of Los Angeles / Terminal Island, CA",
   "lat": 33.73,
   "lng": -118.26,
-  "time": "Notified ~3:00 p.m. PST Mon Dec 14, 2026; Unified Command announced Dec 15 \u00b7 update Dec 15, 2026 (evening) \u00b7 update Dec 16, 2026 (morning)",
-  "src": "U.S. Coast Guard Dec 15 \u00b7 Seatrade Maritime Dec 15 \u00b7 Seatrade Maritime (USCG) Dec 15 \u00b7 MyNewsLA Dec 15 \u00b7 USCG Dec 14-15 \u00b7 Seatrade Dec 15",
+  "time": "Notified ~3:00 p.m. PST Mon Dec 14, 2026; Unified Command announced Dec 15 \u00b7 update Dec 15, 2026 (evening) \u00b7 update Dec 16, 2026 (morning) \u00b7 update Dec 16, 2026 (evening)",
+  "src": "U.S. Coast Guard Dec 15 \u00b7 Seatrade Maritime Dec 15 \u00b7 Seatrade Maritime (USCG) Dec 15 \u00b7 MyNewsLA Dec 15 \u00b7 USCG Dec 14-15 \u00b7 Seatrade Dec 15 \u00b7 USCG Dec16",
   "url": "https://www.news.uscg.mil/Press-Releases/Article/4677870/coast-guard-partner-agencies-establish-unified-command-respond-to-hazardous-sub/",
-  "sum": "Update Dec 16, 2026 (morning): UPDATE, do NOT close: container removed to secure location, measurable inside/none outside, no injuries; crew return pending air monitoring; USCG waterside safety zone in notice to Dec 20. Update Dec 15, 2026 (evening): UPDATE, contained/ONGOING response: container removed from Maersk Yosemite to secure location; measurable inside, none outside; crew return pending further air monitoring; no injuries. Methyl bromide detected inside a container aboard Maersk Yosemite; no measurable concentrations outside container. Personnel evacuated, LAFD 1,000-ft land exclusion, USCG 1,000-yard water safety zone. Trade reporting: container removed to secure location, monitoring before crew return; no injuries or marine impact reported.",
-  "changed": "UPDATE Dec 16 morning: UPDATE, do NOT close: container removed to secure location, measurable inside/none outside, no injuries; crew return pending air monitoring; USCG waterside safety zone in notice to Dec 20. UPDATE Dec 15 evening: UPDATE, contained/ONGOING response: container removed from Maersk Yosemite to secure location; measurable inside, none outside; crew return pending further air monitoring; no injuries. New pin in the Dec 15 morning sweep. (Sweep item 826.) Tier 1 \u2014 ONGOING.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE toward close: Unified Command stood down, no waterway restrictions; crew return pending air monitoring, do not fully close. Update Dec 16, 2026 (morning): UPDATE, do NOT close: container removed to secure location, measurable inside/none outside, no injuries; crew return pending air monitoring; USCG waterside safety zone in notice to Dec 20. Update Dec 15, 2026 (evening): UPDATE, contained/ONGOING response: container removed from Maersk Yosemite to secure location; measurable inside, none outside; crew return pending further air monitoring; no injuries. Methyl bromide detected inside a container aboard Maersk Yosemite; no measurable concentrations outside container. Personnel evacuated, LAFD 1,000-ft land exclusion, USCG 1,000-yard water safety zone. Trade reporting: container removed to secure location, monitoring before crew return; no injuries or marine impact reported.",
+  "changed": "UPDATE Dec 16 evening: UPDATE toward close: Unified Command stood down, no waterway restrictions; crew return pending air monitoring, do not fully close. UPDATE Dec 16 morning: UPDATE, do NOT close: container removed to secure location, measurable inside/none outside, no injuries; crew return pending air monitoring; USCG waterside safety zone in notice to Dec 20. UPDATE Dec 15 evening: UPDATE, contained/ONGOING response: container removed from Maersk Yosemite to secure location; measurable inside, none outside; crew return pending further air monitoring; no injuries. New pin in the Dec 15 morning sweep. (Sweep item 826.) Tier 1 \u2014 ONGOING.",
   "action": "Follow USCG / Port of LA; respect exclusion zones.",
   "prec": "Terminal Island LA (area-level)"
 },
@@ -17900,11 +17901,11 @@ var EVENTS = [
   "loc": "Beaumont/Hardin/Orange TX; Lafayette/New Iberia LA; Big Bend/central Panhandle FL",
   "lat": 30.08,
   "lng": -94.13,
-  "time": "SE Texas warning 3:00-8:00 a.m. CST Tue Dec 15, 2026; SW LA/SE TX watch Tue evening-Wed morning; N Florida warning midnight CT Dec 15-8:00 a.m. CT Dec 16 \u00b7 update Dec 15, 2026 (evening) \u00b7 update Dec 16, 2026 (morning)",
-  "src": "NWS Lake Charles Dec 15 \u00b7 Florida Today Dec 15 \u00b7 NWS texts Dec 15 \u00b7 Florida Today Dec 15 \u00b7 NWS compilation Dec 16 \u00b7 Florida Today Dec 16",
+  "time": "SE Texas warning 3:00-8:00 a.m. CST Tue Dec 15, 2026; SW LA/SE TX watch Tue evening-Wed morning; N Florida warning midnight CT Dec 15-8:00 a.m. CT Dec 16 \u00b7 update Dec 15, 2026 (evening) \u00b7 update Dec 16, 2026 (morning) \u00b7 update Dec 16, 2026 (evening)",
+  "src": "NWS Lake Charles Dec 15 \u00b7 Florida Today Dec 15 \u00b7 NWS texts Dec 15 \u00b7 Florida Today Dec 15 \u00b7 NWS compilation Dec 16 \u00b7 Florida Today Dec 16 \u00b7 NWS Dec16",
   "url": "https://wxalerts.org/alerts/9f21bI7v/freeze-warning-hardin-tx-2026-12-15/",
-  "sum": "Update Dec 16, 2026 (morning): UPDATE: warnings expiring 9 a.m. Dec 16 Gulf Coast/N Florida; NEW Freeze Warning NE Florida/SE Georgia to Thu Dec 17 9 a.m. EST. Update Dec 15, 2026 (evening): UPDATE/EXPANSION ONGOING tonight: SE LA/S MS warning 9 p.m. CST Dec 15-8 a.m. CST Dec 16 lows 27F; SW LA/SE TX 11 p.m.-8 a.m. lows 28F; SW AL/NW FL midnight-9 a.m. CST lows 28F; N FL Panhandle 1-9 a.m. ET Dec 16. Sub-freezing lows as low as 30F warning areas, as low as 28F possible under Florida watch; frost/freeze could kill crops/sensitive vegetation and damage unprotected plumbing.",
-  "changed": "UPDATE Dec 16 morning: UPDATE: warnings expiring 9 a.m. Dec 16 Gulf Coast/N Florida; NEW Freeze Warning NE Florida/SE Georgia to Thu Dec 17 9 a.m. EST. UPDATE Dec 15 evening: UPDATE/EXPANSION ONGOING tonight: SE LA/S MS warning 9 p.m. CST Dec 15-8 a.m. CST Dec 16 lows 27F; SW LA/SE TX 11 p.m.-8 a.m. lows 28F; SW AL/NW FL midnight-9 a.m. CST lows 28F; N FL Panhandle 1-9 a.m. ET Dec 16. New pin in the Dec 15 morning sweep. (Sweep item 827.) Tier 1.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE upcoming: Freeze Warnings Thu Dec17 1-9am EST NE/N FL+SE GA and Big Bend, lows28F. Update Dec 16, 2026 (morning): UPDATE: warnings expiring 9 a.m. Dec 16 Gulf Coast/N Florida; NEW Freeze Warning NE Florida/SE Georgia to Thu Dec 17 9 a.m. EST. Update Dec 15, 2026 (evening): UPDATE/EXPANSION ONGOING tonight: SE LA/S MS warning 9 p.m. CST Dec 15-8 a.m. CST Dec 16 lows 27F; SW LA/SE TX 11 p.m.-8 a.m. lows 28F; SW AL/NW FL midnight-9 a.m. CST lows 28F; N FL Panhandle 1-9 a.m. ET Dec 16. Sub-freezing lows as low as 30F warning areas, as low as 28F possible under Florida watch; frost/freeze could kill crops/sensitive vegetation and damage unprotected plumbing.",
+  "changed": "UPDATE Dec 16 evening: UPDATE upcoming: Freeze Warnings Thu Dec17 1-9am EST NE/N FL+SE GA and Big Bend, lows28F. UPDATE Dec 16 morning: UPDATE: warnings expiring 9 a.m. Dec 16 Gulf Coast/N Florida; NEW Freeze Warning NE Florida/SE Georgia to Thu Dec 17 9 a.m. EST. UPDATE Dec 15 evening: UPDATE/EXPANSION ONGOING tonight: SE LA/S MS warning 9 p.m. CST Dec 15-8 a.m. CST Dec 16 lows 27F; SW LA/SE TX 11 p.m.-8 a.m. lows 28F; SW AL/NW FL midnight-9 a.m. CST lows 28F; N FL Panhandle 1-9 a.m. ET Dec 16. New pin in the Dec 15 morning sweep. (Sweep item 827.) Tier 1.",
   "action": "Follow NWS; protect pipes/plants/pets.",
   "prec": "Gulf Coast + N Florida (area-level)"
 },
@@ -18186,11 +18187,11 @@ var EVENTS = [
   "loc": "1500 block Fairway Drive, Naperville, IL",
   "lat": 41.77,
   "lng": -88.15,
-  "time": "Tue Dec 15, 2026 ~8:35 a.m. CT (one outlet said ET \u2014 discrepancy flagged) \u00b7 update Dec 16, 2026 (morning)",
-  "src": "USA TODAY (Naperville PD) Dec 15 \u00b7 NBC Chicago Dec 15 \u00b7 Naperville PD Dec 15 \u00b7 USA TODAY Dec 15",
+  "time": "Tue Dec 15, 2026 ~8:35 a.m. CT (one outlet said ET \u2014 discrepancy flagged) \u00b7 update Dec 16, 2026 (morning) \u00b7 update Dec 16, 2026 (evening)",
+  "src": "USA TODAY (Naperville PD) Dec 15 \u00b7 NBC Chicago Dec 15 \u00b7 Naperville PD Dec 15 \u00b7 USA TODAY Dec 15 \u00b7 Naperville PD Dec16",
   "url": "https://www.usatoday.com/story/news/crime/2026/12/15/two-killed-chicago-area-apartment-shooting/93247916007/",
-  "sum": "Update Dec 16, 2026 (morning): UPDATE: Naperville PD Dec 15: estranged husband shot wife and two children, apparent self-inflicted wound; wife and 9-year-old dead, 7-year-old and suspect critical. Domestic, no ongoing threat. Names omitted here. Woman found with head gunshot wound in apartment hallway, three others shot in/around a vehicle in parking lot; DuPage County Coroner confirmed two dead at scene, two hospitalized, firearm recovered. Police: preliminary info indicates domestic, no ongoing threat. Identities not officially released.",
-  "changed": "UPDATE Dec 16 morning: UPDATE: Naperville PD Dec 15: estranged husband shot wife and two children, apparent self-inflicted wound; wife and 9-year-old dead, 7-year-old and suspect critical. Domestic, no ongoing threat. Names omitted here. New pin in the Dec 15 evening sweep. (Sweep item 840.) Tier 2.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE: suspect died Tue night Dec15, police announced Wed; 7-year-old critical. Names omitted. Update Dec 16, 2026 (morning): UPDATE: Naperville PD Dec 15: estranged husband shot wife and two children, apparent self-inflicted wound; wife and 9-year-old dead, 7-year-old and suspect critical. Domestic, no ongoing threat. Names omitted here. Woman found with head gunshot wound in apartment hallway, three others shot in/around a vehicle in parking lot; DuPage County Coroner confirmed two dead at scene, two hospitalized, firearm recovered. Police: preliminary info indicates domestic, no ongoing threat. Identities not officially released.",
+  "changed": "UPDATE Dec 16 evening: UPDATE: suspect died Tue night Dec15, police announced Wed; 7-year-old critical. Names omitted. UPDATE Dec 16 morning: UPDATE: Naperville PD Dec 15: estranged husband shot wife and two children, apparent self-inflicted wound; wife and 9-year-old dead, 7-year-old and suspect critical. Domestic, no ongoing threat. Names omitted here. New pin in the Dec 15 evening sweep. (Sweep item 840.) Tier 2.",
   "action": "Follow Naperville Police.",
   "prec": "Fairway Drive Naperville (area-level)"
 },
@@ -18252,11 +18253,11 @@ var EVENTS = [
   "loc": "I-64 near mile marker 101, Nelson County, VA (near Albemarle County line)",
   "lat": 38.03,
   "lng": -78.85,
-  "time": "Tue Dec 15, 2026 ~3:00 p.m. EST; still closed late afternoon, extended closure expected, no reopening time \u00b7 update Dec 16, 2026 (morning)",
-  "src": "Staunton News Leader (Virginia State Police) Dec 15 \u00b7 Cville Right Now (VDOT/VSP) Dec 15 \u00b7 VDOT Dec 15 \u00b7 News Leader Dec 15",
+  "time": "Tue Dec 15, 2026 ~3:00 p.m. EST; still closed late afternoon, extended closure expected, no reopening time \u00b7 update Dec 16, 2026 (morning) \u00b7 update Dec 16, 2026 (evening)",
+  "src": "Staunton News Leader (Virginia State Police) Dec 15 \u00b7 Cville Right Now (VDOT/VSP) Dec 15 \u00b7 VDOT Dec 15 \u00b7 News Leader Dec 15 \u00b7 VDOT Dec16",
   "url": "https://www.newsleader.com/story/news/local/traffic/2026/12/15/i-64-closed-in-nelson-county-virginia-after-major-rockslide/93251451007/",
-  "sum": "Update Dec 16, 2026 (morning): UPDATE ONGOING Tier 1: all lanes both directions closed indefinitely MM 101 Afton Mountain; VDOT slope assessment before debris removal; no reopening notice as of ~3:30 a.m. EST Dec 16. Detours Route 250 Exits 99/107. Large rockslide apparently caused a tractor-trailer and multiple passenger vehicles to overturn (VSP appeared/apparently wording retained). Two hospitalized, injuries not life-threatening. All lanes both directions closed; westbound initially diverted at Exit 107 onto Route 250; backups ~2-8 miles conflicting by time/source.",
-  "changed": "UPDATE Dec 16 morning: UPDATE ONGOING Tier 1: all lanes both directions closed indefinitely MM 101 Afton Mountain; VDOT slope assessment before debris removal; no reopening notice as of ~3:30 a.m. EST Dec 16. Detours Route 250 Exits 99/107. New pin in the Dec 15 evening sweep. (Sweep item 844.) Tier 1 \u2014 ONGOING.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE ONGOING Tier1: both directions still closed MM101; ~3500cu yd fell, 1000+ unstable, 5 hospitalized non-life-threatening (corrects two); EB could reopen Fri Dec18 evening, long-term WB detours. Update Dec 16, 2026 (morning): UPDATE ONGOING Tier 1: all lanes both directions closed indefinitely MM 101 Afton Mountain; VDOT slope assessment before debris removal; no reopening notice as of ~3:30 a.m. EST Dec 16. Detours Route 250 Exits 99/107. Large rockslide apparently caused a tractor-trailer and multiple passenger vehicles to overturn (VSP appeared/apparently wording retained). Two hospitalized, injuries not life-threatening. All lanes both directions closed; westbound initially diverted at Exit 107 onto Route 250; backups ~2-8 miles conflicting by time/source.",
+  "changed": "UPDATE Dec 16 evening: UPDATE ONGOING Tier1: both directions still closed MM101; ~3500cu yd fell, 1000+ unstable, 5 hospitalized non-life-threatening (corrects two); EB could reopen Fri Dec18 evening, long-term WB detours. UPDATE Dec 16 morning: UPDATE ONGOING Tier 1: all lanes both directions closed indefinitely MM 101 Afton Mountain; VDOT slope assessment before debris removal; no reopening notice as of ~3:30 a.m. EST Dec 16. Detours Route 250 Exits 99/107. New pin in the Dec 15 evening sweep. (Sweep item 844.) Tier 1 \u2014 ONGOING.",
   "action": "Follow VDOT / Virginia State Police; use official detour.",
   "prec": "I-64 MM101 VA (area-level)"
 },
@@ -18384,11 +18385,11 @@ var EVENTS = [
   "loc": "Highway 70 bridge over I-440, North Little Rock, AR",
   "lat": 34.78,
   "lng": -92.25,
-  "time": "Tue Dec 15, 2026 afternoon CST; no reopening estimate \u00b7 update Dec 16, 2026 (morning)",
-  "src": "Rig Toolbox News (ArDOT/KATV) Dec 15 \u00b7 ArkansasRadio (ArDOT) Dec 15 \u00b7 ArDOT via KATV Dec 15",
+  "time": "Tue Dec 15, 2026 afternoon CST; no reopening estimate \u00b7 update Dec 16, 2026 (morning) \u00b7 update Dec 16, 2026 (evening)",
+  "src": "Rig Toolbox News (ArDOT/KATV) Dec 15 \u00b7 ArkansasRadio (ArDOT) Dec 15 \u00b7 ArDOT via KATV Dec 15 \u00b7 ARDOT Dec16",
   "url": "https://www.rigtoolbox.com/news/i-440-north-little-rock-highway-70-bridge-semi-strike-closure",
-  "sum": "Update Dec 16, 2026 (morning): UPDATE ONGOING: US-70 bridge still closed both directions; I-440 lane status/reopening NOT verified. ArDOT closed Highway 70 both directions after semi struck bridge underside; I-440 lane closures for damage assessment, bent steel girder in photos. Direction of I-440 closures conflicts \u2014 pin only lane closures. Injuries not stated.",
-  "changed": "UPDATE Dec 16 morning: UPDATE ONGOING: US-70 bridge still closed both directions; I-440 lane status/reopening NOT verified. New pin in the Dec 15 evening sweep. (Sweep item 850.) Tier 2 \u2014 ONGOING.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE ONGOING: US-70 bridge closed both directions, complete mid-week next week. Update Dec 16, 2026 (morning): UPDATE ONGOING: US-70 bridge still closed both directions; I-440 lane status/reopening NOT verified. ArDOT closed Highway 70 both directions after semi struck bridge underside; I-440 lane closures for damage assessment, bent steel girder in photos. Direction of I-440 closures conflicts \u2014 pin only lane closures. Injuries not stated.",
+  "changed": "UPDATE Dec 16 evening: UPDATE ONGOING: US-70 bridge closed both directions, complete mid-week next week. UPDATE Dec 16 morning: UPDATE ONGOING: US-70 bridge still closed both directions; I-440 lane status/reopening NOT verified. New pin in the Dec 15 evening sweep. (Sweep item 850.) Tier 2 \u2014 ONGOING.",
   "action": "Follow ArDOT.",
   "prec": "US-70/I-440 North Little Rock (area-level)"
 },
@@ -18450,11 +18451,11 @@ var EVENTS = [
   "loc": "Hartshorne / Haileyville / Pittsburg Co. RWD #14 / Adamson RWD #8, Pittsburg County, OK",
   "lat": 34.84,
   "lng": -95.56,
-  "time": "Issued Mon Dec 14, 2026 just before 3 p.m. CST; still in effect Dec 15 until further notice \u00b7 update Dec 16, 2026 (morning)",
-  "src": "City of Hartshorne Dec 15 \u00b7 McAlester News-Capital (Oklahoma DEQ) Dec 15 \u00b7 Oklahoma DEQ Dec 15",
+  "time": "Issued Mon Dec 14, 2026 just before 3 p.m. CST; still in effect Dec 15 until further notice \u00b7 update Dec 16, 2026 (morning) \u00b7 update Dec 16, 2026 (evening)",
+  "src": "City of Hartshorne Dec 15 \u00b7 McAlester News-Capital (Oklahoma DEQ) Dec 15 \u00b7 Oklahoma DEQ Dec 15 \u00b7 Oklahoma DEQ Dec15-16",
   "url": "https://cityofhartshorne.com/alerts/drinking-water-warning-2026-12-15/",
-  "sum": "Update Dec 16, 2026 (morning): ONGOING: mandatory boil order still in effect Dec 15, no lift found. Oklahoma DEQ-required mandatory boil order: high turbidity (up to 6 NTU vs 1 NTU standard) and inadequate treatment/filtration; manganese >1.0 mg/L also reported. Boil 1 minute or bottled water.",
-  "changed": "UPDATE Dec 16 morning: ONGOING: mandatory boil order still in effect Dec 15, no lift found. New pin in the Dec 15 evening sweep. (Sweep item 853.) Tier 2 \u2014 ONGOING.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE ONGOING boil order, no lift found. Update Dec 16, 2026 (morning): ONGOING: mandatory boil order still in effect Dec 15, no lift found. Oklahoma DEQ-required mandatory boil order: high turbidity (up to 6 NTU vs 1 NTU standard) and inadequate treatment/filtration; manganese >1.0 mg/L also reported. Boil 1 minute or bottled water.",
+  "changed": "UPDATE Dec 16 evening: UPDATE ONGOING boil order, no lift found. UPDATE Dec 16 morning: ONGOING: mandatory boil order still in effect Dec 15, no lift found. New pin in the Dec 15 evening sweep. (Sweep item 853.) Tier 2 \u2014 ONGOING.",
   "action": "Follow City of Hartshorne / Oklahoma DEQ; boil/bottled water.",
   "prec": "Pittsburg County OK (area-level)"
 },
@@ -18472,11 +18473,11 @@ var EVENTS = [
   "loc": "N. Pine St / Cypress St / N. Walnut St, Slidell, LA",
   "lat": 30.28,
   "lng": -89.78,
-  "time": "Issued Tue Dec 15, 2026, until samples confirm safe \u00b7 update Dec 16, 2026 (morning)",
-  "src": "City of Slidell Dec 15 \u00b7 ALT 92.3 WZRH Dec 15 \u00b7 City of Slidell Dec 15-16",
+  "time": "Issued Tue Dec 15, 2026, until samples confirm safe \u00b7 update Dec 16, 2026 (morning) \u00b7 update Dec 16, 2026 (evening)",
+  "src": "City of Slidell Dec 15 \u00b7 ALT 92.3 WZRH Dec 15 \u00b7 City of Slidell Dec 15-16 \u00b7 City of Slidell Dec15-16",
   "url": "https://myslidell.com/emergency/city-of-slidell-issues-boil-water-advisory-for-portion-of-district-c/",
-  "sum": "Update Dec 16, 2026 (morning): ONGOING: District C advisory still listed Dec 16, samples pending, no lift found. Pressure loss while crews repair 6-inch water main damaged by fallen tree; boil at least 1 minute.",
-  "changed": "UPDATE Dec 16 morning: ONGOING: District C advisory still listed Dec 16, samples pending, no lift found. New pin in the Dec 15 evening sweep. (Sweep item 854.) Tier 2 \u2014 ONGOING.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE ONGOING boil advisory, no lift found. Update Dec 16, 2026 (morning): ONGOING: District C advisory still listed Dec 16, samples pending, no lift found. Pressure loss while crews repair 6-inch water main damaged by fallen tree; boil at least 1 minute.",
+  "changed": "UPDATE Dec 16 evening: UPDATE ONGOING boil advisory, no lift found. UPDATE Dec 16 morning: ONGOING: District C advisory still listed Dec 16, samples pending, no lift found. New pin in the Dec 15 evening sweep. (Sweep item 854.) Tier 2 \u2014 ONGOING.",
   "action": "Follow City of Slidell; boil/bottled water.",
   "prec": "Slidell District C (area-level)"
 },
@@ -18516,11 +18517,11 @@ var EVENTS = [
   "loc": "NW Aroostook, N Somerset, N Piscataquis Counties, ME",
   "lat": 47.0,
   "lng": -69.2,
-  "time": "4:00 p.m. EST Wed Dec 16 - 7:00 a.m. EST Thu Dec 17, 2026",
-  "src": "NWS Caribou Dec 16 \u00b7 New England Signal Dec 16",
+  "time": "4:00 p.m. EST Wed Dec 16 - 7:00 a.m. EST Thu Dec 17, 2026 \u00b7 update Dec 16, 2026 (evening)",
+  "src": "NWS Caribou Dec 16 \u00b7 New England Signal Dec 16 \u00b7 NWS Caribou Dec16",
   "url": "https://godseyes.io/weather-warnings/alert/winter-storm-warning-northwest-aroostook-northern-somerset-maine-2026-12-16",
-  "sum": "NWS Caribou: 4-8 in. snow, gusts to 40 mph, patchy blowing snow, flash freeze Wed evening. No evacuation route issued.",
-  "changed": "New pin Dec 16 morning. (Sweep 856.) Tier 2 \u2014 ONGOING/upcoming.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE ONGOING: raised 5-9in NW areas, added NE Aroostook/N Penobscot 4-8in, to Thu7am EST gusts40. NWS Caribou: 4-8 in. snow, gusts to 40 mph, patchy blowing snow, flash freeze Wed evening. No evacuation route issued.",
+  "changed": "UPDATE Dec 16 evening: UPDATE ONGOING: raised 5-9in NW areas, added NE Aroostook/N Penobscot 4-8in, to Thu7am EST gusts40. New pin Dec 16 morning. (Sweep 856.) Tier 2 \u2014 ONGOING/upcoming.",
   "action": "Follow NWS Caribou.",
   "prec": "Northern Maine (area-level)"
 },
@@ -18538,11 +18539,11 @@ var EVENTS = [
   "loc": "Orleans, Essex, Caledonia Counties, VT",
   "lat": 44.6,
   "lng": -71.9,
-  "time": "10:00 a.m.-11:00 p.m. EST Wed Dec 16, 2026",
-  "src": "NWS Burlington Dec 16 \u00b7 ForecastQuant Dec 16",
+  "time": "10:00 a.m.-11:00 p.m. EST Wed Dec 16, 2026 \u00b7 update Dec 16, 2026 (evening)",
+  "src": "NWS Burlington Dec 16 \u00b7 ForecastQuant Dec 16 \u00b7 NWS Burlington Dec16",
   "url": "https://areazine.com/weather/winter-storm-warning-orleans-essex-and-caledonia-1gw0hu",
-  "sum": "4-8 in. snow, gusts to 40 mph, rates 1-2 in./hr afternoon/evening up to 3 in./hr late, isolated outages possible.",
-  "changed": "New pin Dec 16 morning. (Sweep 857.) Tier 2 \u2014 ONGOING.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE ONGOING: raised 4-10in to 11pm EST tonight, 1-2in/hr, gusts40. 4-8 in. snow, gusts to 40 mph, rates 1-2 in./hr afternoon/evening up to 3 in./hr late, isolated outages possible.",
+  "changed": "UPDATE Dec 16 evening: UPDATE ONGOING: raised 4-10in to 11pm EST tonight, 1-2in/hr, gusts40. New pin Dec 16 morning. (Sweep 857.) Tier 2 \u2014 ONGOING.",
   "action": "Follow NWS Burlington.",
   "prec": "NE Vermont (area-level)"
 },
@@ -18560,11 +18561,11 @@ var EVENTS = [
   "loc": "Colorado Springs/Monument Ridge and eastern CO plains",
   "lat": 38.83,
   "lng": -104.82,
-  "time": "Wed Dec 16, 2026 daytime MST, staggered expirations 1-5 p.m.",
-  "src": "NWS Pueblo/Denver/Goodland via 0400 Report Dec 16 \u00b7 ForecastQuant Dec 16",
+  "time": "Wed Dec 16, 2026 daytime MST, staggered expirations 1-5 p.m. \u00b7 update Dec 16, 2026 (evening)",
+  "src": "NWS Pueblo/Denver/Goodland via 0400 Report Dec 16 \u00b7 ForecastQuant Dec 16 \u00b7 NWS Pueblo Dec16",
   "url": "https://0400report.com/reports/2026-12-16/mountain",
-  "sum": "Gusts 60-65 mph across El Paso, Elbert/Lincoln, Kit Carson/Cheyenne and southeast CO counties; blowing dust visibility under 1/4 mile possible near Limon.",
-  "changed": "New pin Dec 16 morning. (Sweep 858.) Tier 2 \u2014 ONGOING.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE closing: warnings ended staggered 1-5pm MST today, no verified damage. Gusts 60-65 mph across El Paso, Elbert/Lincoln, Kit Carson/Cheyenne and southeast CO counties; blowing dust visibility under 1/4 mile possible near Limon.",
+  "changed": "UPDATE Dec 16 evening: UPDATE closing: warnings ended staggered 1-5pm MST today, no verified damage. New pin Dec 16 morning. (Sweep 858.) Tier 2 \u2014 ONGOING.",
   "action": "Follow NWS Pueblo/Denver.",
   "prec": "Colorado Springs CO (area-level)"
 },
@@ -18582,11 +18583,11 @@ var EVENTS = [
   "loc": "Kodiak City/Ouzinkie/Port Lions, AK; also Haines/Klukwan",
   "lat": 57.79,
   "lng": -152.41,
-  "time": "Kodiak to 10:00 a.m. AKST Wed Dec 16; Haines to 9:00 p.m. AKST Dec 16, 2026",
-  "src": "NWS Anchorage Dec 16 \u00b7 NWS Juneau Dec 16",
+  "time": "Kodiak to 10:00 a.m. AKST Wed Dec 16; Haines to 9:00 p.m. AKST Dec 16, 2026 \u00b7 update Dec 16, 2026 (evening)",
+  "src": "NWS Anchorage Dec 16 \u00b7 NWS Juneau Dec 16 \u00b7 NWS Dec16",
   "url": "https://govonestop.com/nws/alaska-severe-winter-storm-warning-effective-12162026-0014",
-  "sum": "Kodiak additional 4-8 in., totals 8-16 in., gusts 30-40 mph, localized blizzard at elevation. Haines 6-12 in., gusts to 35 mph.",
-  "changed": "New pin Dec 16 morning. (Sweep 859.) Tier 2 \u2014 ONGOING.",
+  "sum": "Update Dec 16, 2026 (evening): PARTIAL CLOSE: Kodiak cancelled early; Haines remains to 9pm AKST tonight 6-12in gusts35. Kodiak additional 4-8 in., totals 8-16 in., gusts 30-40 mph, localized blizzard at elevation. Haines 6-12 in., gusts to 35 mph.",
+  "changed": "UPDATE Dec 16 evening: PARTIAL CLOSE: Kodiak cancelled early; Haines remains to 9pm AKST tonight 6-12in gusts35. New pin Dec 16 morning. (Sweep 859.) Tier 2 \u2014 ONGOING.",
   "action": "Follow NWS Anchorage/Juneau.",
   "prec": "Kodiak AK (area-level)"
 },
@@ -18626,11 +18627,11 @@ var EVENTS = [
   "loc": "Near S. 81st St. and Kallum Dr., Lincoln, NE",
   "lat": 40.743,
   "lng": -96.625,
-  "time": "Tue Dec 15, 2026 shortly after 1:45 a.m. CST",
-  "src": "SE Nebraska News (Lincoln PD/LFR) Dec 15 \u00b7 KIBZ/KFOR Dec 15",
+  "time": "Tue Dec 15, 2026 shortly after 1:45 a.m. CST \u00b7 update Dec 16, 2026 (evening)",
+  "src": "SE Nebraska News (Lincoln PD/LFR) Dec 15 \u00b7 KIBZ/KFOR Dec 15 \u00b7 LPD Dec16",
   "url": "https://senebraskanews.com/woman-39-found-dead-after-fire-at-southeast-lincoln-home-three-children-escaped-police-say",
-  "sum": "39-year-old woman found dead; three children escaped, one hospitalized smoke inhalation. Cause under investigation, name withheld. Distinct from Pin 796 north Lincoln mobile-home fire.",
-  "changed": "New pin Dec 16 morning. (Sweep 861.) Tier 2.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE: police report indicates intentionally set, no official cause determined - claim only. 39-year-old woman found dead; three children escaped, one hospitalized smoke inhalation. Cause under investigation, name withheld. Distinct from Pin 796 north Lincoln mobile-home fire.",
+  "changed": "UPDATE Dec 16 evening: UPDATE: police report indicates intentionally set, no official cause determined - claim only. New pin Dec 16 morning. (Sweep 861.) Tier 2.",
   "action": "Follow Lincoln Fire & Rescue.",
   "prec": "SE Lincoln NE (area-level)"
 },
@@ -18648,11 +18649,11 @@ var EVENTS = [
   "loc": "American Deli, 5190 Old National Hwy., South Fulton, GA",
   "lat": 33.62,
   "lng": -84.53,
-  "time": "Tue Dec 15, 2026 ~1:24 p.m. EST; three in custody by Tue night",
-  "src": "FOX 5 Atlanta Dec 15 \u00b7 Atlanta News First Dec 15-16",
+  "time": "Tue Dec 15, 2026 ~1:24 p.m. EST; three in custody by Tue night \u00b7 update Dec 16, 2026 (evening)",
+  "src": "FOX 5 Atlanta Dec 15 \u00b7 Atlanta News First Dec 15-16 \u00b7 FOX5/ANF Dec16",
   "url": "https://fox5atlanta.com/news/2-shot-including-employee-american-deli-south-fulton-1-custody",
-  "sum": "Argument escalated to gunfire; employee bystander and customer shot, both non-life-threatening. Police not seeking anyone else; names not released.",
-  "changed": "New pin Dec 16 morning. (Sweep 862.) Tier 2.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE conflict: suspect surrendered/charged, 3 in custody; outlets conflict whether seeking another. Argument escalated to gunfire; employee bystander and customer shot, both non-life-threatening. Police not seeking anyone else; names not released.",
+  "changed": "UPDATE Dec 16 evening: UPDATE conflict: suspect surrendered/charged, 3 in custody; outlets conflict whether seeking another. New pin Dec 16 morning. (Sweep 862.) Tier 2.",
   "action": "Follow South Fulton Police.",
   "prec": "South Fulton GA (area-level)"
 },
@@ -18692,11 +18693,11 @@ var EVENTS = [
   "loc": "I-74/U.S. 52 at Montana Ave. and I-275 past Five Mile Rd., Cincinnati, OH",
   "lat": 39.16,
   "lng": -84.65,
-  "time": "Early Wed Dec 16, 2026 morning commute EST",
-  "src": "Cincinnati Enquirer Dec 16 \u00b7 OHGO/ODOT summary Dec 16",
+  "time": "Early Wed Dec 16, 2026 morning commute EST \u00b7 update Dec 16, 2026 (evening)",
+  "src": "Cincinnati Enquirer Dec 16 \u00b7 OHGO/ODOT summary Dec 16 \u00b7 Enquirer Dec16",
   "url": "https://www.cincinnati.com/story/weather/2026/12/16/snow-ice-cause-crashes-highway-closures-across-cincinnati-area/93258323007/",
-  "sum": "Light snow/ice crashes shut eastbound I-74/U.S. 52 all lanes at Montana Ave. and westbound I-275 all lanes past Five Mile Rd.; I-71 lanes blocked past Norwood Lateral. Transient \u2014 status may have changed.",
-  "changed": "New pin Dec 16 morning. (Sweep 864.) Tier 2 \u2014 transient.",
+  "sum": "Update Dec 16, 2026 (evening): CLOSE as active: highways reopened midmorning; two segments unverified, do not pin active without fresh check. Light snow/ice crashes shut eastbound I-74/U.S. 52 all lanes at Montana Ave. and westbound I-275 all lanes past Five Mile Rd.; I-71 lanes blocked past Norwood Lateral. Transient \u2014 status may have changed.",
+  "changed": "UPDATE Dec 16 evening: CLOSE as active: highways reopened midmorning; two segments unverified, do not pin active without fresh check. New pin Dec 16 morning. (Sweep 864.) Tier 2 \u2014 transient.",
   "action": "Check OHGO/ODOT before travel.",
   "prec": "Cincinnati OH (area-level)"
 },
@@ -18714,11 +18715,11 @@ var EVENTS = [
   "loc": "Zebulon, NC",
   "lat": 35.82,
   "lng": -78.31,
-  "time": "Tue Dec 15, 2026 ~9:33-10:57 p.m. EST",
-  "src": "Triangle Local NC (CBS 17/Duke Energy/town) Dec 15 \u00b7 PowerOutages.app Dec 16",
+  "time": "Tue Dec 15, 2026 ~9:33-10:57 p.m. EST \u00b7 update Dec 16, 2026 (evening)",
+  "src": "Triangle Local NC (CBS 17/Duke Energy/town) Dec 15 \u00b7 PowerOutages.app Dec 16 \u00b7 PowerOutages Dec16",
   "url": "https://trianglelocalnc.com/news/2026/12/wake-county-zebulon-power-outage-raccoon-dec-15/",
-  "sum": "Town lost all power Tue night; Duke Energy: raccoon contacted substation equipment, 8,000+ out falling to ~1,500 by 10:57 p.m. RESOLVED/restoring.",
-  "changed": "New pin Dec 16 morning. (Sweep 865.) Tier 2 \u2014 RESOLVED/restoring.",
+  "sum": "Update Dec 16, 2026 (evening): CLOSE: power restored, ~2 customers out early Wed. Town lost all power Tue night; Duke Energy: raccoon contacted substation equipment, 8,000+ out falling to ~1,500 by 10:57 p.m. RESOLVED/restoring.",
+  "changed": "UPDATE Dec 16 evening: CLOSE: power restored, ~2 customers out early Wed. New pin Dec 16 morning. (Sweep 865.) Tier 2 \u2014 RESOLVED/restoring.",
   "action": "Follow Duke Energy outage map.",
   "prec": "Zebulon NC (area-level)"
 },
@@ -18736,11 +18737,11 @@ var EVENTS = [
   "loc": "Plantation Trace, Bossier City, LA",
   "lat": 32.47,
   "lng": -93.71,
-  "time": "Issued Tue Dec 15, 2026, until officially lifted",
-  "src": "Shreveport-Bossier Journal (City of Bossier City) Dec 15 \u00b7 SOBO.live Dec 15",
+  "time": "Issued Tue Dec 15, 2026, until officially lifted \u00b7 update Dec 16, 2026 (evening)",
+  "src": "Shreveport-Bossier Journal (City of Bossier City) Dec 15 \u00b7 SOBO.live Dec 15 \u00b7 Bossier City Dec15-16",
   "url": "https://shreveportbossierjournal.com/2026/12/15/precautionary-boil-advisory-issued-for-bossier-citys-plantation-trace-neighborhood/",
-  "sum": "8-inch main break near 5016 Rosedown Lane; boil advisory Sunflower Blvd., Nottoway Place, Whitehall Dr., Richland Place, Rosedown Lane; boil 1 minute until rescinded.",
-  "changed": "New pin Dec 16 morning. (Sweep 866.) Tier 2 \u2014 ONGOING.",
+  "sum": "Update Dec 16, 2026 (evening): UPDATE ONGOING boil advisory, no lift found. 8-inch main break near 5016 Rosedown Lane; boil advisory Sunflower Blvd., Nottoway Place, Whitehall Dr., Richland Place, Rosedown Lane; boil 1 minute until rescinded.",
+  "changed": "UPDATE Dec 16 evening: UPDATE ONGOING boil advisory, no lift found. New pin Dec 16 morning. (Sweep 866.) Tier 2 \u2014 ONGOING.",
   "action": "Follow City of Bossier City; boil/bottled water.",
   "prec": "Bossier City LA (area-level)"
 },
@@ -18765,6 +18766,314 @@ var EVENTS = [
   "changed": "New pin Dec 16 morning. (Sweep 867.) Tier 2.",
   "action": "Follow Green Lake PD/fire.",
   "prec": "Green Lake WI (area-level)"
+},
+{
+  "n": 817,
+  "tier": 1,
+  "st": "Texas",
+  "county": "Harris County",
+  "cat": "hazmat",
+  "catLabel": "Hazmat \u2014 plant fire",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "CONFIRMED",
+  "title": "Channelview, TX LyondellBasell plant fire \u2014 shelter lifted, hot-spot watch overnight",
+  "loc": "LyondellBasell Channelview North Plant, Sheldon Rd., Channelview, TX",
+  "lat": 29.82,
+  "lng": -95.12,
+  "time": "Wed Dec 16, 2026 fire ~10:45 a.m. CST; shelter lifted 3 p.m.; fire out 4:35 p.m. CST",
+  "src": "ReadyHarris/Harris County Dec16 \u00b7 Reuters Dec16",
+  "url": "https://www.readyharris.org/Newsroom/News-Releases/Ready-Harris-All-News-Releases/lyondellbasell-update-regarding-channelview-facility-north-plant-fire",
+  "sum": "North Plant unit fire contained, all accounted, no injuries, no off-site air impact found. Crews overnight hot spots, flaring possible. Explosion not confirmed.",
+  "changed": "New pin Dec16 evening. (Sweep 868.) Tier1 ONGOING response.",
+  "action": "Follow Harris County/ReadyHarris.",
+  "prec": "Channelview TX (area-level)"
+},
+{
+  "n": 818,
+  "tier": 1,
+  "st": "Alaska",
+  "county": "Aleutians West",
+  "cat": "quake",
+  "catLabel": "Earthquake \u2014 M5.7",
+  "level": "WATCH",
+  "lvl": "watch",
+  "conf": "CONFIRMED",
+  "title": "M5.7 earthquake Rat Islands, Aleutian Islands, AK \u2014 no tsunami danger",
+  "loc": "Rat Islands, western Aleutians, AK",
+  "lat": 52.3,
+  "lng": 178.18,
+  "time": "Wed Dec 16, 2026 21:13 UTC",
+  "src": "USGS/NTWC via ForecastQuant Dec16",
+  "url": "http://forecastquant.com/news/alaska-rat-islands-deep-m57-quake-no-tsunami-danger/",
+  "sum": "Deep Mww5.7 158.6km, PAGER green, intensity III, no tsunami danger, no damage reports.",
+  "changed": "New pin Dec16 evening. (Sweep 869.) Tier1.",
+  "action": "Follow USGS/NTWC.",
+  "prec": "Rat Islands AK (area-level)"
+},
+{
+  "n": 819,
+  "tier": 1,
+  "st": "Massachusetts",
+  "county": "Suffolk County",
+  "cat": "airspace",
+  "catLabel": "Airspace \u2014 FAA wind delays",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "CONFIRMED",
+  "title": "Northeast airports FAA wind ground stops + delay programs Wed \u2014 delays ongoing evening",
+  "loc": "BOS/LGA/JFK/EWR/IAD/TEB/DAL; pin Boston, MA",
+  "lat": 42.36,
+  "lng": -71.01,
+  "time": "Wed Dec 16, 2026; delay programs ~6:29 p.m. EST avg 76-105 min",
+  "src": "FAA status logs Dec16 \u00b7 NWS Boston Dec16",
+  "url": "https://www.aviation-geeks.com/ground-stops",
+  "sum": "Wind drove rolling ground stops (ended) then evening delay programs BOS/LGA/JFK/EWR. Distinct from Tue thunderstorm pin 804.",
+  "changed": "New pin Dec16 evening. (Sweep 870.) Tier1 ONGOING.",
+  "action": "Check airline/FAA NAS.",
+  "prec": "Boston MA (area-level)"
+},
+{
+  "n": 820,
+  "tier": 2,
+  "st": "Alaska",
+  "county": "Aleutians East Borough",
+  "cat": "weather",
+  "catLabel": "Weather \u2014 blizzard warning",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "CONFIRMED",
+  "title": "Aleutians East Borough, AK Blizzard Warning to Thu night",
+  "loc": "Akutan/Cold Bay/Nelson Lagoon, AK",
+  "lat": 55.2,
+  "lng": -162.72,
+  "time": "Wed Dec 16, 2026 noon AKST - Thu Dec17 9 p.m. AKST",
+  "src": "NWS Anchorage Dec16",
+  "url": "https://alaskanews.com/organizations/national-weather-service?sort=timeline",
+  "sum": "5-10in snow blowing snow. No evacuation found.",
+  "changed": "New pin Dec16 evening. (Sweep 871.) Tier2 ONGOING.",
+  "action": "Follow NWS Anchorage.",
+  "prec": "Cold Bay AK (area-level)"
+},
+{
+  "n": 821,
+  "tier": 2,
+  "st": "Georgia",
+  "county": "Cobb County",
+  "cat": "shooting",
+  "catLabel": "Dangerous activity \u2014 fatal shooting",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "CONFIRMED",
+  "title": "Marietta, GA woman shot dead at apartment complex, man detained",
+  "loc": "Sandtown Rd SW at Leader Rd SW, Marietta, GA",
+  "lat": 33.93,
+  "lng": -84.58,
+  "time": "Wed Dec 16, 2026 just before 3 p.m. EST",
+  "src": "FOX5 Atlanta (Marietta Police) Dec16",
+  "url": "https://fox5atlanta.com/news/woman-found-dead-marietta-apartment-parking-lot-1-detained",
+  "sum": "Woman dead, man claiming self-defense detained. No identities/charges, no ongoing threat found.",
+  "changed": "New pin Dec16 evening. (Sweep 872.) Tier2.",
+  "action": "Follow Marietta Police.",
+  "prec": "Marietta GA (area-level)"
+},
+{
+  "n": 822,
+  "tier": 2,
+  "st": "Ohio",
+  "county": "Franklin County",
+  "cat": "fire",
+  "catLabel": "Fire \u2014 townhome, child critical",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "CONFIRMED",
+  "title": "Columbus, OH child critically injured in townhome fire",
+  "loc": "2100 block Fitzroy Dr., Columbus, OH",
+  "lat": 40.06,
+  "lng": -82.97,
+  "time": "Wed Dec 16, 2026 ~2:45 a.m. EST",
+  "src": "Columbus Dispatch (Columbus Fire) Dec16",
+  "url": "https://www.dispatch.com/story/news/fire/2026/12/16/child-taken-to-nationwide-childrens-after-fitzroy-drive-townhome-fire/93259283007/",
+  "sum": "Child critical at Nationwide Childrens, second hospitalized. Cause under investigation.",
+  "changed": "New pin Dec16 evening. (Sweep 873.) Tier2.",
+  "action": "Follow Columbus Fire.",
+  "prec": "Columbus OH (area-level)"
+},
+{
+  "n": 823,
+  "tier": 2,
+  "st": "Georgia",
+  "county": "Cherokee County",
+  "cat": "fire",
+  "catLabel": "Fire \u2014 fire station apparatus",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "CONFIRMED",
+  "title": "Cherokee County, GA ladder truck burns inside Fire Station 21",
+  "loc": "Cherokee County Fire Station 21, GA",
+  "lat": 34.32,
+  "lng": -84.55,
+  "time": "Wed Dec 16, 2026 ~1:30 a.m. EST",
+  "src": "Cherokee County Fire Dec16",
+  "url": "https://cherokeecountyfire.org/_common/news-read.php?newsitem=2706",
+  "sum": "Truck21 fire in bay contained, no injuries, truck heavily damaged, reserve covering.",
+  "changed": "New pin Dec16 evening. (Sweep 874.) Tier2.",
+  "action": "Follow Cherokee County Fire.",
+  "prec": "Cherokee County GA (county-level)"
+},
+{
+  "n": 824,
+  "tier": 2,
+  "st": "North Carolina",
+  "county": "Mecklenburg County",
+  "cat": "shooting",
+  "catLabel": "Dangerous activity \u2014 standoff resolved",
+  "level": "WATCH",
+  "lvl": "watch",
+  "conf": "WIDELY REPORTED",
+  "title": "Charlotte, NC barricaded standoff \u2014 suspect in custody Tue evening",
+  "loc": "Bridlewood Ln, Charlotte, NC",
+  "lat": 35.24,
+  "lng": -80.68,
+  "time": "Tue Dec 15, 2026 ~6:30 p.m. EST, resolved ~1hr later",
+  "src": "WSOC/WBTV Dec15-16",
+  "url": "https://oneplacenews.com/large-police-presence-shuts-down-several-streets-in-northeast-charlotte-wsoc-tv/",
+  "sum": "CMPD closed streets, suspect custody no injuries. Gunfire-at-officers claim unconfirmed, not asserted. RESOLVED.",
+  "changed": "New pin Dec16 evening. (Sweep 875.) Tier2 RESOLVED.",
+  "action": "Follow CMPD.",
+  "prec": "Charlotte NC (neighborhood-level)"
+},
+{
+  "n": 825,
+  "tier": 2,
+  "st": "Kansas",
+  "county": "Shawnee County",
+  "cat": "fire",
+  "catLabel": "Fire \u2014 fatal house fire",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "WIDELY REPORTED",
+  "title": "Topeka, KS fatal house fire",
+  "loc": "1200 block SW Byron St., Topeka, KS",
+  "lat": 39.04,
+  "lng": -95.68,
+  "time": "Wed Dec 16, 2026 ~8:15 a.m. CST",
+  "src": "Topeka Capital-Journal Dec16 \u00b7 KSNT Dec16",
+  "url": "https://www.cjonline.com/story/news/local/2026/12/16/man-removed-from-burning-central-topeka-home-then-declared-dead/93266921007/",
+  "sum": "Man found unresponsive, pronounced dead. Name not released, investigation ongoing.",
+  "changed": "New pin Dec16 evening. (Sweep 876.) Tier2.",
+  "action": "Follow Topeka Fire.",
+  "prec": "Topeka KS (area-level)"
+},
+{
+  "n": 826,
+  "tier": 2,
+  "st": "Texas",
+  "county": "Bexar County",
+  "cat": "shooting",
+  "catLabel": "Dangerous activity \u2014 officer-involved shooting",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "CONFIRMED",
+  "title": "San Antonio, TX fatal officer-involved shooting, officer wounded",
+  "loc": "7200 block Westport Way, San Antonio, TX",
+  "lat": 29.39,
+  "lng": -98.61,
+  "time": "Wed Dec 16, 2026 ~2:30-3 a.m. CST",
+  "src": "SAPD briefing Dec16",
+  "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-16-suspect-dead-officer-wounded-in-san-antonio-shootout/",
+  "sum": "Man firing gun, shots exchanged, man died, officer hand wound non-life-threatening. Identities not released.",
+  "changed": "New pin Dec16 evening. (Sweep 877.) Tier2.",
+  "action": "Follow SAPD.",
+  "prec": "San Antonio TX (area-level)"
+},
+{
+  "n": 827,
+  "tier": 2,
+  "st": "Illinois",
+  "county": "Lake County",
+  "cat": "shooting",
+  "catLabel": "Dangerous activity \u2014 fatal shooting",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "WIDELY REPORTED",
+  "title": "Mundelein, IL fatal shooting",
+  "loc": "700 block S Lake St., Mundelein, IL",
+  "lat": 42.27,
+  "lng": -87.99,
+  "time": "Tue Dec 15, 2026 ~5:30 p.m. CST",
+  "src": "FOX32 (Mundelein PD) Dec16",
+  "url": "https://fox32chicago.com/news/mundelein-shooting-one-dead",
+  "sum": "Two men shot, one dead other life-threatening. Isolated, no community threat.",
+  "changed": "New pin Dec16 evening. (Sweep 878.) Tier2.",
+  "action": "Follow Mundelein PD.",
+  "prec": "Mundelein IL (area-level)"
+},
+{
+  "n": 828,
+  "tier": 2,
+  "st": "Colorado",
+  "county": "Jefferson County",
+  "cat": "road",
+  "catLabel": "Road \u2014 highway closed",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "CONFIRMED",
+  "title": "CO Hwy 72 Coal Creek Canyon closed \u2014 semi struck rail trestle",
+  "loc": "Hwy72 near Blue Mountain Dr., Coal Creek Canyon, CO",
+  "lat": 39.91,
+  "lng": -105.28,
+  "time": "Wed Dec 16, 2026 ~9:38 a.m. MST, could last 24h",
+  "src": "Jefferson County Sheriff/Coal Creek Fire Dec16",
+  "url": "https://coalcreekcanyonfd.org/2026/12/16/highway-72-road-closure/",
+  "sum": "Semi oversized load damaged UP rail bridge, both directions closed, no injuries. Rail impact not stated.",
+  "changed": "New pin Dec16 evening. (Sweep 879.) Tier2 ONGOING.",
+  "action": "Follow CDOT/JCSO.",
+  "prec": "Coal Creek Canyon CO (area-level)"
+},
+{
+  "n": 829,
+  "tier": 2,
+  "st": "Ohio",
+  "county": "Franklin County",
+  "cat": "road",
+  "catLabel": "Road \u2014 interstate closure resolved",
+  "level": "WATCH",
+  "lvl": "watch",
+  "conf": "CONFIRMED",
+  "title": "Columbus, OH I-70 WB semi crash closure ~9 hours \u2014 reopened",
+  "loc": "I-70 WB/I-71 split, Columbus, OH",
+  "lat": 39.96,
+  "lng": -83.0,
+  "time": "Wed Dec 16, 2026 closed 6:15 a.m. reopened ~3:17 p.m. EST",
+  "src": "Columbus Dispatch/ODOT Dec16",
+  "url": "https://www.dispatch.com/story/news/traffic/2026/12/16/crash-closes-i-70-west-at-i-71-split-near-downtown-columbus/93258499007/",
+  "sum": "Tractor-trailer crash closed WB I-70/ramp, reopened afternoon. RESOLVED.",
+  "changed": "New pin Dec16 evening. (Sweep 880.) Tier2 RESOLVED.",
+  "action": "Follow ODOT.",
+  "prec": "Columbus OH (area-level)"
+},
+{
+  "n": 830,
+  "tier": 2,
+  "st": "Illinois",
+  "county": "Cook County",
+  "cat": "shooting",
+  "catLabel": "Dangerous activity \u2014 fatal home shooting",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "WIDELY REPORTED",
+  "title": "Chicago, IL West Pullman fatal home shooting",
+  "loc": "12100 block S Indiana Ave., Chicago, IL",
+  "lat": 41.68,
+  "lng": -87.62,
+  "time": "Tue Dec 15, 2026 ~11:29 p.m. CST",
+  "src": "CBS Chicago/Sun-Times via Fetchlens Dec16",
+  "url": "https://fetchlens.com/story/116381-one-dead-another-gravely-hurt-after-west-pullman-gunfire",
+  "sum": "Argument in home, 46yo died, 58yo serious, suspects fled. Distinct from earlier Chicago pin.",
+  "changed": "New pin Dec16 evening. (Sweep 881.) Tier2.",
+  "action": "Follow Chicago PD.",
+  "prec": "Chicago IL (area-level)"
 }
 ];
 var SNAPSHOT_COUNT = EVENTS.length;
@@ -19802,7 +20111,7 @@ function download(name, text, type){
   setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 400);
 }
 document.getElementById('btn-dl').addEventListener('click', function(){
-  var payload = { snapshot: 'Sheepdog — Dec 16, 2026 (morning sweep ~06:30 EST)', note: 'Public sources only; every event carries its source URL. Allegations are not findings. Live pins are not included — they belong to the live NWS/USGS feeds.', events: EVENTS.slice(0, SNAPSHOT_COUNT) };
+  var payload = { snapshot: 'Sheepdog — Dec 16, 2026 (evening sweep ~18:30 EST)', note: 'Public sources only; every event carries its source URL. Allegations are not findings. Live pins are not included — they belong to the live NWS/USGS feeds.', events: EVENTS.slice(0, SNAPSHOT_COUNT) };
   download('us-local-events-snapshot-2026-12-06.json', JSON.stringify(payload, null, 2), 'application/json');
   var lines = EVENTS.slice(0, SNAPSHOT_COUNT).map(function(ev){ return ev.n + '. [' + ev.level + ' / ' + ev.catLabel + ' / ' + ev.conf + '] ' + ev.title + '\n   ' + ev.loc + ' · ' + ev.time + '\n   ' + ev.sum + '\n   Do: ' + ev.action + '\n   Source: ' + ev.src + ' — ' + ev.url; });
   download('us-local-events-brief-2026-12-12.txt', 'SHEEPDOG — SNAPSHOT DEC 13, 2026 (MORNING SWEEP ~06:30 EST)\nPublic sources only. No pin does not mean all clear. Official warnings win.\n\n' + lines.join('\n\n'), 'text/plain');
