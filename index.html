@@ -407,7 +407,7 @@
   <div class="topbar-in">
     <span class="live-dot" aria-hidden="true"></span>
     <h1>SHEEPDOG</h1>
-    <span class="snap mono">SNAPSHOT · <b>Sun Dec 20, 2026 · Morning sweep (~06:30 EST)</b> · police blotters, NWS, USGS, NIFC, FEMA &amp; local news</span>
+    <span class="snap mono">SNAPSHOT · <b>Sun Dec 20, 2026 · Evening sweep (~18:30 EST)</b> · police blotters, NWS, USGS, NIFC, FEMA &amp; local news</span>
     <div class="top-actions">
       <button class="btn primary" id="btn-area" type="button">📍 Your area — find me</button>
       <button class="btn" id="btn-all" type="button">Show whole US</button>
@@ -502,7 +502,7 @@
       <div class="sweepcell"><b>Weather — every county, every state.</b> The National Weather Service issues alerts <b>by county and zone for all 50 states, DC, and the territories</b> — all 3,100+ counties and county-equivalents (Louisiana parishes, Alaska boroughs and census areas, independent cities). This page pulls the <b>complete national active-alerts feed</b>, not a state subset — an alert issued for any county in America is in the sweep the moment NWS publishes it.</div>
       <div class="sweepcell"><b>Earthquakes — every state.</b> The USGS feed is the <b>complete national catalog</b> (M2.5+, past day). Every quake USGS places in a US state or territory is eligible for a pin — nothing is filtered to a home region.</div>
       <div class="sweepcell"><b>Federal declarations — every state, county by county.</b> The FEMA check queries <b>all declarations nationwide</b> (emergency + major disaster, last 60 days). FEMA designates aid <b>by county</b>, and each declaration on this page names its designated counties.</div>
-      <div class="sweepcell"><b>Blotters, DOT &amp; news — an honest limit.</b> There is <b>no single public feed</b> that sweeps every county's police blotter, sheriff's log, and DOT board in real time — anyone claiming otherwise is overselling. The snapshot pins (1–924) are a <b>curated national sample</b> gathered from blotters, DOTs, wire services, and local news across the states shown — labeled as a snapshot, dated, and never presented as a live county-by-county sweep. The <b>live</b> county-level sweep is the NWS / USGS / FEMA layer above.</div>
+      <div class="sweepcell"><b>Blotters, DOT &amp; news — an honest limit.</b> There is <b>no single public feed</b> that sweeps every county's police blotter, sheriff's log, and DOT board in real time — anyone claiming otherwise is overselling. The snapshot pins (1–932) are a <b>curated national sample</b> gathered from blotters, DOTs, wire services, and local news across the states shown — labeled as a snapshot, dated, and never presented as a live county-by-county sweep. The <b>live</b> county-level sweep is the NWS / USGS / FEMA layer above.</div>
     </div></div></div>
     <div class="livegrid">
       <div class="livecell"><b>National Weather Service — active alerts</b><br><span id="live-nws-status">Loading the live feed…</span><br><span class="mono" id="live-nws-time"></span><br><a href="https://api.weather.gov/alerts/active" target="_blank" rel="noopener">api.weather.gov/alerts/active ↗</a></div>
@@ -515,7 +515,7 @@
 
   <section class="dangerlane" aria-label="Dangerous activity lane — shootings and fires">
     <h2>🚨 Dangerous activity — shootings &amp; structure fires</h2>
-    Also new this edition — 12 new pins (913-924): SoCal storm/coastal flood (913 Tier1); Mountain West snow/wind (914 Tier1); Colorado Red Flag/PSPS Mon (915 Tier1); Northeast Christmas storm forecast (916 Tier1); Guerneville explosion ~25 displaced (917); Simi M3.6 + offshore Oregon M4.3 (918-919); Kilauea paused (920); Miami-Dade fatal shooting (921); Western Alaska blizzard watch (922); Starbase TFR (923); I-70 Glenwood resolved (924). <b>Updates —</b> Colorado Springs officer-injury DISPUTED (900); Bay County one deputy improving other critical (875 Tier1); Tahoe/Mono warning (890 Tier1); Skokomish cancelled (833 Tier1); West Palm TFR (873). FEMA no new declaration found since Dec2 DR-4967-NJ; WA emergency declaration standing, major approval not verified. No new official evacuation ORDER found. <b>Status —</b> NO ongoing active-shooter found where police say ongoing. Atlanta manhunt pin 901 carried, no Dec20 update in sweep. 924 pins total, 50 states.<p>Honest limit: there is <b>NO single nationwide live crime database</b>, so this lane runs on <b>sweeps</b>, not a 10-minute live trigger like quakes and weather. Only law-enforcement / fire-department statements or 2+ reputable news outlets are pinned — never scanner chatter or social rumors alone. Active-shooter pins are shown only while police say an incident is ongoing.</p>
+    Also new this edition — 8 new pins (925-932): Washington outages peak ~23,681 (925); OHare Terminal 3 hazmat resolved (926 Tier1); Atlanta double fatal preliminary murder-suicide (927); Tulsa double fatal (928); Raleigh Food Lion suspect in custody (929); DeLand vacant-building fire resolved (930); Alaska M3.7/M3.5 (931-932). <b>Updates —</b> Colorado PSPS DECIDED Mon ~11,800 (915 Tier1); Sierra/Tahoe tonight (890 Tier1); SoCal coastal flood/high surf Mon (913 Tier1); Colorado Springs officer wounded consistently reported (900 Tier1); Brooklyn power restored water partial Fourth Ave closed (876); Glassboro arrest/charges allegations (907); Palm Beach TFR corrected FDC 6/3909 Dec17-Jan3 (873); Starbase TFR expired, Mon window CLAIMED held (923). FEMA no new declaration found; WA flood declaration dates conflict in listings, major approval NOT pinned. No new general official evacuation ORDER found. No official ZIP-code alert verified. <b>Status —</b> NO ongoing active-shooter found where police say ongoing. Atlanta manhunt pin 901 carried, no Dec20 update in sweep. 932 pins total, 50 states.<p>Honest limit: there is <b>NO single nationwide live crime database</b>, so this lane runs on <b>sweeps</b>, not a 10-minute live trigger like quakes and weather. Only law-enforcement / fire-department statements or 2+ reputable news outlets are pinned — never scanner chatter or social rumors alone. Active-shooter pins are shown only while police say an incident is ongoing.</p>
     <p><b>Two-tier pins:</b> the national map shows Tier 1 (biggest) events only. Tier 2 state/county events appear when you set your area (ZIP, GPS, or state pick) or zoom in — and they are always in the feed and in “Closest reports to you” once your area is set.</p>
   </section>
   <div class="grid2" style="margin-top:0;margin-bottom:14px">
@@ -523,7 +523,7 @@
       <details id="fresh-details">
         <summary class="boxsum">Source freshness — when each feed was actually retrieved</summary>
         <div style="margin-top:8px">
-<div class="freshrow"><span><b>Snapshot board</b> (pins 1–924) — police blotters, DOTs, NIFC, FEMA &amp; news</span><span class="when">Retrieved ~06:30 EST Dec 20 · Fixed snapshot — Sun Dec 20, 2026 · Morning sweep (~06:30 EST) · TOP ITEM: SoCal storm/coastal flood (Pin 913, Tier 1); Mountain West (Pin 914, Tier 1); Colorado PSPS (Pin 915, Tier 1); 12 new pins</span></div>
+<div class="freshrow"><span><b>Snapshot board</b> (pins 1–932) — police blotters, DOTs, NIFC, FEMA &amp; news</span><span class="when">Retrieved ~18:30 EST Dec 20 · Fixed snapshot — Sun Dec 20, 2026 · Evening sweep (~18:30 EST) · TOP ITEM: Colorado PSPS decided Mon (Pin 915, Tier 1); Sierra tonight (Pin 890, Tier 1); SoCal coastal flood (Pin 913, Tier 1); 8 new pins</span></div>
           <div class="freshrow"><span><b>National Weather Service</b> — active alerts (LIVE)</span><span class="when" id="fresh-nws">First check running…</span></div>
           <div class="freshrow"><span><b>USGS</b> — earthquakes M2.5+, past day (LIVE)</span><span class="when" id="fresh-usgs">First check running…</span></div>
           <div class="freshrow"><span><b>FEMA Open Data</b> — emergency &amp; disaster declarations (LIVE)</span><span class="when" id="fresh-fema">First check running…</span></div>
@@ -566,8 +566,9 @@
       <button class="chip" type="button" data-filter="infra" aria-pressed="false"><span class="cdot" style="background:var(--infra)"></span>Power &amp; utilities</button>
       <button class="chip" type="button" data-filter="fema" aria-pressed="false"><span class="cdot" style="background:var(--fema)"></span>Federal declarations (FEMA)</button>
     </div>
-    <p class="feed-note" id="feed-note">Showing <b>all 924 events</b> in the feed — <b>924 snapshot events (Dec 20)</b>. <b>Filters narrow the feed only — pins never disappear from the map.</b> One report can raise a flag; it never erases another. No pin near you means <b>no report in this snapshot</b>, not “all clear.”</p>
-  <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">Snapshot methodology — how this board was built</button><div class="explain-body hidden"><p class="feed-note mono" id="retrieval">SNAPSHOT — SUN DEC 20, 2026 · MORNING SWEEP (~06:30 EST): 912 pins carried forward plus 12 new pins (913-924) — SoCal storm (913 Tier1); Mountain West (914); Colorado PSPS (915). No ongoing active-shooter found. FEMA no new declaration found. 924 pins total, 50 states.
+    <p class="feed-note" id="feed-note">Showing <b>all 932 events</b> in the feed — <b>932 snapshot events (Dec 20)</b>. <b>Filters narrow the feed only — pins never disappear from the map.</b> One report can raise a flag; it never erases another. No pin near you means <b>no report in this snapshot</b>, not “all clear.”</p>
+  <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">Snapshot methodology — how this board was built</button><div class="explain-body hidden"><p class="feed-note mono" id="retrieval">SNAPSHOT — SUN DEC 20, 2026 · EVENING SWEEP (~18:30 EST): 924 pins carried forward plus 8 new pins (925-932) — Colorado PSPS decided (915 Tier1); Sierra tonight (890); SoCal coastal (913); WA outages (925). No ongoing active-shooter found. FEMA no new declaration found. 932 pins total, 50 states.
+Prior check — SNAPSHOT — SUN DEC 20, 2026 · MORNING SWEEP (~06:30 EST): 912 pins carried forward plus 12 new pins (913-924) — SoCal storm (913 Tier1); Mountain West (914); Colorado PSPS (915). No ongoing active-shooter found. FEMA no new declaration found. 924 pins total, 50 states.
 Prior check — SNAPSHOT — SAT DEC 19, 2026 · EVENING SWEEP (~18:30 EST): 899 pins carried forward plus 13 new pins (900-912) — Atlanta manhunt ongoing (901 Tier1); western storm (833); I-64 Afton (793). No ongoing active-shooter found. FEMA no new declaration found. 912 pins total, 50 states.
 Prior check — SNAPSHOT — SAT DEC 19, 2026 · MORNING SWEEP (~06:30 EST): 887 pins carried forward plus 12 new pins (888-899) — Bay County confirmed (875); PNW river (833); I-64 Afton (793). No ongoing active-shooter found. FEMA no new declaration found. 899 pins total, 50 states.
 Prior check — SNAPSHOT — FRI DEC 18, 2026 · EVENING SWEEP (~18:30 EST): 874 pins carried forward plus 13 new pins (875-887) — Bay County resolved (875); PNW river (833); St Johns flooding (883). No ongoing active-shooter found. FEMA no new declaration verified. 887 pins total, 50 states.
@@ -667,7 +668,7 @@ Prior check — SNAPSHOT — FRI DEC 11, 2026 · MORNING SWEEP (~06:30 EST): 648
           </div>
         </div>
       </details>
-            <div class="tiernote"><b>How the two tiers work:</b> Zoomed out on the whole US, the map shows <b>Tier 1 — the biggest national events</b> only, so it stays uncluttered. Enter a ZIP, use GPS, pick a state, or zoom into an area and <b>Tier 2 — state &amp; county events for that area</b> appear on the map too. An area lookup reveals local pins in that state and within about 500 miles of it, so you may also see local pins from neighboring states. The feed below always lists <b>all 924 pins</b> with a Tier 1 / Tier 2 tag — nothing is hidden from the feed. <b>No official ZIP-level alerts found from official guidance in this sweep.</b></div>
+            <div class="tiernote"><b>How the two tiers work:</b> Zoomed out on the whole US, the map shows <b>Tier 1 — the biggest national events</b> only, so it stays uncluttered. Enter a ZIP, use GPS, pick a state, or zoom into an area and <b>Tier 2 — state &amp; county events for that area</b> appear on the map too. An area lookup reveals local pins in that state and within about 500 miles of it, so you may also see local pins from neighboring states. The feed below always lists <b>all 932 pins</b> with a Tier 1 / Tier 2 tag — nothing is hidden from the feed. <b>No official ZIP-level alerts found from official guidance in this sweep.</b></div>
       <div class="basemap-note hidden" id="basemap-note" role="status" aria-live="polite"></div>
       <div id="map" role="application" aria-label="Interactive map of local events across the United States"></div>
       <div class="pointpanel hidden" id="point-panel">
@@ -749,9 +750,9 @@ Prior check — SNAPSHOT — FRI DEC 11, 2026 · MORNING SWEEP (~06:30 EST): 648
       <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">Read the house rules — confidence &amp; claim strength explained</button><div class="explain-body hidden"><ul>
         <li><b>Official warnings win.</b> If the National Weather Service, your sheriff, or your city says move, shelter, or avoid an area — do that. This board never overrules them.</li>
         <li><b>Your area is wherever you are.</b> The board opens on the whole US and never assumes a home state. The Your area panel personalizes from your device's location (with your permission), a state you pick, or a ZIP you check — in any state. Your coordinates are never stored.</li>
-        <li><b>The live sweep is national and county-level; the snapshot is a sample.</b> Live NWS alerts cover every county in every state; live USGS and FEMA checks are nationwide. The 924 snapshot pins are a curated, dated sample from blotters, DOTs, and news — no honest page can claim a real-time sweep of every county blotter, and this one doesn't.</li>
+        <li><b>The live sweep is national and county-level; the snapshot is a sample.</b> Live NWS alerts cover every county in every state; live USGS and FEMA checks are nationwide. The 932 snapshot pins are a curated, dated sample from blotters, DOTs, and news — no honest page can claim a real-time sweep of every county blotter, and this one doesn't.</li>
         <li><b>Corroborate, never veto.</b> Every pin shows its confidence: <b>Verified</b> (official source in its own lane), <b>Corroborated</b> (2+ independent origins), or <b>Single-source</b> (one report — treat as a flag to check, not a fact). Ten outlets repeating one post still count as one origin.</li>
-        <li><b>No pin ≠ all clear.</b> This is a snapshot of what blotters, wire services, and agencies had published by the morning sweep (~06:30 EST) on Dec 13 — 705 of them carried forward from the Dec 12 evening board, updated in place where each pin notes it.</li>
+        <li><b>No pin ≠ all clear.</b> This is a snapshot of what blotters, wire services, and agencies had published by the evening sweep (~18:30 EST) on Dec 20 — 924 of them carried forward from the Dec 20 morning board, updated in place where each pin notes it.</li>
         <li><b>Two tiers.</b> Tier 1 pins are the biggest national events and show on the zoomed-out US map. Tier 2 pins are state/county events — hidden on the national map, revealed for your area by ZIP, GPS, state pick, or zoom-in, and always listed in the feed with a Tier tag.</li>
         <li><b>Dangerous-activity lane.</b> Shootings and structure fires are pinned only from police/fire statements or 2+ reputable outlets. Ongoing active-shooter pins show only while police say ongoing. There is no nationwide live crime database, so this lane runs on sweeps, not the 10-minute poll.</li>
         <li><b>Claim labels.</b> <b>CONFIRMED</b> = primary/official source or technical check plus corroboration. <b>WIDELY REPORTED</b> = 2+ reputable outlets or a single fire/police-sourced report as noted. <b>CLAIMED — PROVISIONAL</b> = single-source, not confirmed — treat as a flag to check.</li>
@@ -766,7 +767,7 @@ Prior check — SNAPSHOT — FRI DEC 11, 2026 · MORNING SWEEP (~06:30 EST): 648
       <h2>The national picture, Dec 11</h2>
 <p><b>St. Johns River — still at record flood.</b> NWS Melbourne flood warnings were reissued Fri Dec 11 about 10:44–10:52 a.m. EST until further notice. Astor 4.1 ft (major flood), DeLand 6.2 ft (several weeks to fall below major flood), above Lake Harney 11.7 ft; Cocoa was 17.08 ft at 3:15 a.m. EST Fri (provisional via Nivelmap mirror), still above flood stage (16.00 ft) and in major flood, declining very slowly. No evacuation order found. Crest was 18.77 ft ~1:30 a.m. Nov 21 (provisional, above the 1953 record 17.55 ft). Flood Warnings for all five St. Johns River points (Astor, DeLand, Sanford, Geneva, Cocoa) have expired, but the river remains in major flood. Point readings (Dec 2 statements, latest readable): DeLand 6.5 ft, forecast crest 6.6 ft late this week, above the former record crest; Sanford 9.2 ft (record exceeded, steady through Sat); Above Lake Harney (Geneva) 12.8 ft (record exceeded, very slow decline); Astor 4.3 ft (flood stage 2.3 ft), steady into the weekend, falling to ~4.1 ft mid-next week; SR-46 water-covered near Jungle/Prevatt Rds. DR-4956-FL was DECLARED Nov 24 (Individual Assistance for Brevard, Indian River, Martin, Okeechobee, Palm Beach and St. Lucie; debris removal and emergency protective measures also approved; FEMA press release Nov 24). DR-4957-FL was DECLARED Nov 26 — Florida's second request (Nov 17–20 flooding) APPROVED: Individual Assistance for Brevard and Broward counties ONLY; Public Assistance for Brevard, Broward, Flagler, Indian River, Orange, Putnam, Seminole and Volusia (incident begin Nov 16). Palm Bay Estates evacuations: mandatory evacuation for ~65 homes ordered Thu Nov 19; NOT verified whether the order is still in effect as of Dec 6 — last confirmation of 'still in effect' is Tue Nov 24; do not report it as current or lifted. Seminole County officials say flooding may not fully recede until Christmas. (Pin 23.)</p>
 <p><b>Severe weather — Thanksgiving nor'easter moved on; recovery continues; outages ~222 in PA; WSSC lift CONFIRMED.</b> The storm peaked Thu Nov 26 and has moved on. Power outages fell from ~935,000 at the Thu-evening peak to 671,178 Fri 6:09 a.m. CT, ~335,000–357,000 Fri evening, ~185,000–201,000 Sat morning (MassOutage 200,789 at 09:50 UTC; weatheralertsmap 185,286 at 2:28 a.m. EST), ~31,500 in PA at ~4:29 p.m. EST Sat, and ~12,373 in PA at ~4:38 a.m. EST Sun (Steagall tracker: PECO 3,308; PPL 7,193), and ~2,961 in PA at ~6:32 p.m. EST Sun (Steagall tracker), and ~4,834 in PA at ~6:27 a.m. EST Mon (Steagall tracker: FirstEnergy PA 2,901; PECO 1,100; PPL 830) — new wind-related outages overnight, and ~3,686 in PA at ~6:27 p.m. CST Mon (Steagall tracker: PPL 1,555; FirstEnergy 1,409; PECO 721; Duquesne Light 1) — DOWN from this morning, and ~1,907 in PA at ~6:32 p.m. EST Tue (Steagall tracker, 84 active outages) — DOWN from ~3,686 Mon evening, and ~1,745 in PA at ~6:30 a.m. EST Wed Dec 2 (Steagall tracker) — DOWN from ~1,907 Tue evening, and ~617 in PA at ~6:30 p.m. EST Wed Dec 2 (Steagall tracker) — DOWN from ~1,745 Wed morning, and ~135 in PA at ~6:30 a.m. EST Thu Dec 3 (Steagall tracker) — DOWN from ~617 Wed evening, and ~694 in PA at ~6:30 p.m. EST Thu Dec 3 (Steagall tracker) — UP from ~135 this morning, and ~238 in PA at ~6:30 a.m. EST Fri Dec 4 (Steagall tracker) — DOWN from ~694 Thu evening, and ~1,109 in PA at ~6:27 p.m. EST Fri Dec 4 (Steagall tracker, 47 active outages) — UP sharply from ~238 this morning, and ~688 in PA at ~6:30 a.m. EST Sat Dec 5 (Steagall tracker, 36 active outages) — DOWN from ~1,109 Fri evening, and ~562 in PA at ~6:32 p.m. EST Sat Dec 5 (Steagall tracker, 35 active outages) — DOWN from ~688 this morning, and ~231 in PA at ~6:27 a.m. EST Sun Dec 6 (Steagall tracker, 34 active outages) — DOWN from ~562 Sat evening, and ~2,224 in PA at ~6:32 p.m. EST Sun Dec 6 (Steagall tracker, 51 active outages) — UP sharply from ~231 this morning, and ~14,748 in PA at ~6:27 a.m. EST Mon Dec 7 (Steagall tracker, 243 active outages) — UP sharply from ~2,224 Sun evening, and ~26,703 in PA at ~6:28 p.m. EST Mon Dec 7 (Steagall tracker, 912 active outages) — UP sharply from ~14,748 this morning, and ~9,363 in PA at ~6:22 a.m. EST Tue Dec 8 (Steagall tracker, 430 active outages) — DOWN sharply from ~26,703 Mon evening; 48h peak 28,252, and ~1,839 in PA at ~6:35 p.m. EST Tue Dec 8 (Steagall tracker, 102 active outages) — DOWN sharply from ~9,363 this morning, and ~2,499 in PA at ~6:30 a.m. EST Wed Dec 9 (Steagall tracker, 43 active outages) — UP from ~1,839 Tue evening, and ~900 in PA at ~6:30 p.m. EST Wed Dec 9 (Steagall tracker, 48 active outages) — DOWN sharply from ~2,499 this morning, and ~488 in PA at ~6:30 a.m. EST Thu Dec 10 (Steagall tracker, 25 active outages) — DOWN sharply from ~900 Wed evening, and ~1,595 in PA at ~6:30 p.m. EST Thu Dec 10 (Steagall tracker, 24 active outages) — UP sharply from ~488 this morning. This morning PA outages were down sharply to ~222 customers across 10 active outages. Restoration: PPL says &gt;181,000 customers lost power since Thu; full restoration could run to Mon Nov 30 for some. WSSC Water LIFTED its Essential Water Use Only request at 8:30 a.m. Fri Nov 27 for all 1.9M customers in Montgomery and Prince George's counties, MD — CONFIRMED from WSSC's own final-update page — both filtration plants are producing safe drinking water and the system is operating normally. (The Philadelphia boil-water advisory is a SEPARATE item — Pin 420: ~18,000 accounts in upper West Philadelphia; LIFTED Sat morning Nov 28 after clean second-round tests — pin CLOSED.) New Jersey's statewide State of Emergency ran through Fri Nov 27. SPC Day 1 (Sun Dec 6, valid 061200Z–071200Z): ENHANCED RISK of severe thunderstorms across portions of the Southeast into the Ohio and Tennessee Valleys — several damaging wind gusts possible east of the lower Mississippi Valley into the Appalachians and Mid-Atlantic; a few tornadoes (one or two potentially strong) possible over the Tennessee Valley into the Southeast. The outbreak is over: SPC Dec 9 reports (reporting day closed 1159Z Dec 10; zero at the last read): ZERO tornado, ZERO hail, ZERO wind reports filed. SPC Dec 10 reports (reporting day still open): 0 tornado, 0 hail, 1 wind (Grover, NC — possible tornado, trees/power lines down); ONE Tornado Warning was active at the 18:30 read (Union County, NC) — expired by the evening build; ZERO Tornado Watches, ZERO Flash Flood Warnings at the 18:30 read. SPC Dec 8 reports (reporting day closed): ZERO tornado, ZERO hail, ZERO wind reports filed. SPC Dec 6 reports (final): 15 unique tornadoes (16 rows) — 3 late filings: brief EF0s near Pittsburg IL and Midway IL, and a confirmed EF0 at Canton MI (75 mph, 0.5 mi); hail final 6 reports; wind 152 rows. SPC Day 1 TODAY (Thu Dec 10): NO SEVERE THUNDERSTORM AREAS FORECAST — no severe threat anywhere in the CONUS. SPC Day 2 (Fri Dec 11): NO SEVERE THUNDERSTORM AREAS FORECAST — thunderstorms not expected anywhere in the CONUS. SPC storm reports for Dec 4 (now complete, 1200Z–1159Z): 11 tornado reports (8 MS — Clinton ×4 incl. the 1251 UTC report, Ratliff Ferry, Johns, Cross Roads, Polkville — + 2 GA, Saffold + Hentown — + 1 AL, Silverhill/Clay City, 11:42 UTC, pinned as 522), 0 hail, 0 wind. SPC Dec 5 reports (reporting day closed 1159Z Dec 6): 11 tornado (Snyder, TX filed; Randlett, OK and Shreveport, LA still NOT filed), 44 hail (largest 4.00 in at Ravia, OK), 24 wind. Tornadoes: Burkburnett, TX (5:03 p.m. CST; 10 homes severely damaged); Davis/Sulphur, OK (6:25 p.m.; 5 homes destroyed); Marlow, OK (6:33 p.m.; structural damage, semi overturned on US-81); Maysville/Wayne, OK (4:29 p.m.; captured on live broadcast); Roff/northwestern Ada, OK (7:12 p.m.; 1 home destroyed); Toltec Mounds, AR (9:52 p.m.; garage roof blown off, outbuilding destroyed); Siloam Springs, AR (~12:25 a.m. Dec 6; now rated EF3, 200+ buildings damaged/destroyed, 36 injured, no deaths — NWS Tulsa survey issued Sun evening: 135–145 mph, 5.4-mile path); Kamay, TX (5:39 p.m.) and Iowa Park, TX (5:50 p.m.), brief, no damage reported; Snyder, TX (3:08 p.m.; Scurry County EM dashcam video). No deaths reported anywhere in the outbreak as of the read. SPC Dec 6 reports (final): 15 unique tornadoes (16 rows), hail max 2.00 in (Patterson/Des Arc, Wayne Co MO), 152 wind reports (mostly trees/power lines down across GA/AL/TN/SC/KY/NC/OH/PA), wind max 64 mph (Lakefront New Orleans ASOS). Tornadoes: Birmingport, AL (1:15 p.m. CST; structure damage, likely tornado; Jefferson County tornado rated at least EF0); Legion Field/Birmingham, AL (1:49 p.m. CST; warehouse roof off Finley Blvd, TDS; now survey-confirmed EF0, 1.5 mi, 70 mph); Gordonville, AL (5:22 p.m. CST; TDS only, no damage reported; EF rating pending); plus 3 late filings: brief EF0s near Pittsburg, IL and Midway, IL, and a confirmed EF0 at Canton, MI (75 mph, 0.5 mi) — HELD, SPC-only, not pinned. SPC Dec 7 reports (reporting day closed): ZERO tornado, ZERO hail, ZERO wind reports filed. SPC Dec 3 storm reports (now complete): 1 tornado — Silverhill/Clay City, Baldwin Co AL, 11:42 UTC (5:42 a.m. CST). CORRECTION to the Dec 4 morning file: the morning sweep's 'ZERO tornado reports Dec 3' was correct at its 11:30 UTC read time, but the Silverhill tornado touched down at 11:42 UTC, twelve minutes later; it is pinned as 522, not a morning miss. Also 1 hail report (Harrison Co TX) and 7 wind reports on the Dec 3 page. A Tornado Warning ran 5:20–5:45 p.m. CST for south central Walton County, FL (Santa Rosa Beach; radar-indicated rotation, no touchdown or damage confirmed) — EXPIRED, past event; pin CLOSED Nov 30 (Pin 447). NHC Tropical Weather Outlook (Central Pacific, issued 8:00 p.m. HST Mon Nov 30): no tropical cyclone formation expected in the next 7 days; this is the last regularly scheduled outlook of the 2026 hurricane season — special outlooks only if conditions warrant. Flash Flood Warnings: 0 active at ~06:27 EST Fri; Flood Warnings: 11 in effect (Skokomish River at Potlatch, WA until Dec 11, 10:00 p.m. PST, minor; FL St. Johns basin five points, major flood until further notice; Cache River, AR; Big Black River at West, MS until Dec 12 noon CT; Maricopa, AZ dam-release warnings until Dec 12, 11:00 a.m. MST). Winter Storm Warning: 8 in the WA/OR Cascades until Dec 11, 10:00 p.m. PST; High Wind Warning: 6. The Coconino/Navajo, AZ warning (until Dec 9, 11:00 p.m. MST) is GONE from the feed — treat as expired. The St. Johns River gauges in FL remain in major flood. The George/Greene County and Wolf River flood warnings in Mississippi are NO LONGER LISTED (expired or cancelled). NWS filtered morning read: ZERO Tornado Warnings, ZERO Flash Flood Warnings, ZERO Severe Thunderstorm Warnings, ZERO Tsunami/Hurricane Warnings. Flood Warnings: 11. Winter Storm Warning: 8; High Wind Warning: 6. Records (unchanged): Cape May, NJ broke its all-time record high-water mark; Norfolk, VA (Sewell's Point) measured its highest storm tide since Hurricane Isabel in Sep 2003; Wachapreague, VA topped its 2006 record by 1.5+ ft; Duck, NC tidal gauge set a preliminary all-time record. Macy's Thanksgiving Day Parade RAN Sat Nov 28, 8:30 a.m. ET — postponed from Thu, first time in its 100-year history; no incidents in sources read. (Pin 305.)</p>
-<p><b>Also new this edition — 12 new pins (913-924): SoCal storm/coastal flood (913 Tier1); Mountain West snow/wind (914 Tier1); Colorado Red Flag/PSPS Mon (915 Tier1); Northeast Christmas storm forecast (916 Tier1); Guerneville explosion ~25 displaced (917); Simi M3.6 + offshore Oregon M4.3 (918-919); Kilauea paused (920); Miami-Dade fatal shooting (921); Western Alaska blizzard watch (922); Starbase TFR (923); I-70 Glenwood resolved (924). <b>Updates —</b> Colorado Springs officer-injury DISPUTED (900); Bay County one deputy improving other critical (875 Tier1); Tahoe/Mono warning (890 Tier1); Skokomish cancelled (833 Tier1); West Palm TFR (873). FEMA no new declaration found since Dec2 DR-4967-NJ; WA emergency declaration standing, major approval not verified. No new official evacuation ORDER found. <b>Status —</b> NO ongoing active-shooter found where police say ongoing. Atlanta manhunt pin 901 carried, no Dec20 update in sweep. 924 pins total, 50 states.</p>
+<p><b>Also new this edition — 8 new pins (925-932): Washington outages peak ~23,681 (925); OHare Terminal 3 hazmat resolved (926 Tier1); Atlanta double fatal preliminary murder-suicide (927); Tulsa double fatal (928); Raleigh Food Lion suspect in custody (929); DeLand vacant-building fire resolved (930); Alaska M3.7/M3.5 (931-932). <b>Updates —</b> Colorado PSPS DECIDED Mon ~11,800 (915 Tier1); Sierra/Tahoe tonight (890 Tier1); SoCal coastal flood/high surf Mon (913 Tier1); Colorado Springs officer wounded consistently reported (900 Tier1); Brooklyn power restored water partial Fourth Ave closed (876); Glassboro arrest/charges allegations (907); Palm Beach TFR corrected FDC 6/3909 Dec17-Jan3 (873); Starbase TFR expired, Mon window CLAIMED held (923). FEMA no new declaration found; WA flood declaration dates conflict in listings, major approval NOT pinned. No new general official evacuation ORDER found. No official ZIP-code alert verified. <b>Status —</b> NO ongoing active-shooter found where police say ongoing. Atlanta manhunt pin 901 carried, no Dec20 update in sweep. 932 pins total, 50 states.</p>
 <p><b>Fire — Dugger, AL 567 ac / 90% contained; Little Ridge, VA 1,507 ac / 100% contained; Apperson fire, OK 311 ac / 50% (Dec 1 IMSR); White Oak Flat 100% CONTAINED, closure lifted; Bee Haven + Wild River off the large-uncontained list but still active.</b> Little Ridge (Highland Co., VA): 1,507 acres, 100% contained (WFIGS feed, Dec 6, 07:30 UTC) — 12 miles SW of Monterey, VA; no longer in the Dec 5 IMSR incident table (routine reporting ended). Dugger Fire (Cleburne Co., AL): 567 acres, 90% contained (WFIGS feed, Dec 6; was 87% in the Dec 4 assessment); 5 miles SE of Piedmont, AL; threatened residences and trail closures; staffing down to 37 personnel. White Oak Flat (Alleghany Co., VA): 2,237 acres, 100% contained (NIFC feed, since Nov 27; final report Dec 1); the Forest Service closure order has been lifted. The Dec 1 IMSR figure (~1,000 ac, est. containment Dec 5) is superseded. Bee Haven (2), FL: 2,060 acres, 90% contained (Nov 26 data) — still listed active Nov 27, 4:43 p.m.; off the NIFC large-uncontained list but still active, NOT contained. Wild River, NH: 821 acres, 75% contained (Nov 24 data) — “winding down,” no measurable growth in 24h, 7 personnel; Wild River Road closure still in effect; off the NIFC large-uncontained list but still active, NOT contained. Nationally: NIFC National Fire News (read Dec 5) — Hagen Fire, OR, 61,380 acres, the largest active fire nationally; page still not directly readable (JS-rendered); NW FireWatch's latest IMSR article is still the Dec 2 piece (Dec 1 figures); 373 firefighters/support personnel assigned nationwide (Nov 27 figures); large fires named are Dugger (AL) and Little Ridge (VA) — White Oak Flat is now 100% contained. Apperson, OK (Osage Agency/BIA, 2 mi W of Burbank) — 311 ac, 50% contained (Dec 1 IMSR). Berry Farm West, TX (167 ac) is 100% contained; National Preparedness Level 1. YTD: 70,751 fires, 9,505,092 acres (Nov 27 report — not re-read this sweep). SPC Day 1 + Day 2 Fire Weather Outlooks: NO CRITICAL AREAS — fire-weather concerns low across CONUS. Hagen Fire, OR (61,380 acres) is NOT pinned — not verified as new; noted here only. (Pins 2, 7, 256, 272, 361.)</p>
 <p><b>FEMA —</b> Open API VERIFIED this morning via v2 (v1 still returns 404); filtered query for declarations dated Dec 3–11 returned count 0. CORRECTION: nine declarations are dated Dec 1, 2026 — DR-4958-KS (severe storms/straight-line winds), DR-4959-WA (wildfires — pinned as Pin 506), DR-4960-SD (severe storm/straight-line winds), DR-4961-WA (wildfires, tribal), DR-4962-WA (wildfires, tribal), DR-4963-AL (Hurricane Isaias, incident period Oct 7–12; Public Assistance for 23 Alabama counties — Baldwin, Barbour, Butler, Choctaw, Clarke, Coffee, Conecuh, Covington, Crenshaw, Dale, Dallas, Escambia, Geneva, Henry, Houston, Lowndes, Marengo, Monroe, Perry, Pike, Sumter, Washington and Wilcox; Individual Assistance and Hazard Mitigation funding remain under review), DR-4964-NM (severe storms/flooding associated with Hurricane Polo), DR-4965-KS (severe storms, straight-line winds, tornadoes, flooding), DR-4966-CO (severe storms, flooding, landslides, mudslides). The Dec 3 morning edition's 'no new declarations Dec 1–Dec 3' was based on a top-5-by-date query that returned only DR-4963 rows. DR-4967-NJ was declared Dec 2 (severe storms Sep 25–27; Atlantic, Cape May, Monmouth). No declarations dated Dec 3, 4, 5, 6, 7, 8, 9, 10 or 11. DR-4957-FL was DECLARED Nov 26 (severe storms and flooding, incident begin Nov 16; Individual Assistance for Brevard and Broward counties ONLY; Public Assistance for Brevard, Broward, Flagler, Indian River, Orange, Putnam, Seminole and Volusia — Florida's second flooding request, APPROVED). DR-4956-FL DECLARED Nov 24 (Individual Assistance for Brevard, Indian River, Martin, Okeechobee, Palm Beach and St. Lucie; debris removal + emergency protective measures also approved; FEMA press release Nov 24). A Dec 3 story about '$100M FEMA flood aid for Florida' re-announces the Nov 24 (DR-4956-FL) and Nov 26 (DR-4957-FL) declarations — not a new declaration. President Trump held a signing event at Mar-a-Lago on Thu Nov 26 expediting ~$100M in FEMA funding — the DR-4956 declaration itself was approved Nov 24; do NOT report Nov 26 as the DR-4956 declaration date. EM-3661-IA emergency declaration covers the Middletown, IA detonation (lead-azide response; all-clear confirmed evening Nov 25). (Pins 23, 233, 491, 506.)</p>
 <p><b>TFRs —</b> notable Dec 11 evening: Doral, FL G20 restrictions Dec 13–14 (NORAD/FAA; some news windows differ — use the NOTAM); Palm Beach VIP TFR Sat Dec 12–Jan 3, 2027 (end date WIDELY REPORTED); Aiken, SC hazard TFR 6/2595 Dec 11–13, cause not stated and not speculated on; Lisbon, ND incident TFR 6/2525 still in effect to Dec 12, 7:00 p.m. CT, incident still unidentified and held. (Pin 362.)</p>
@@ -814,7 +815,7 @@ Prior check — SNAPSHOT — FRI DEC 11, 2026 · MORNING SWEEP (~06:30 EST): 648
   </section>
 
   <footer>
-    <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">About this snapshot — full notes</button><div class="explain-body hidden"><p style="margin:0">Snapshot built Sunday, December 20, 2026 — morning sweep (~06:30 EST) — from the public sources above: 912 pins carried forward from the Dec 19 evening board (updated in place where noted) plus 12 new pins (Pins 913–924) — 924 pins total. The snapshot pins (1–924) do not change; the LIVE layer refreshes itself in your browser every 10 minutes from the NWS and USGS feeds, with the retrieval time shown on each live pin and in the live panel. The live sweep covers all 50 states and every county through those national feeds; the snapshot is a curated national sample gathered from blotters, DOTs, wire services, and local news across the states. Your-area personalization uses your device location only in your browser for the current session — it is never stored or sent anywhere except the public place-name lookups named in Sources. This page is not an emergency service — for anything urgent, use 911, weather.gov, and your local emergency management. Event locations are city/county-level except USGS epicenters. Allegations in police items are charges or reports, not findings — everyone named is presumed innocent unless a court says otherwise.</p></div></div>
+    <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">About this snapshot — full notes</button><div class="explain-body hidden"><p style="margin:0">Snapshot built Sunday, December 20, 2026 — evening sweep (~18:30 EST) — from the public sources above: 924 pins carried forward from the Dec 20 morning board (updated in place where noted) plus 8 new pins (Pins 925–932) — 932 pins total. The snapshot pins (1–932) do not change; the LIVE layer refreshes itself in your browser every 10 minutes from the NWS and USGS feeds, with the retrieval time shown on each live pin and in the live panel. The live sweep covers all 50 states and every county through those national feeds; the snapshot is a curated national sample gathered from blotters, DOTs, wire services, and local news across the states. Your-area personalization uses your device location only in your browser for the current session — it is never stored or sent anywhere except the public place-name lookups named in Sources. This page is not an emergency service — for anything urgent, use 911, weather.gov, and your local emergency management. Event locations are city/county-level except USGS epicenters. Allegations in police items are charges or reports, not findings — everyone named is presumed innocent unless a court says otherwise.</p></div></div>
   </footer>
 </div>
 
@@ -16350,7 +16351,7 @@ var EVENTS = [
   "src": "NWS Melbourne/Tampa/Jacksonville/Tallahassee watches via Phaenyx Dec 13 \u00b7 BeInsure Dec 13 \u00b7 WPC Excessive Rainfall Discussion Dec 13 \u00b7 NWS offices Dec 13 \u00b7 SignalData Dec 13 \u00b7 NWS Jacksonville/Melbourne/Tampa Bay Dec 13-14",
   "url": "https://phaenyx.com/united-states/alerts/central-florida-flood-watch-2026-12-13",
   "sum": "Update Dec 14, 2026 (morning): EXTENDED: Flood Watches through Tue evening in parts of FL; St. Johns River near DeLand major flood 6.0 ft (major stage 5.3), Sanford/Lake Harney major; St. Marys River forecast above flood stage Tue. See Pin 739. Update Dec 13, 2026 (evening): Flood Watches in effect from 6 p.m. EST Sun: Tampa Bay to 7 a.m. Tue 3-6/locally 10 in.; Melbourne Sun eve-late Mon 2-4/localized 4-8; Jacksonville 6 p.m. Sun-6 a.m. Tue 3-6/locally 9; Tallahassee through late Mon 3-6/isolated over 8. No state emergency declaration/evacuation found. Widespread 3-6 in. rain; Tampa Bay locally to 10 in., east-central localized 4-8 in., NE FL local to 9 in., Panhandle isolated over 8 in. WPC Day 1 Slight excessive-rainfall risk, Day 2 Slight N/central FL + coastal GA/SC/NC, Moderate upgrade cannot be ruled out. Jacksonville office: extensive street flooding expected. Compounds St. Johns River major flooding (Pin 23). No evacuation order/route issued found. SPC watches rechecked Sun morning: none in effect yet.",
-  "changed": "UPDATE Dec 14 morning: EXTENDED: Flood Watches through Tue evening in parts of FL; St. Johns River near DeLand major flood 6.0 ft (major stage 5.3), Sanford/Lake Harney major; St. Marys River forecast above flood stage Tue. See Pin 739. UPDATE Dec 13 evening: Flood Watches in effect from 6 p.m. EST Sun: Tampa Bay to 7 a.m. Tue 3-6/locally 10 in.; Melbourne Sun eve-late Mon 2-4/localized 4-8; Jacksonville 6 p.m. Sun-6 a.m. Tue 3-6/locally 9; Tallahassee through late Mon 3-6/isolated over 8. No state emergency declaration/evacuation found. New pin in the Dec 13 morning sweep. (Sweep item 756.) Tier 1.",
+  "changed": "UPDATE Dec 14 morning: EXTENDED: Flood Watches through Tue evening in parts of FL; St. Johns River near DeLand major flood 6.0 ft (major stage 5.3), Sanford/Lake Harney major; St. Marys River forecast above flood stage Tue. See Pin 739. UPDATE Dec 13 evening: Flood Watches in effect from 6 p.m. EST Sun: Tampa Bay to 7 a.m. Tue 3-6/locally 10 in.; Melbourne Sun eve-late Mon 2-4/localized 4-8; Jacksonville 6 p.m. Sun-6 a.m. Tue 3-6/locally 9; Tallahassee through late Mon 3-6/isolated over 8. No state emergency declaration/evacuation found. New pin in the Dec 20 evening sweep. (Sweep item 756.) Tier 1.",
   "action": "Follow NWS Tampa Bay/Melbourne/Jacksonville/Tallahassee.",
   "prec": "Central Florida (area-level)"
 },
@@ -16372,7 +16373,7 @@ var EVENTS = [
   "src": "Las Vegas Metropolitan Police Department Dec 12 (official, single source read)",
   "url": "https://www.lvmpd.com/Home/Components/News/News/3312/263",
   "sum": "LVMPD says the man rammed his ex-girlfriend vehicle, pulled her out and began stabbing her; an arriving officer shot him and he died at a hospital, victim critical, no officers injured. LVMPD 12th officer-involved shooting of 2026. Not ongoing.",
-  "changed": "New pin in the Dec 13 morning sweep. (Sweep item 757.) Tier 2 \u2014 single official source, labeled.",
+  "changed": "New pin in the Dec 20 evening sweep. (Sweep item 757.) Tier 2 \u2014 single official source, labeled.",
   "action": "Follow LVMPD.",
   "prec": "Las Vegas Blvd & Russell Rd (area-level)"
 },
@@ -16394,7 +16395,7 @@ var EVENTS = [
   "src": "Louisiana First News Dec 12 \u00b7 WBRZ Dec 12",
   "url": "https://www.louisianafirstnews.com/news/local-news/crime/police-baton-rouge-shooting-leaves-1-dead-2-injured/",
   "sum": "Shooting inside a home left one person dead and two injured, police confirmed Sat night. No suspect, motive, or identities released in reporting read. Not an active-shooter alert.",
-  "changed": "New pin in the Dec 13 morning sweep. (Sweep item 758.) Tier 2.",
+  "changed": "New pin in the Dec 20 evening sweep. (Sweep item 758.) Tier 2.",
   "action": "Follow Baton Rouge police.",
   "prec": "Lockhaven Ave (area-level)"
 },
@@ -16416,7 +16417,7 @@ var EVENTS = [
   "src": "Inside the Trades compilation Dec 13 summarizing NBC Los Angeles/CBS Los Angeles/CHP log (direct pages UNREAD)",
   "url": "https://insidetradesnews.com/news/2026-12-12-fontana-ca-i10-stalled-car-fiery-crash",
   "sum": "CHP says a stalled vehicle in a lane was struck, setting off further collisions; three vehicles burned. At least one person died, another hospitalized with a back injury. Death toll not settled \u2014 one unread headline reported two dead; pinned as at least one.",
-  "changed": "New pin in the Dec 13 morning sweep. (Sweep item 759.) Tier 2 \u2014 death toll unsettled, labeled.",
+  "changed": "New pin in the Dec 20 evening sweep. (Sweep item 759.) Tier 2 \u2014 death toll unsettled, labeled.",
   "action": "Follow CHP.",
   "prec": "I-10 Fontana (area-level)"
 },
@@ -16438,7 +16439,7 @@ var EVENTS = [
   "src": "True News compilation Dec 13 of CBS Philadelphia/6abc/NBC10 citing Philadelphia Fire Department",
   "url": "https://truenews.bagleyenterprises.net/stories/1750",
   "sum": "Fire began upstairs and spread to two adjoining rowhomes; a man was found dead on the upper level and 10 people displaced. Firefighter injury counts conflict across outlets \u2014 not stated as settled.",
-  "changed": "New pin in the Dec 13 morning sweep. (Sweep item 760.) Tier 2.",
+  "changed": "New pin in the Dec 20 evening sweep. (Sweep item 760.) Tier 2.",
   "action": "Follow Philadelphia Fire Department.",
   "prec": "Griscom St Frankford (area-level)"
 },
@@ -16460,7 +16461,7 @@ var EVENTS = [
   "src": "Vicksburg Daily News Dec 13 quoting Fire Chief (single source read)",
   "url": "https://vicksburgnews.com/one-dead-openwood-lane-fire-one-dead-in-openwood-lane-fire/",
   "sum": "Firefighters found a home and two cars burning; after knockdown and entry, Fire Chief Trey Martin confirmed one fatality inside. Believed started near rear of home; under investigation.",
-  "changed": "New pin in the Dec 13 morning sweep. (Sweep item 761.) Tier 2 \u2014 single source, labeled.",
+  "changed": "New pin in the Dec 20 evening sweep. (Sweep item 761.) Tier 2 \u2014 single source, labeled.",
   "action": "Follow Vicksburg Fire Department.",
   "prec": "Openwood Ln (area-level)"
 },
@@ -16482,7 +16483,7 @@ var EVENTS = [
   "src": "Atlanta Police Department Dec 12 (official) \u00b7 FOX 5 Atlanta Dec 12",
   "url": "https://www.atlantapd.org/Home/Components/News/News/9949/",
   "sum": "Atlanta Police found a 31-year-old man with a gunshot wound, pronounced deceased at scene; homicide investigation continuing, no suspect information in APD release. Dec 12 catch-up, held item now verified.",
-  "changed": "New pin in the Dec 13 morning sweep. (Sweep item 762.) Tier 2.",
+  "changed": "New pin in the Dec 20 evening sweep. (Sweep item 762.) Tier 2.",
   "action": "Follow Atlanta Police Department.",
   "prec": "MLK Jr Dr NW (area-level)"
 },
@@ -16504,7 +16505,7 @@ var EVENTS = [
   "src": "FOX 13 Tampa Bay Dec 12 citing Tampa Police (single outlet read)",
   "url": "https://fox13news.com/news/tampa-police-investigating-after-man-found-shot-dead-inside-home",
   "sum": "Tampa Police found a man in his mid-20s dead from a gunshot wound after disturbance/gunshots reports; police say isolated incident, all parties identified, no ongoing public threat, no arrests/charges announced. Dec 12 catch-up, held item now verified.",
-  "changed": "New pin in the Dec 13 morning sweep. (Sweep item 763.) Tier 2 \u2014 single outlet, labeled.",
+  "changed": "New pin in the Dec 20 evening sweep. (Sweep item 763.) Tier 2 \u2014 single outlet, labeled.",
   "action": "Follow Tampa Police Department.",
   "prec": "E 18th Ave Tampa (area-level)"
 },
@@ -16526,7 +16527,7 @@ var EVENTS = [
   "src": "News 12 New Jersey Dec 12 \u00b7 Sayreville Insider Dec 12 citing Sayreville PD",
   "url": "https://thesayrevilleinsider.com/fire-forces-evacuations-at-sayrevilles-gillette-towers-76-apartments-cleared/",
   "sum": "Fire confined to a third-floor apartment, but smoke/water damage left the whole building uninhabitable; 76 apartments evacuated to a Senior Center shelter, Red Cross assisting, no injuries, cause under investigation. Building-level evacuation; no official route published. Dec 12 catch-up, held item now verified.",
-  "changed": "New pin in the Dec 13 morning sweep. (Sweep item 764.) Tier 2.",
+  "changed": "New pin in the Dec 20 evening sweep. (Sweep item 764.) Tier 2.",
   "action": "Follow Sayreville PD/fire officials.",
   "prec": "Kennedy Dr Sayreville (area-level)"
 },
@@ -16548,7 +16549,7 @@ var EVENTS = [
   "src": "FOX 26 Houston Dec 13 citing City of Liberty + TCEQ \u00b7 Houston summary of KPRC2 Dec 13 \u00b7 Checked Dec 13 evening \u00b7 FOX 26 Houston Dec 13 \u00b7 KPRC Dec 12-13 \u00b7 KTRK via Texas Breaking News Dec 14",
   "url": "https://fox26houston.com/news/liberty-texas-water-boil",
   "sum": "Update Dec 14, 2026 (evening): RESCINDED Mon Dec 14: residents no longer need to boil water, testing met standards, results to TCEQ. WIDELY REPORTED \u2014 city/TCEQ primary not directly read. Update Dec 14, 2026 (morning): STILL IN EFFECT Sun evening Dec 13; Liberty ISD opening Mon with bottled water if notice remains; no lift notice found. Update Dec 13, 2026 (evening): ONGOING Sun evening, no lift/timeline found. Line break dropped distribution pressure below normal; Texas Commission on Environmental Quality required the notice. Boil vigorously two minutes or use bottled water for drinking/teeth/hands/food prep until city alerts customers it has ended.",
-  "changed": "UPDATE Dec 14 evening: RESCINDED Mon Dec 14: residents no longer need to boil water, testing met standards, results to TCEQ. WIDELY REPORTED \u2014 city/TCEQ primary not directly read. UPDATE Dec 14 morning: STILL IN EFFECT Sun evening Dec 13; Liberty ISD opening Mon with bottled water if notice remains; no lift notice found. UPDATE Dec 13 evening: ONGOING Sun evening, no lift/timeline found. New pin in the Dec 13 morning sweep. (Sweep item 765.) Tier 2 \u2014 ONGOING.",
+  "changed": "UPDATE Dec 14 evening: RESCINDED Mon Dec 14: residents no longer need to boil water, testing met standards, results to TCEQ. WIDELY REPORTED \u2014 city/TCEQ primary not directly read. UPDATE Dec 14 morning: STILL IN EFFECT Sun evening Dec 13; Liberty ISD opening Mon with bottled water if notice remains; no lift notice found. UPDATE Dec 13 evening: ONGOING Sun evening, no lift/timeline found. New pin in the Dec 20 evening sweep. (Sweep item 765.) Tier 2 \u2014 ONGOING.",
   "action": "Follow City of Liberty alerts.",
   "prec": "Liberty TX (area-level)"
 },
@@ -16570,7 +16571,7 @@ var EVENTS = [
   "src": "Yuma Informed Dec 12 citing NIFC incident 2026-AZCRD-001093/BLM \u00b7 NIFC IMSR Dec 12 \u00b7 NIFC/WFIGS feed Dec 13 \u00b7 NIFC sitrep Dec 13 \u00b7 NIFC Dec 14 \u00b7 NIFC WFIGS Dec 15 \u00b7 KYMA (BLM) Dec 15 \u00b7 NIFC Dec 15 \u00b7 NIFC Dec 15-16 \u00b7 NICC Dec16 \u00b7 NIFC Dec17 \u00b7 NIFC Dec17 \u00b7 NIFC Dec17 \u00b7 NIFC Dec18 \u00b7 NIFC/WFIGS Dec19 \u00b7 NIFC Dec19 evening",
   "url": "https://yumainformed.com/articles/marsh-2-fire-mittry-lake-december-2026",
   "sum": "Update Dec 19, 2026 (evening): ONGOING: Marsh 2 Fire unchanged 908ac 85% Sat, minimal behavior, road closures remain, est containment Dec20, no evacuation order. Update Dec 19, 2026 (morning): ONGOING: 908ac 85% contained Dec19 00:10 UTC feed, no growth, no evacuations, only uncontained large fire nationally. Update Dec 18, 2026 (evening): ONGOING: 908ac 75% contained Dec18, no growth, no evacuation orders, only uncontained large fire nationally. Update Dec 18, 2026 (morning): UPDATE NO CHANGE: 908ac 67% Dec17, no evacuation orders, est full Dec20. Update Dec 17, 2026 (evening): UPDATE NO CHANGE: 908ac 67% est full Dec20, no evacuations. Update Dec 17, 2026 (morning): UPDATE: 908ac containment 55%->67%, no evacuations. Update Dec 16, 2026 (evening): UPDATE no change: 908ac 55% contained, est Dec20, Laguna Dam Rd closed, no evacuations. Update Dec 16, 2026 (morning): UPDATE 55% contained: 908 acres, minimal smoldering, Laguna Dam Rd closed, no evacuations, est. containment Dec 20. Update Dec 15, 2026 (evening): UPDATE 40% contained: >900 acres, lines holding, no evacuations; NIFC morning report lagged at 908 ac/30%. Update Dec 15, 2026 (morning): No change Dec 15: 908 acres, 30% contained, no evacuation orders, Laguna Dam Road closed/restricted. Update Dec 14, 2026 (evening): 908 acres, containment 25% -> 30%, 50 personnel, minimal creeping (NIFC Dec 14 21:50 UTC); Laguna Dam Rd closures still in effect. Update Dec 14, 2026 (morning): 908 acres, 25% contained, 50 personnel, minimal behavior (Dec 13 23:15 UTC). Laguna Dam Road closed; campers urged ready to leave \u2014 NO formal evacuation order. Update Dec 13, 2026 (evening): ONGOING, no material change: 900 acres, feed-listed 0% contained Dec 13, 40 personnel, Laguna Dam Rd closed, no evacuation orders found Sun. Estimated 900 acres of river marsh by Fri evening, partly from intentional burnout operations; BLM managing, north/west lines holding Fri, moving mainly south. Mittry Lake campers told stay alert/be ready \u2014 no mandatory evacuation order seen. No containment percentage in federal record Sat morning \u2014 blank is not zero. Cause under investigation.",
-  "changed": "UPDATE Dec 19 evening: ONGOING: Marsh 2 Fire unchanged 908ac 85% Sat, minimal behavior, road closures remain, est containment Dec20, no evacuation order. UPDATE Dec 19 morning: ONGOING: 908ac 85% contained Dec19 00:10 UTC feed, no growth, no evacuations, only uncontained large fire nationally. UPDATE Dec 18 evening: ONGOING: 908ac 75% contained Dec18, no growth, no evacuation orders, only uncontained large fire nationally. UPDATE Dec 18 morning: UPDATE NO CHANGE: 908ac 67% Dec17, no evacuation orders, est full Dec20. UPDATE Dec 17 evening: UPDATE NO CHANGE: 908ac 67% est full Dec20, no evacuations. UPDATE Dec 17 morning: UPDATE: 908ac containment 55%->67%, no evacuations. UPDATE Dec 16 evening: UPDATE no change: 908ac 55% contained, est Dec20, Laguna Dam Rd closed, no evacuations. UPDATE Dec 16 morning: UPDATE 55% contained: 908 acres, minimal smoldering, Laguna Dam Rd closed, no evacuations, est. containment Dec 20. UPDATE Dec 15 evening: UPDATE 40% contained: >900 acres, lines holding, no evacuations; NIFC morning report lagged at 908 ac/30%. UPDATE Dec 15 morning: No change Dec 15: 908 acres, 30% contained, no evacuation orders, Laguna Dam Road closed/restricted. UPDATE Dec 14 evening: 908 acres, containment 25% -> 30%, 50 personnel, minimal creeping (NIFC Dec 14 21:50 UTC); Laguna Dam Rd closures still in effect. UPDATE Dec 14 morning: 908 acres, 25% contained, 50 personnel, minimal behavior (Dec 13 23:15 UTC). Laguna Dam Road closed; campers urged ready to leave \u2014 NO formal evacuation order. UPDATE Dec 13 evening: ONGOING, no material change: 900 acres, feed-listed 0% contained Dec 13, 40 personnel, Laguna Dam Rd closed, no evacuation orders found Sun. New pin in the Dec 13 morning sweep. (Sweep item 766.) Tier 2.",
+  "changed": "UPDATE Dec 19 evening: ONGOING: Marsh 2 Fire unchanged 908ac 85% Sat, minimal behavior, road closures remain, est containment Dec20, no evacuation order. UPDATE Dec 19 morning: ONGOING: 908ac 85% contained Dec19 00:10 UTC feed, no growth, no evacuations, only uncontained large fire nationally. UPDATE Dec 18 evening: ONGOING: 908ac 75% contained Dec18, no growth, no evacuation orders, only uncontained large fire nationally. UPDATE Dec 18 morning: UPDATE NO CHANGE: 908ac 67% Dec17, no evacuation orders, est full Dec20. UPDATE Dec 17 evening: UPDATE NO CHANGE: 908ac 67% est full Dec20, no evacuations. UPDATE Dec 17 morning: UPDATE: 908ac containment 55%->67%, no evacuations. UPDATE Dec 16 evening: UPDATE no change: 908ac 55% contained, est Dec20, Laguna Dam Rd closed, no evacuations. UPDATE Dec 16 morning: UPDATE 55% contained: 908 acres, minimal smoldering, Laguna Dam Rd closed, no evacuations, est. containment Dec 20. UPDATE Dec 15 evening: UPDATE 40% contained: >900 acres, lines holding, no evacuations; NIFC morning report lagged at 908 ac/30%. UPDATE Dec 15 morning: No change Dec 15: 908 acres, 30% contained, no evacuation orders, Laguna Dam Road closed/restricted. UPDATE Dec 14 evening: 908 acres, containment 25% -> 30%, 50 personnel, minimal creeping (NIFC Dec 14 21:50 UTC); Laguna Dam Rd closures still in effect. UPDATE Dec 14 morning: 908 acres, 25% contained, 50 personnel, minimal behavior (Dec 13 23:15 UTC). Laguna Dam Road closed; campers urged ready to leave \u2014 NO formal evacuation order. UPDATE Dec 13 evening: ONGOING, no material change: 900 acres, feed-listed 0% contained Dec 13, 40 personnel, Laguna Dam Rd closed, no evacuation orders found Sun. New pin in the Dec 20 evening sweep. (Sweep item 766.) Tier 2.",
   "action": "Follow BLM/Yuma County alerts.",
   "prec": "Mittry Lake (area-level)"
 },
@@ -16592,7 +16593,7 @@ var EVENTS = [
   "src": "NWS Great Falls warning text Dec 12 (official, single source read) \u00b7 NWS Great Falls Dec 14",
   "url": "https://forecast.weather.gov/showsigwx.php?warnzone=MTZ330&warncounty=MTC057&firewxzone=MTZ111&local_place1=19+Miles+SSE+Cameron+MT&product1=Winter+Storm+Warning&lat=44.9646&lon=-111.4785",
   "sum": "Update Dec 14, 2026 (morning): CANCELLED: NWS Great Falls 12:01 a.m. MST Dec 14 cancelled warning; Winter Weather Advisory until noon MST Mon (additional up to 2 in.). Not an active warning Mon morning. 2-6 in. to pass level, 6-12 in. higher peaks, gusts 40 mph.",
-  "changed": "UPDATE Dec 14 morning: CANCELLED: NWS Great Falls 12:01 a.m. MST Dec 14 cancelled warning; Winter Weather Advisory until noon MST Mon (additional up to 2 in.). Not an active warning Mon morning. New pin in the Dec 13 morning sweep. (Sweep item 767.) Tier 2 \u2014 official text.",
+  "changed": "UPDATE Dec 14 morning: CANCELLED: NWS Great Falls 12:01 a.m. MST Dec 14 cancelled warning; Winter Weather Advisory until noon MST Mon (additional up to 2 in.). Not an active warning Mon morning. New pin in the Dec 20 evening sweep. (Sweep item 767.) Tier 2 \u2014 official text.",
   "action": "Follow NWS Great Falls.",
   "prec": "Gallatin/Madison mountains (area-level)"
 },
@@ -16614,7 +16615,7 @@ var EVENTS = [
   "src": "NWS Albuquerque warning text via DefconLevel Dec 13 (single source reproducing NWS text) \u00b7 NWS Albuquerque Dec 13",
   "url": "https://www.defconlevel.com/alert/2026-12-13-nws-noaa-weather-winter-storm-warning-far-northeast-highlands-and-northeast-highlands-1",
   "sum": "Update Dec 14, 2026 (morning): ENDED: 5-10 in. fell Sun morning, tapered Sun; Cold Weather Advisory until 8 a.m. MST Mon, Freezing Fog Advisory until 5 a.m. MST Mon. 5-8 in. far NE/NE Highlands, 4-7 in. Central Highlands and Glorieta; travel very difficult.",
-  "changed": "UPDATE Dec 14 morning: ENDED: 5-10 in. fell Sun morning, tapered Sun; Cold Weather Advisory until 8 a.m. MST Mon, Freezing Fog Advisory until 5 a.m. MST Mon. New pin in the Dec 13 morning sweep. (Sweep item 768.) Tier 2.",
+  "changed": "UPDATE Dec 14 morning: ENDED: 5-10 in. fell Sun morning, tapered Sun; Cold Weather Advisory until 8 a.m. MST Mon, Freezing Fog Advisory until 5 a.m. MST Mon. New pin in the Dec 20 evening sweep. (Sweep item 768.) Tier 2.",
   "action": "Follow NWS Albuquerque.",
   "prec": "N NM highlands (area-level)"
 },
@@ -16636,7 +16637,7 @@ var EVENTS = [
   "src": "Autoblog Dec 13 citing NWS Fairbanks (single source read) \u00b7 NWS Fairbanks Dec 13",
   "url": "https://www.autoblog.com/news/winter-storm-warning-up-to-20-inches-of-snow-through-monday",
   "sum": "Update Dec 14, 2026 (morning): Eastern Alaska Range/Richardson Hwy + Arctic coast warnings until 3 a.m. AKST Mon; Shishmaref/Bering Strait, Haines/Klukwan, Skagway until 3 p.m. AKST Mon; Fairbanks blowing-snow advisory Mon. 14-20 in. total in two rounds, second early Sun-Mon morning, very difficult travel, blowing/drifting Mon afternoon. Delta Junction advisory 2-4 in., gusts 25-35 mph, visibility to 1/2 mi; Thompson Pass 4-9 in. tapering early Sun.",
-  "changed": "UPDATE Dec 14 morning: Eastern Alaska Range/Richardson Hwy + Arctic coast warnings until 3 a.m. AKST Mon; Shishmaref/Bering Strait, Haines/Klukwan, Skagway until 3 p.m. AKST Mon; Fairbanks blowing-snow advisory Mon. New pin in the Dec 13 morning sweep. (Sweep item 769.) Tier 2 \u2014 single source, labeled.",
+  "changed": "UPDATE Dec 14 morning: Eastern Alaska Range/Richardson Hwy + Arctic coast warnings until 3 a.m. AKST Mon; Shishmaref/Bering Strait, Haines/Klukwan, Skagway until 3 p.m. AKST Mon; Fairbanks blowing-snow advisory Mon. New pin in the Dec 20 evening sweep. (Sweep item 769.) Tier 2 \u2014 single source, labeled.",
   "action": "Follow NWS Fairbanks.",
   "prec": "Richardson Hwy (area-level)"
 },
@@ -16658,7 +16659,7 @@ var EVENTS = [
   "src": "NWS Cheyenne warning text via AreaZine Dec 13 (single source reproducing NWS text)",
   "url": "https://areazine.com/weather/high-wind-warning-central-laramie-range-and-southwest-platte-county-south-dcst04",
   "sum": "West winds 30-40 mph gusting to 65 mph; hazardous crosswinds for high-profile vehicles.",
-  "changed": "New pin in the Dec 13 morning sweep. (Sweep item 770.) Tier 2.",
+  "changed": "New pin in the Dec 20 evening sweep. (Sweep item 770.) Tier 2.",
   "action": "Follow NWS Cheyenne.",
   "prec": "Laramie Range (area-level)"
 },
@@ -20015,16 +20016,16 @@ var EVENTS = [
   "catLabel": "Airspace \u2014 VIP TFR",
   "level": "WARNING",
   "lvl": "warn",
-  "conf": "WIDELY REPORTED",
-  "title": "Palm Beach VIP TFR Dec17-Jan4 (NOTAM number unverified)",
+  "conf": "CONFIRMED",
+  "title": "Palm Beach VIP TFR Dec17-Jan3 FDC 6/3909",
   "loc": "Palm Beach FL",
   "lat": 26.68,
   "lng": -80.04,
-  "time": "Dec17, 2026-Jan4, 2027 \u00b7 update Dec 20, 2026 (morning)",
-  "src": "FAA detail via daily sweep Dec20, NOTAM number unverified",
-  "url": "https://tfr.faa.gov/tfr3/?page=detail_6_2992",
-  "sum": "Update Dec 20, 2026 (morning): FAA detail lists West Palm Beach VIP TFR Dec17-Jan4, 30NM, FDC 6/2992; secondary listings conflict on NOTAM number, so number is not settled. Earlier renumber claim superseded pending FAA verification.",
-  "changed": "UPDATE Dec 20 morning: ONGOING: West Palm Beach VIP TFR Dec17-Jan4 30NM FDC 6/2992 per FAA detail; secondary NOTAM discrepancy noted. UPDATE Dec 19 morning: UPDATE: West Palm Beach VIP TFR renumbered FDC 6/2992 to 6/3909, Dec16 9:10pm EST-Jan3 11:59pm EST. New pin Dec18 morning. Tier2 ONGOING.",
+  "time": "Dec17, 2026-Jan3, 2027 11:59pm EST \u00b7 update Dec 20, 2026 (evening)",
+  "src": "FAA detail via daily sweep Dec20, NOTAM number unverified \u00b7 FAA Graphic TFRs Dec20",
+  "url": "https://tfr.faa.gov/tfr3/?page=detail_6_3909",
+  "sum": "Update Dec 20, 2026 (evening): CORRECTION: West Palm Beach VIP TFR now NOTAM FDC 6/3909 (replaced 6/2992), Dec17-Jan3 11:59pm EST, 30NM. Morning text superseded: FAA detail listed West Palm Beach VIP TFR Dec17-Jan4, 30NM, FDC 6/2992; secondary listings conflict on NOTAM number, so number is not settled. Earlier renumber claim superseded pending FAA verification.",
+  "changed": "UPDATE Dec 20 evening: CORRECTION: West Palm Beach VIP TFR now NOTAM FDC 6/3909 (replaced 6/2992), Dec17-Jan3 11:59pm EST, 30NM. UPDATE Dec 20 morning: ONGOING: West Palm Beach VIP TFR Dec17-Jan4 30NM FDC 6/2992 per FAA detail; secondary NOTAM discrepancy noted. UPDATE Dec 19 morning: UPDATE: West Palm Beach VIP TFR renumbered FDC 6/2992 to 6/3909, Dec16 9:10pm EST-Jan3 11:59pm EST. New pin Dec18 morning. Tier2 ONGOING.",
   "action": "Check FAA TFRs before flight.",
   "prec": "Palm Beach FL"
 },
@@ -20082,15 +20083,15 @@ var EVENTS = [
   "level": "WARNING",
   "lvl": "warn",
   "conf": "CONFIRMED",
-  "title": "Brooklyn Sunset Park sinkhole evacuations Fourth Ave closed",
+  "title": "Brooklyn Sunset Park sinkhole power restored water partial Fourth Ave closed",
   "loc": "Fourth Ave & 49th St Brooklyn NY",
   "lat": 40.64,
   "lng": -74.01,
-  "time": "Fri Dec18 ~2:54am ET, closed thru weekend \u00b7 update Dec 19, 2026 (morning) \u00b7 update Dec 19, 2026 (evening)",
-  "src": "FDNY/USA TODAY Dec18 \u00b7 NY Post/USA TODAY Dec18 \u00b7 NYC news reports Dec19 evening",
+  "time": "Fri Dec18 ~2:54am ET, closed thru weekend \u00b7 update Dec 19, 2026 (morning) \u00b7 update Dec 19, 2026 (evening) \u00b7 update Dec 20, 2026 (evening)",
+  "src": "FDNY/USA TODAY Dec18 \u00b7 NY Post/USA TODAY Dec18 \u00b7 NYC news reports Dec19 evening \u00b7 City agencies via ThisIzNYC/ENR Dec20",
   "url": "https://www.usatoday.com/story/news/nation/2026/12/18/massive-sinkhole-brooklyn/93296481007/",
-  "sum": "Update Dec 19, 2026 (evening): ONGOING: Brooklyn sinkhole residents back, power/subway restored Sat, water/gas not fully, Fourth Ave 48th-50th closed days. Update Dec 19, 2026 (morning): ONGOING: Fourth Ave closed all weekend, ~30 evacuated, DOB no structural stability concerns Fri eve; Sat transit/return unverified. 20-in water main burst, ~15x25ft sinkhole, 4 buildings/~30 people evacuated, subway suspended, no collapse injuries. ONGOING closure.",
-  "changed": "UPDATE Dec 19 evening: ONGOING: Brooklyn sinkhole residents back, power/subway restored Sat, water/gas not fully, Fourth Ave 48th-50th closed days. UPDATE Dec 19 morning: ONGOING: Fourth Ave closed all weekend, ~30 evacuated, DOB no structural stability concerns Fri eve; Sat transit/return unverified. New pin Dec18 evening. Tier2 ONGOING.",
+  "sum": "Update Dec 20, 2026 (evening): UPDATE Sun: power restored all affected, residents cleared to return after structural checks, water partial (stations 48th/50th), gas out two buildings Sat, Fourth Ave 48th-50th closed several days. Evacuation over, closure/utilities ongoing. Update Dec 19, 2026 (evening): ONGOING: Brooklyn sinkhole residents back, power/subway restored Sat, water/gas not fully, Fourth Ave 48th-50th closed days. Update Dec 19, 2026 (morning): ONGOING: Fourth Ave closed all weekend, ~30 evacuated, DOB no structural stability concerns Fri eve; Sat transit/return unverified. 20-in water main burst, ~15x25ft sinkhole, 4 buildings/~30 people evacuated, subway suspended, no collapse injuries. ONGOING closure.",
+  "changed": "UPDATE Dec 20 evening: UPDATE Sun: power restored all affected, residents cleared to return after structural checks, water partial (stations 48th/50th), gas out two buildings Sat, Fourth Ave 48th-50th closed several days. Evacuation over, closure/utilities ongoing. UPDATE Dec 19 evening: ONGOING: Brooklyn sinkhole residents back, power/subway restored Sat, water/gas not fully, Fourth Ave 48th-50th closed days. UPDATE Dec 19 morning: ONGOING: Fourth Ave closed all weekend, ~30 evacuated, DOB no structural stability concerns Fri eve; Sat transit/return unverified. New pin Dec18 evening. Tier2 ONGOING.",
   "action": "Avoid Fourth Ave/49th.",
   "prec": "Brooklyn NY"
 },
@@ -20394,11 +20395,11 @@ var EVENTS = [
   "loc": "I-80/US-50 Sierra + Lake Tahoe CA/NV",
   "lat": 39.3,
   "lng": -120.3,
-  "time": "Sun Dec20-Mon Dec21 PST \u00b7 update Dec 20, 2026 (morning)",
-  "src": "NWS Reno via Nexus Broadcast/PreparedStates Dec20",
+  "time": "Sun Dec20-Mon Dec21 PST \u00b7 update Dec 20, 2026 (morning) \u00b7 update Dec 20, 2026 (evening)",
+  "src": "NWS Reno via Nexus Broadcast/PreparedStates Dec20 \u00b7 NWS Reno Dec20",
   "url": "https://nexusbroadcast.com/weather-alerts?sev=severe&eas=1",
-  "sum": "Update Dec 20, 2026 (morning): ONGOING Tier1: NWS Reno warning Sun 4pm-Mon 10am PST, Tahoe 3-8in, 8-18in above 7000ft, Mono 8-14in crest, gusts 65mph ridge >100mph, whiteout possible. 10-20in above 5000ft Sierra, Tahoe 8-18in above 7000ft, ridgetop gusts >100mph, very difficult travel Mon commute. Upcoming.",
-  "changed": "UPDATE Dec 20 morning: ONGOING Tier1: NWS Reno warning Sun 4pm-Mon 10am PST, Tahoe 3-8in, 8-18in above 7000ft, Mono 8-14in crest, gusts 65mph ridge >100mph, whiteout possible. New pin Dec19 morning. Tier1 upcoming.",
+  "sum": "Update Dec 20, 2026 (evening): ONGOING tonight: warning Sun 4pm-Mon 10am PST; winds already 40-60mph foothills, 70-80mph Mono canyons US-395; heavy snow 2-3in/hr Sierra 4pm-midnight; Mon commute impact. Update Dec 20, 2026 (morning): ONGOING Tier1: NWS Reno warning Sun 4pm-Mon 10am PST, Tahoe 3-8in, 8-18in above 7000ft, Mono 8-14in crest, gusts 65mph ridge >100mph, whiteout possible. 10-20in above 5000ft Sierra, Tahoe 8-18in above 7000ft, ridgetop gusts >100mph, very difficult travel Mon commute. Upcoming.",
+  "changed": "UPDATE Dec 20 evening: ONGOING tonight: warning Sun 4pm-Mon 10am PST; winds already 40-60mph foothills, 70-80mph Mono canyons US-395; heavy snow 2-3in/hr Sierra 4pm-midnight; Mon commute impact. UPDATE Dec 20 morning: ONGOING Tier1: NWS Reno warning Sun 4pm-Mon 10am PST, Tahoe 3-8in, 8-18in above 7000ft, Mono 8-14in crest, gusts 65mph ridge >100mph, whiteout possible. New pin Dec19 morning. Tier1 upcoming.",
   "action": "NWS/Caltrans/Nevada DOT.",
   "prec": "Sierra/Tahoe"
 },
@@ -20610,15 +20611,15 @@ var EVENTS = [
   "level": "WARNING",
   "lvl": "warn",
   "conf": "WIDELY REPORTED",
-  "title": "Colorado Springs officer-involved shooting near Air Force Academy suspect dead",
+  "title": "Colorado Springs officer-involved shooting officer wounded suspect dead",
   "loc": "I-25 south of North Academy Blvd Colorado Springs CO",
   "lat": 38.99,
   "lng": -104.82,
-  "time": "Sat Dec19, 2026 time disputed \u00b7 update Dec 20, 2026 (morning)",
-  "src": "Fox News Dec19 / Xinhua Dec19 conflicting accounts \u00b7 update Dec 20, 2026 (morning)",
+  "time": "Sat Dec19, 2026 time disputed \u00b7 update Dec 20, 2026 (morning) \u00b7 update Dec 20, 2026 (evening)",
+  "src": "Fox News Dec19 / Xinhua Dec19 conflicting accounts \u00b7 update Dec 20, 2026 (morning) \u00b7 Fox/GSM citing CSPD Dec19-20",
   "url": "https://foxnews.com/us/officer-wounded-shooting-near-us-air-force-academy-colorado-springs-suspected-gunman-dead",
-  "sum": "Update Dec 20, 2026 (morning): DISPUTED detail: Fox/CSPD says officer seriously wounded; KRDO/Xinhua say no officers harmed. Do not treat officer injury as settled until CSPD reconciles. Suspect dead, isolated, not ongoing. CSPD tactical + parole fugitive unit encountered man who, per Fox/CSPD, fled, produced rifle and fired; officers returned fire, suspect died at hospital, isolated no Academy connection. Time/officer-injury reports conflict \u2014 verify CSPD release. Not ongoing.",
-  "changed": "UPDATE Dec 20 morning: DISPUTED detail: Fox/CSPD says officer seriously wounded; KRDO/Xinhua say no officers harmed. Do not treat officer injury as settled until CSPD reconciles. Suspect dead, isolated, not ongoing. New pin Dec19 evening. Tier1.",
+  "sum": "Update Dec 20, 2026 (evening): UPDATE: Dec20 reporting consistently quoting CSPD: man fled, fired, seriously (non-life-threateningly) wounded one officer, two officers returned fire, suspect died hospital, isolated, no Academy connection. Earlier no-officers-harmed version never explicitly reconciled by CSPD in sources read. Identity not released, not ongoing. Update Dec 20, 2026 (morning): DISPUTED detail: Fox/CSPD says officer seriously wounded; KRDO/Xinhua say no officers harmed. Do not treat officer injury as settled until CSPD reconciles. Suspect dead, isolated, not ongoing. CSPD tactical + parole fugitive unit encountered man who, per Fox/CSPD, fled, produced rifle and fired; officers returned fire, suspect died at hospital, isolated no Academy connection. Time/officer-injury reports conflict \u2014 verify CSPD release. Not ongoing.",
+  "changed": "UPDATE Dec 20 evening: UPDATE: Dec20 reporting consistently quoting CSPD: man fled, fired, seriously (non-life-threateningly) wounded one officer, two officers returned fire, suspect died hospital, isolated, no Academy connection. Earlier no-officers-harmed version never explicitly reconciled by CSPD in sources read. Identity not released, not ongoing. UPDATE Dec 20 morning: DISPUTED detail: Fox/CSPD says officer seriously wounded; KRDO/Xinhua say no officers harmed. Do not treat officer injury as settled until CSPD reconciles. Suspect dead, isolated, not ongoing. New pin Dec19 evening. Tier1.",
   "action": "Follow CSPD.",
   "prec": "Colorado Springs CO"
 },
@@ -20763,16 +20764,16 @@ var EVENTS = [
   "catLabel": "Dangerous activity \u2014 fatal shooting",
   "level": "WARNING",
   "lvl": "warn",
-  "conf": "WIDELY REPORTED",
-  "title": "Glassboro NJ fatal shooting near Rowan no active threat",
+  "conf": "CONFIRMED",
+  "title": "Glassboro NJ fatal shooting arrest charges announced no active threat",
   "loc": "Delsea Drive Glassboro NJ",
   "lat": 39.7,
   "lng": -75.11,
-  "time": "Fri Dec18 ~8-10pm ET",
-  "src": "SJ Press Dec19",
-  "url": "https://www.sjpress.com/p/glassboro-fatal-shooting-near-rowan-university",
-  "sum": "Victim found shot gray SUV Wawa lot dead scene, police no active threat, identity/arrest not released Sat morning.",
-  "changed": "New pin Dec19 evening. Tier2.",
+  "time": "Fri Dec18 ~8-10pm ET \u00b7 update Dec 20, 2026 (evening)",
+  "src": "SJ Press Dec19 \u00b7 Gloucester County Prosecutor via Courier-Post Dec20",
+  "url": "https://www.courierpostonline.com/story/news/crime/2026/12/20/robert-manuel-williamstown-glassboro-shooting-murder-charge-delsea-drive/93323710007/",
+  "sum": "Update Dec 20, 2026 (evening): UPDATE Sun: arrest/charges announced - 20-year-old Williamstown man charged murder/attempted murder (allegations only), accused firing into occupied vehicle leaving Delsea Drive center; victim identity withheld, do not pin name. No active threat. Victim found shot gray SUV Wawa lot dead scene, police no active threat, identity/arrest not released Sat morning.",
+  "changed": "UPDATE Dec 20 evening: UPDATE Sun: arrest/charges announced - 20-year-old Williamstown man charged murder/attempted murder (allegations only), accused firing into occupied vehicle leaving Delsea Drive center; victim identity withheld, do not pin name. No active threat. New pin Dec19 evening. Tier2.",
   "action": "Follow Glassboro PD.",
   "prec": "Glassboro NJ"
 },
@@ -20900,11 +20901,11 @@ var EVENTS = [
   "loc": "I-5 Grapevine / LA-Ventura coast CA",
   "lat": 34.05,
   "lng": -118.24,
-  "time": "Sun Dec20-Tue Dec22, 2026",
-  "src": "NWS via NY Post Dec19",
+  "time": "Sun Dec20-Tue Dec22, 2026 \u00b7 update Dec 20, 2026 (evening)",
+  "src": "NWS via NY Post Dec19 \u00b7 NWS LOX/SGX Dec20",
   "url": "https://nypost.com/2026/12/19/us-news/powerful-winter-storm-threatens-to-derail-socal-christmas-travel-with-snow-dangerous-winds-and-flooding/",
-  "sum": "Winter Storm Warning I-5/northern Ventura mountains midnight Sun-9am Tue, up to 6in, Tejon 1-2in, gusts 65mph; coastal flood/high surf Mon, Orange/San Diego watch Tue-Christmas Eve tides >8ft possible. No evacuation order found. ONGOING/upcoming.",
-  "changed": "New pin Dec20 morning. Tier1.",
+  "sum": "Update Dec 20, 2026 (evening): ONGOING: Coastal Flood Warning + High Surf Warning Mon San Luis Obispo/Santa Barbara central coast waves 15-22ft; Ventura/LA advisory Mon 4-9am; San Diego advisory to Tue 4am, watch Tue-Thu; Orange advisory Mon-Tue tides ~7.9ft Tue. No evacuation order found. Winter Storm Warning I-5/northern Ventura mountains midnight Sun-9am Tue, up to 6in, Tejon 1-2in, gusts 65mph; coastal flood/high surf Mon, Orange/San Diego watch Tue-Christmas Eve tides >8ft possible. No evacuation order found. ONGOING/upcoming.",
+  "changed": "UPDATE Dec 20 evening: ONGOING: Coastal Flood Warning + High Surf Warning Mon San Luis Obispo/Santa Barbara central coast waves 15-22ft; Ventura/LA advisory Mon 4-9am; San Diego advisory to Tue 4am, watch Tue-Thu; Orange advisory Mon-Tue tides ~7.9ft Tue. No evacuation order found. New pin Dec20 morning. Tier1.",
   "action": "Follow NWS LA/Oxnard.",
   "prec": "Los Angeles CA"
 },
@@ -20940,15 +20941,15 @@ var EVENTS = [
   "level": "WARNING",
   "lvl": "warn",
   "conf": "CONFIRMED",
-  "title": "Colorado Front Range extreme fire weather Mon possible Xcel PSPS",
+  "title": "Colorado Xcel PSPS decided Mon ~11,800 customers Boulder/Jefferson",
   "loc": "Boulder/Jefferson counties CO",
   "lat": 40.01,
   "lng": -105.27,
-  "time": "Mon Dec21, 2026 5am-3pm MT",
-  "src": "Xcel Energy Dec19; Red Flag NWS Pueblo via Tactec Dec20",
-  "url": "https://newsroom.xcelenergy.com/news/xcel-energy-prepares-for-extreme-fire-weather-conditions-possible-public-safety-power-shutoff-in-colorado",
-  "sum": "Possible Public Safety Power Shutoff Boulder/Jefferson Mon, customer count CLAIMED secondary; Red Flag Warning southern zones Mon 9am-6pm MST. Forecast risk, not a fire in progress. No evacuation order.",
-  "changed": "New pin Dec20 morning. Tier1 upcoming.",
+  "time": "Mon Dec21, 2026 from ~7am MT \u00b7 update Dec 20, 2026 (evening)",
+  "src": "Xcel Energy Dec20; City of Lafayette Dec20",
+  "url": "https://newsroom.xcelenergy.com/news/public-safety-power-shutoff-monday-in-boulder-northern-jefferson-counties-to-reduce-wildfire-risk",
+  "sum": "Update Dec 20, 2026 (evening): PSPS DECIDED: Xcel will implement Mon from ~7am MT, ~11,800 customers Boulder/northern Jefferson, only de-energizing if extreme conditions materialize; restoration after patrol. Forecast fire risk, not a fire, not an evacuation order. Morning text superseded: possible PSPS, customer count was CLAIMED secondary then; Red Flag Warning southern zones Mon 9am-6pm MST. Forecast risk, not a fire in progress. No evacuation order.",
+  "changed": "UPDATE Dec 20 evening: PSPS DECIDED: Xcel will implement Mon from ~7am MT, ~11,800 customers Boulder/northern Jefferson, only de-energizing if extreme conditions materialize; restoration after patrol. Forecast fire risk, not a fire, not an evacuation order. New pin Dec20 morning. Tier1 upcoming.",
   "action": "Prepare for outage, follow Xcel/NWS.",
   "prec": "Boulder CO"
 },
@@ -21116,15 +21117,15 @@ var EVENTS = [
   "level": "WATCH",
   "lvl": "watch",
   "conf": "CONFIRMED",
-  "title": "Starbase TX space operations TFR Sun afternoon",
+  "title": "Starbase TX space operations TFR Sun afternoon expired",
   "loc": "Starbase TX",
   "lat": 25.99,
   "lng": -97.16,
-  "time": "Sun Dec20 2:45-4:55pm CT",
-  "src": "FAA NOTAM 6/4159 relay Dec20",
+  "time": "Sun Dec20 2:45-4:55pm CT \u00b7 update Dec 20, 2026 (evening)",
+  "src": "FAA NOTAM 6/4159 relay Dec20 \u00b7 FAA relay Dec20",
   "url": "https://bsky.app/profile/faa-tfr.paxex.aero/post/3n4wxesmhbv2k",
-  "sum": "Surface-unlimited, further windows Dec21-22 in FAA list.",
-  "changed": "New pin Dec20 morning. Tier2.",
+  "sum": "Update Dec 20, 2026 (evening): EXPIRED Sun 4:55pm CT. Unofficial report of tentative Mon 3:00-4:55pm CT window is CLAIMED, held until FAA detail read. Surface-unlimited (morning text, superseded: further windows were listed then; Monday window now CLAIMED/held).",
+  "changed": "UPDATE Dec 20 evening: EXPIRED Sun 4:55pm CT. Unofficial report of tentative Mon 3:00-4:55pm CT window is CLAIMED, held until FAA detail read. New pin Dec20 morning. Tier2.",
   "action": "Check FAA TFR before flight.",
   "prec": "Brownsville TX"
 },
@@ -21149,6 +21150,182 @@ var EVENTS = [
   "changed": "New pin Dec20 morning. Tier2 closed.",
   "action": "Follow CDOT.",
   "prec": "Glenwood Springs CO"
+},
+{
+  "n": 925,
+  "tier": 2,
+  "st": "Washington",
+  "county": "Thurston/King/Kitsap",
+  "cat": "weather",
+  "catLabel": "Weather \u2014 power outages",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "WIDELY REPORTED",
+  "title": "Washington storm power outages peak ~23,681 Sun midday",
+  "loc": "Olympia / Thurston-King-Kitsap WA",
+  "lat": 47.04,
+  "lng": -122.9,
+  "time": "Sun Dec20, 2026 from ~4:21am PST, peak 12:31pm PST",
+  "src": "Outage Desk / utility maps Dec20",
+  "url": "https://theoutagedesk.com/storms/washington-2026-12-20/",
+  "sum": "Utility trackers peak ~23,681 customers 12:31pm PST, PSE largest share; exact live count varies by tracker - peak/range only, not settled live count. Cause not given by PSE in listings read. ONGOING Sun afternoon.",
+  "changed": "New pin Dec20 evening. Tier2.",
+  "action": "Follow PSE/utility maps.",
+  "prec": "Olympia WA"
+},
+{
+  "n": 926,
+  "tier": 1,
+  "st": "Illinois",
+  "county": "Cook County",
+  "cat": "hazmat",
+  "catLabel": "Hazmat \u2014 evacuation resolved",
+  "level": "WATCH",
+  "lvl": "watch",
+  "conf": "WIDELY REPORTED",
+  "title": "OHare Terminal 3 gasoline spill hazmat evacuation resolved Sun",
+  "loc": "Terminal 3 Chicago OHare IL",
+  "lat": 41.974,
+  "lng": -87.907,
+  "time": "Sun Dec20 ~9am-10:20am CT resolved",
+  "src": "FetchLens Dec20 citing CBS Chicago/Block Club, Chicago Fire Dept",
+  "url": "https://fetchlens.com/story/125932-gasoline-spill-temporarily-evacuates-ohare-terminal-3",
+  "sum": "Reported gas leak was ~3-5 gallons gasoline spilled in storeroom; Level 2 hazmat, Terminal 3 evacuated, lifted ~10:20am CT, normal by midday, no injuries. Resolved only.",
+  "changed": "New pin Dec20 evening. Tier1 resolved.",
+  "action": "Follow Chicago Fire/airport.",
+  "prec": "Chicago IL"
+},
+{
+  "n": 927,
+  "tier": 2,
+  "st": "Georgia",
+  "county": "Fulton County",
+  "cat": "shooting",
+  "catLabel": "Dangerous activity \u2014 double fatal shooting",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "CONFIRMED",
+  "title": "Atlanta apartment double fatal shooting preliminary murder-suicide",
+  "loc": "1184 Hank Aaron Dr SE Atlanta GA",
+  "lat": 33.735,
+  "lng": -84.39,
+  "time": "Sun Dec20 ~4:28am ET",
+  "src": "Atlanta Police Department Dec20",
+  "url": "https://www.atlantapd.org/Home/Components/News/News/9963/",
+  "sum": "19-year-old woman and 22-year-old man dead apparent gunshot wounds; preliminary murder-suicide, isolated, no community threat. Names not released, who fired not disclosed. Not ongoing.",
+  "changed": "New pin Dec20 evening. Tier2.",
+  "action": "Follow Atlanta PD.",
+  "prec": "Atlanta GA"
+},
+{
+  "n": 928,
+  "tier": 2,
+  "st": "Oklahoma",
+  "county": "Tulsa County",
+  "cat": "shooting",
+  "catLabel": "Dangerous activity \u2014 double fatal shooting",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "WIDELY REPORTED",
+  "title": "Tulsa double fatal shooting near Cherry Street",
+  "loc": "1500 block South Delaware Place Tulsa OK",
+  "lat": 36.14,
+  "lng": -95.98,
+  "time": "Sun Dec20 ~2am CT",
+  "src": "Spot On Oklahoma Dec20 citing Tulsa World/KTUL",
+  "url": "https://spotonoklahoma.com/green-country/1331072/two-fatally-shot-near-cherry-street.html",
+  "sum": "Two men fatally shot, police seeking doorbell-camera evidence. Names/suspect/circumstances not in sources read. No ongoing-threat statement found.",
+  "changed": "New pin Dec20 evening. Tier2.",
+  "action": "Follow Tulsa police.",
+  "prec": "Tulsa OK"
+},
+{
+  "n": 929,
+  "tier": 2,
+  "st": "North Carolina",
+  "county": "Wake County",
+  "cat": "shooting",
+  "catLabel": "Dangerous activity \u2014 shooting suspect in custody",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "WIDELY REPORTED",
+  "title": "Raleigh Food Lion parking lot shooting suspect in custody",
+  "loc": "4500 block Capital Boulevard Raleigh NC",
+  "lat": 35.85,
+  "lng": -78.58,
+  "time": "Sat Dec19 ~9pm ET",
+  "src": "Genius Eye News Dec19/20 citing WRAL/Raleigh police; WTVD via Apex News Dec20",
+  "url": "https://geniuseyenews.com/story/one-person-shot-in-food-lion-parking-lot-on-capital-boulevard-psco",
+  "sum": "One person serious life-threatening injuries; suspect in custody, victim and suspect did not know each other per police. Names/motive not released. Not ongoing.",
+  "changed": "New pin Dec20 evening. Tier2.",
+  "action": "Follow Raleigh police.",
+  "prec": "Raleigh NC"
+},
+{
+  "n": 930,
+  "tier": 2,
+  "st": "Florida",
+  "county": "Volusia County",
+  "cat": "fire",
+  "catLabel": "Dangerous activity \u2014 structure fire resolved",
+  "level": "WATCH",
+  "lvl": "watch",
+  "conf": "CONFIRMED",
+  "title": "DeLand vacant building fire set Sun knocked down no injuries",
+  "loc": "800 block E Euclid Ave DeLand FL",
+  "lat": 29.03,
+  "lng": -81.3,
+  "time": "Sun Dec20, arrived 2:08pm ET resolved",
+  "src": "DeLand Police/Fire via CrimeWatch Dec20",
+  "url": "https://crimewatch.net/us/fl/volusia/deland-pd/42614/post/two-teens-arrested-after-fire-set-vacant-deland-building-dfd-quickly-knocks-down-blaze",
+  "sum": "Fire set in vacant metal building, cut through locked doors, out quickly, no one hurt. Two 15-year-olds arrested, names not released. Resolved.",
+  "changed": "New pin Dec20 evening. Tier2.",
+  "action": "Follow DeLand PD/Fire.",
+  "prec": "DeLand FL"
+},
+{
+  "n": 931,
+  "tier": 2,
+  "st": "Alaska",
+  "county": "Denali Borough",
+  "cat": "earthquake",
+  "catLabel": "Earthquake \u2014 M3.7",
+  "level": "WATCH",
+  "lvl": "watch",
+  "conf": "CONFIRMED",
+  "title": "M3.7 earthquake north of Petersville AK Sun",
+  "loc": "66km N Petersville AK",
+  "lat": 63.09,
+  "lng": -150.58,
+  "time": "Sun Dec20 20:41 UTC",
+  "src": "USGS/EMSC via MonitorWorld Dec20",
+  "url": "https://monitorworld.app/live/earthquakes/united-states",
+  "sum": "Depth ~124km. No damage/tsunami report found.",
+  "changed": "New pin Dec20 evening. Tier2.",
+  "action": "Follow USGS.",
+  "prec": "Talkeetna AK"
+},
+{
+  "n": 932,
+  "tier": 2,
+  "st": "Alaska",
+  "county": "Denali / Mat-Su area",
+  "cat": "earthquake",
+  "catLabel": "Earthquake \u2014 M3.5",
+  "level": "WATCH",
+  "lvl": "watch",
+  "conf": "CONFIRMED",
+  "title": "M3.5 earthquake SSE of Denali National Park AK Sun",
+  "loc": "26km SSE Denali National Park AK",
+  "lat": 62.9,
+  "lng": -150.85,
+  "time": "Sun Dec20 21:04 UTC",
+  "src": "USGS/EMSC via MonitorWorld Dec20",
+  "url": "https://monitorworld.app/live/earthquakes/united-states",
+  "sum": "Depth ~5km. No damage/tsunami report found.",
+  "changed": "New pin Dec20 evening. Tier2.",
+  "action": "Follow USGS.",
+  "prec": "Denali AK"
 }
 ];
 var SNAPSHOT_COUNT = EVENTS.length;
@@ -21723,7 +21900,7 @@ function applyFilter(){
   var note = document.getElementById('feed-note');
   var liveCount = EVENTS.length - SNAPSHOT_COUNT;
   if (activeFilter === 'all' && !query) {
-    note.innerHTML = 'Showing <b>all ' + EVENTS.length + ' events</b> in the feed — <b>' + SNAPSHOT_COUNT + ' snapshot events (Dec 13)</b>' + (liveCount ? ' plus <b>' + liveCount + ' LIVE events</b> from the NWS &amp; USGS feeds' : '') + '. <b>Filters narrow the feed only — pins never disappear from the map.</b> One report can raise a flag; it never erases another. No pin near you means <b>no report</b>, not “all clear.”';
+    note.innerHTML = 'Showing <b>all ' + EVENTS.length + ' events</b> in the feed — <b>' + SNAPSHOT_COUNT + ' snapshot events (Dec 20)</b>' + (liveCount ? ' plus <b>' + liveCount + ' LIVE events</b> from the NWS &amp; USGS feeds' : '') + '. <b>Filters narrow the feed only — pins never disappear from the map.</b> One report can raise a flag; it never erases another. No pin near you means <b>no report</b>, not “all clear.”';
   } else {
     note.innerHTML = 'Feed is showing <b>' + shown + ' of ' + EVENTS.length + ' events</b> (' + SNAPSHOT_COUNT + ' snapshot + ' + liveCount + ' live). All pins are still on the map — filtering never hides an event from you, it just shortens the reading list.';
   }
@@ -22156,7 +22333,7 @@ document.getElementById('btn-zip').addEventListener('click', function(){
     box.innerHTML = '<h3>' + (hit.kind === 'fema' ? '🏛️ Federal declaration covers ZIP ' : '⚠️ Official alert covers ZIP ') + zip + '</h3>' +
       '<p><b>' + esc(ev.title) + '</b></p>' +
       '<p><b>When:</b> ' + esc(ev.time) + '<br><b>What officials say to do:</b> ' + esc(ev.action) + '</p>' +
-      '<p style="font-size:13.5px">Match basis: ' + esc(hit.note) + '. County-level match from this Dec 6, 2026 snapshot — the official source governs: <a href="' + ev.url + '" target="_blank" rel="noopener">' + esc(ev.src) + ' ↗</a> · <a href="#" id="zip-goto">See pin ' + ev.n + ' on the board</a></p>';
+      '<p style="font-size:13.5px">Match basis: ' + esc(hit.note) + '. County-level match from this snapshot — the official source governs: <a href="' + ev.url + '" target="_blank" rel="noopener">' + esc(ev.src) + ' ↗</a> · <a href="#" id="zip-goto">See pin ' + ev.n + ' on the board</a></p>';
     var g = document.getElementById('zip-goto');
     if (g) g.addEventListener('click', function(e){ e.preventDefault(); selectEvent(hit.n - 1, false); document.querySelector('.mapcard').scrollIntoView({behavior:'smooth'}); });
     return;
@@ -22165,13 +22342,13 @@ document.getElementById('btn-zip').addEventListener('click', function(){
   if (near){
     box.className += ' near';
     box.innerHTML = '<h3>No official alert for ZIP ' + zip + ' in this snapshot</h3>' +
-      '<p>None of the official alerts or federal declarations pinned here covers ' + esc(near.label) + '. There <b>are</b> local events in this Dec 13 morning snapshot near that ZIP (they are not alerts — <b>no official ZIP-level alerts were found in this Dec 13 morning sweep</b>): ' + near.pins.length ? near.pins.map(function(n){ return 'Pin ' + n + ' — ' + esc(EVENTS[n-1].title); }).join('; ') : 'no snapshot pin is in that immediate area in this sweep' + '.</p>' +
-      '<p style="font-size:13.5px">“No alert here” means no alert <b>in this Dec 13 morning snapshot</b> — for the live picture, check the <b>LIVE pins</b> on this board (refreshed every 10 minutes from NWS), weather.gov, and your county emergency management.</p>';
+      '<p>None of the official alerts or federal declarations pinned here covers ' + esc(near.label) + '. There <b>are</b> local events in this Dec 20 evening snapshot near that ZIP (they are not alerts — <b>no official ZIP-level alerts were found in this Dec 20 evening sweep</b>): ' + near.pins.length ? near.pins.map(function(n){ return 'Pin ' + n + ' — ' + esc(EVENTS[n-1].title); }).join('; ') : 'no snapshot pin is in that immediate area in this sweep' + '.</p>' +
+      '<p style="font-size:13.5px">“No alert here” means no alert <b>in this Dec 20 evening snapshot</b> — for the live picture, check the <b>LIVE pins</b> on this board (refreshed every 10 minutes from NWS), weather.gov, and your county emergency management.</p>';
     return;
   }
   box.className += ' clear';
   box.innerHTML = '<h3>No official alert for ZIP ' + zip + ' in this snapshot</h3>' +
-    '<p>None of the official alerts or federal declarations pinned on this board covers that ZIP, and no pinned event is in that area. That is a statement about <b>this Dec 6, 2026 snapshot only</b> — not a guarantee about conditions there right now.</p>' +
+    '<p>None of the official alerts or federal declarations pinned on this board covers that ZIP, and no pinned event is in that area. That is a statement about <b>this snapshot only</b> — not a guarantee about conditions there right now.</p>' +
     '<p style="font-size:13.5px">For the live picture anywhere in the US: check the <b>LIVE pins</b> on this board (NWS alerts, refreshed every 10 minutes), <b>weather.gov</b> (alerts by ZIP), your county emergency management, and 511 for roads.</p>';
 });
 document.getElementById('zip').addEventListener('keydown', function(e){ if (e.key === 'Enter'){ e.preventDefault(); document.getElementById('btn-zip').click(); } });
@@ -22186,7 +22363,7 @@ function download(name, text, type){
   setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 400);
 }
 document.getElementById('btn-dl').addEventListener('click', function(){
-  var payload = { snapshot: 'Sheepdog — Dec 20, 2026 (morning sweep ~06:30 EST)', note: 'Public sources only; every event carries its source URL. Allegations are not findings. Live pins are not included — they belong to the live NWS/USGS feeds.', events: EVENTS.slice(0, SNAPSHOT_COUNT) };
+  var payload = { snapshot: 'Sheepdog — Dec 20, 2026 (evening sweep ~18:30 EST)', note: 'Public sources only; every event carries its source URL. Allegations are not findings. Live pins are not included — they belong to the live NWS/USGS feeds.', events: EVENTS.slice(0, SNAPSHOT_COUNT) };
   download('us-local-events-snapshot-2026-12-06.json', JSON.stringify(payload, null, 2), 'application/json');
   var lines = EVENTS.slice(0, SNAPSHOT_COUNT).map(function(ev){ return ev.n + '. [' + ev.level + ' / ' + ev.catLabel + ' / ' + ev.conf + '] ' + ev.title + '\n   ' + ev.loc + ' · ' + ev.time + '\n   ' + ev.sum + '\n   Do: ' + ev.action + '\n   Source: ' + ev.src + ' — ' + ev.url; });
   download('us-local-events-brief-2026-12-12.txt', 'SHEEPDOG — SNAPSHOT DEC 13, 2026 (MORNING SWEEP ~06:30 EST)\nPublic sources only. No pin does not mean all clear. Official warnings win.\n\n' + lines.join('\n\n'), 'text/plain');
@@ -22891,10 +23068,10 @@ function renderEmergencyBanner(){
       }
     }
     h += '<div class="explain"><button type="button" class="explain-btn" aria-expanded="false" style="color:#ffd166">About this banner — sources</button><div class="explain-body hidden"><p class="emergency-note mono">' + (femaDeclInfo.ok === true
-        ? 'Sources: FEMA open data (live check ' + fmtDT(femaDeclInfo.at) + ' — ' + femaDeclInfo.count + ' declaration(s) issued in the last ' + FEMA_WINDOW_DAYS + ' days) + this page’s Dec 6, 2026 snapshot. Re-checked every 10 minutes; a declaration leaves this banner when it leaves the feeds.'
+        ? 'Sources: FEMA open data (live check ' + fmtDT(femaDeclInfo.at) + ' — ' + femaDeclInfo.count + ' declaration(s) issued in the last ' + FEMA_WINDOW_DAYS + ' days) + this page’s snapshot. Re-checked every 10 minutes; a declaration leaves this banner when it leaves the feeds.'
         : femaDeclInfo.ok === false
-        ? 'The FEMA live check was unreachable on the last attempt (' + fmtDT(femaDeclInfo.at) + ') — showing the declarations in this page’s Dec 6, 2026 snapshot. The live check retries at the next 10-minute poll.'
-        : 'Showing the declarations in this page’s Dec 6, 2026 snapshot — the first FEMA live check is still running.')
+        ? 'The FEMA live check was unreachable on the last attempt (' + fmtDT(femaDeclInfo.at) + ') — showing the declarations in this page’s snapshot. The live check retries at the next 10-minute poll.'
+        : 'Showing the declarations in this page’s snapshot — the first FEMA live check is still running.')
       + '</p></div></div>';
   }
   h += '</div>';
