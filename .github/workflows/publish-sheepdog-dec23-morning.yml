@@ -1,0 +1,17 @@
+name: Publish Sheepdog Dec 23 morning
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/publish-sheepdog-dec23-morning.yml'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Swap morning export to index.html
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: 'git mv -f interactive-us-local-events-map-2026-12-23-morning.html index.html && git config user.name "github-actions[bot]" && git config user.email "github-actions[bot]@users.noreply.github.com" && git commit -m "Sheepdog Dec23 morning - 995 pins" && git push'
