@@ -407,7 +407,7 @@
   <div class="topbar-in">
     <span class="live-dot" aria-hidden="true"></span>
     <h1>SHEEPDOG</h1>
-    <span class="snap mono">SNAPSHOT · <b>Wed Dec 23, 2026 · Morning sweep (~06:30 EST)</b> · police blotters, NWS, USGS, NIFC, FEMA &amp; local news</span>
+    <span class="snap mono">SNAPSHOT · <b>Wed Dec 23, 2026 · Evening sweep (~18:30 EST)</b> · police blotters, NWS, USGS, NIFC, FEMA &amp; local news</span>
     <div class="top-actions">
       <button class="btn primary" id="btn-area" type="button">📍 Your area — find me</button>
       <button class="btn" id="btn-all" type="button">Show whole US</button>
@@ -502,7 +502,7 @@
       <div class="sweepcell"><b>Weather — every county, every state.</b> The National Weather Service issues alerts <b>by county and zone for all 50 states, DC, and the territories</b> — all 3,100+ counties and county-equivalents (Louisiana parishes, Alaska boroughs and census areas, independent cities). This page pulls the <b>complete national active-alerts feed</b>, not a state subset — an alert issued for any county in America is in the sweep the moment NWS publishes it.</div>
       <div class="sweepcell"><b>Earthquakes — every state.</b> The USGS feed is the <b>complete national catalog</b> (M2.5+, past day). Every quake USGS places in a US state or territory is eligible for a pin — nothing is filtered to a home region.</div>
       <div class="sweepcell"><b>Federal declarations — every state, county by county.</b> The FEMA check queries <b>all declarations nationwide</b> (emergency + major disaster, last 60 days). FEMA designates aid <b>by county</b>, and each declaration on this page names its designated counties.</div>
-      <div class="sweepcell"><b>Blotters, DOT &amp; news — an honest limit.</b> There is <b>no single public feed</b> that sweeps every county's police blotter, sheriff's log, and DOT board in real time — anyone claiming otherwise is overselling. The snapshot pins (1–995) are a <b>curated national sample</b> gathered from blotters, DOTs, wire services, and local news across the states shown — labeled as a snapshot, dated, and never presented as a live county-by-county sweep. The <b>live</b> county-level sweep is the NWS / USGS / FEMA layer above.</div>
+      <div class="sweepcell"><b>Blotters, DOT &amp; news — an honest limit.</b> There is <b>no single public feed</b> that sweeps every county's police blotter, sheriff's log, and DOT board in real time — anyone claiming otherwise is overselling. The snapshot pins (1–1007) are a <b>curated national sample</b> gathered from blotters, DOTs, wire services, and local news across the states shown — labeled as a snapshot, dated, and never presented as a live county-by-county sweep. The <b>live</b> county-level sweep is the NWS / USGS / FEMA layer above.</div>
     </div></div></div>
     <div class="livegrid">
       <div class="livecell"><b>National Weather Service — active alerts</b><br><span id="live-nws-status">Loading the live feed…</span><br><span class="mono" id="live-nws-time"></span><br><a href="https://api.weather.gov/alerts/active" target="_blank" rel="noopener">api.weather.gov/alerts/active ↗</a></div>
@@ -515,7 +515,7 @@
 
   <section class="dangerlane" aria-label="Dangerous activity lane — shootings and fires">
     <h2>🚨 Dangerous activity — shootings &amp; structure fires</h2>
-    Also new this edition — 12 new pins (984-995): Jasper County TX deadly tornado (984 Tier1); Wed SPC Slight Risk ~47M (985 Tier1); Missouri Ozarks radar signatures (986); Goodlettsville fire 3 dead (987); Shady Hills barricade resolved (988); Miami shootings (989); Christmas air travel Wed (990 Tier1); San Ramon M3.4 (991); SE Alaska/Thompson Pass warnings (992); Fond du Lac fire (993); Anchorage avalanche TFR (994); West Palm Beach VIP TFR (995). <b>Updates —</b> Iowa-Minnesota blizzard I-80/I-35 closed (943 Tier1); Northeast High Wind Warnings (916 Tier1); WA outages ~58k (925 Tier1); CA king tides (913 Tier1); Bering Strait blizzard extended Fri (922); Kilauea Dec27-Jan4 (920); King Salmon warning closures (362); Marsh 2 85% (716); Mayport TFR expired (972). FEMA no new declaration verified Tue-Wed, Jasper county declaration is local not FEMA. No official ZIP-code alert verified. Held recycled/single-source/scanner items excluded. <b>Status —</b> NO ongoing active-shooter found where police say ongoing. 995 pins total, 50 states.<p>Honest limit: there is <b>NO single nationwide live crime database</b>, so this lane runs on <b>sweeps</b>, not a 10-minute live trigger like quakes and weather. Only law-enforcement / fire-department statements or 2+ reputable news outlets are pinned — never scanner chatter or social rumors alone. Active-shooter pins are shown only while police say an incident is ongoing.</p>
+    Also new this edition — 12 new pins (996-1007): Southeast flash flooding Mobile rescue (996 Tier1); NJ State of Emergency 10pm (997 Tier1); Cincinnati Roselawn shooting 1 dead no public threat (998); UMN shots-fired advisory lifted no injuries (999); Minnetonka man shot dead investigation (1000); Jersey City fire 25 displaced (1001); Phoenix fire 9 displaced (1002); San Leandro fire 12 displaced (1003); Muskegon fire 5 displaced (1004); Detroit CO 57 evacuated returned (1005); Seattle gas leak secured (1006); M4.5 Adak (1007). <b>Updates —</b> Jasper TX preliminary EF3 140mph (984 Tier1); Iowa I-80/I-35 STILL closed no reopening (943 Tier1); SPC prelim 0 tornado reports (985 Tier1); Northeast High Wind Warning + NJ emergency (916 Tier1); WA PSE ~45-47.7k ETRs Dec26 (925 Tier1); air travel 8,006 delays/413 cancels 6pm ET (990 Tier1); SF Bay king-tide warning reissued (913 Tier1); Halltown EF0 confirmed (986); San Ramon revised M3.3 (991); Anchorage TFR expired (994). FEMA no new declaration verified Wed, NJ emergency is state not FEMA, Jasper county declaration local. No official ZIP-code alert verified. Held recycled/single-source/scanner items + Las Vegas barricade outcome unverified excluded. <b>Status —</b> NO ongoing active-shooter found where police say ongoing. 1007 pins total, 50 states.<p>Honest limit: there is <b>NO single nationwide live crime database</b>, so this lane runs on <b>sweeps</b>, not a 10-minute live trigger like quakes and weather. Only law-enforcement / fire-department statements or 2+ reputable news outlets are pinned — never scanner chatter or social rumors alone. Active-shooter pins are shown only while police say an incident is ongoing.</p>
     <p><b>Two-tier pins:</b> the national map shows Tier 1 (biggest) events only. Tier 2 state/county events appear when you set your area (ZIP, GPS, or state pick) or zoom in — and they are always in the feed and in “Closest reports to you” once your area is set.</p>
   </section>
   <div class="grid2" style="margin-top:0;margin-bottom:14px">
@@ -523,7 +523,7 @@
       <details id="fresh-details">
         <summary class="boxsum">Source freshness — when each feed was actually retrieved</summary>
         <div style="margin-top:8px">
-<div class="freshrow"><span><b>Snapshot board</b> (pins 1–995) — police blotters, DOTs, NIFC, FEMA &amp; news</span><span class="when">Retrieved ~06:30 EST Dec 23 · Fixed snapshot — Wed Dec 23, 2026 · Morning sweep (~06:30 EST) · TOP ITEM: Jasper County TX tornado 1 dead (Pin 984, Tier 1); Iowa-Minnesota blizzard closures (Pin 943, Tier 1); Wed Slight Risk (Pin 985, Tier 1); 12 new pins</span></div>
+<div class="freshrow"><span><b>Snapshot board</b> (pins 1–1007) — police blotters, DOTs, NIFC, FEMA &amp; news</span><span class="when">Retrieved ~18:30 EST Dec 23 · Fixed snapshot — Wed Dec 23, 2026 · Evening sweep (~18:30 EST) · TOP ITEM: Iowa blizzard I-80/I-35 still closed no reopening (Pin 943, Tier 1); NJ State of Emergency 10pm + Northeast Christmas Eve storm (Pins 997/916, Tier 1); Jasper TX preliminary EF3 (Pin 984, Tier 1); 12 new pins</span></div>
           <div class="freshrow"><span><b>National Weather Service</b> — active alerts (LIVE)</span><span class="when" id="fresh-nws">First check running…</span></div>
           <div class="freshrow"><span><b>USGS</b> — earthquakes M2.5+, past day (LIVE)</span><span class="when" id="fresh-usgs">First check running…</span></div>
           <div class="freshrow"><span><b>FEMA Open Data</b> — emergency &amp; disaster declarations (LIVE)</span><span class="when" id="fresh-fema">First check running…</span></div>
@@ -566,8 +566,9 @@
       <button class="chip" type="button" data-filter="infra" aria-pressed="false"><span class="cdot" style="background:var(--infra)"></span>Power &amp; utilities</button>
       <button class="chip" type="button" data-filter="fema" aria-pressed="false"><span class="cdot" style="background:var(--fema)"></span>Federal declarations (FEMA)</button>
     </div>
-    <p class="feed-note" id="feed-note">Showing <b>all 995 events</b> in the feed — <b>995 snapshot events (Dec 23)</b>. <b>Filters narrow the feed only — pins never disappear from the map.</b> One report can raise a flag; it never erases another. No pin near you means <b>no report in this snapshot</b>, not “all clear.”</p>
-  <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">Snapshot methodology — how this board was built</button><div class="explain-body hidden"><p class="feed-note mono" id="retrieval">SNAPSHOT — WED DEC 23, 2026 · MORNING SWEEP (~06:30 EST): 983 pins carried forward plus 12 new pins (984-995) — Jasper County TX tornado 1 dead (984 Tier1); Iowa-Minnesota blizzard closures (943); Wed Slight Risk ~47M (985); WA outages ~58k (925); Northeast High Wind Warnings (916). No ongoing active-shooter found. FEMA no new declaration verified. 995 pins total, 50 states.
+    <p class="feed-note" id="feed-note">Showing <b>all 1007 events</b> in the feed — <b>1007 snapshot events (Dec 23)</b>. <b>Filters narrow the feed only — pins never disappear from the map.</b> One report can raise a flag; it never erases another. No pin near you means <b>no report in this snapshot</b>, not “all clear.”</p>
+  <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">Snapshot methodology — how this board was built</button><div class="explain-body hidden"><p class="feed-note mono" id="retrieval">SNAPSHOT — WED DEC 23, 2026 · EVENING SWEEP (~18:30 EST): 995 pins carried forward plus 12 new pins (996-1007) — Iowa I-80/I-35 still closed no reopening (943 Tier1); NJ State of Emergency 10pm (997 Tier1); Northeast Christmas Eve storm (916); Jasper TX preliminary EF3 (984); Mobile flash-flood rescue (996); air 8,006 delays/413 cancels (990). No ongoing active-shooter found. FEMA no new declaration verified. 1007 pins total, 50 states.
+Prior check — SNAPSHOT — WED DEC 23, 2026 · MORNING SWEEP (~06:30 EST): 983 pins carried forward plus 12 new pins (984-995) — Jasper County TX tornado 1 dead (984 Tier1); Iowa-Minnesota blizzard closures (943); Wed Slight Risk ~47M (985); WA outages ~58k (925); Northeast High Wind Warnings (916). No ongoing active-shooter found. FEMA no new declaration verified. 995 pins total, 50 states.
 Prior check — SNAPSHOT — TUE DEC 22, 2026 · EVENING SWEEP (~18:30 EST): 973 pins carried forward plus 10 new pins (974-983) — South Tornado Watches 731+732 (944 Tier1); WA outages ~105k (925); Northeast Flood Watches (916); Starship catch complete (942); Sea-Tac recovery (933). No ongoing active-shooter found. FEMA no new declaration verified. 983 pins total, 50 states.
 Prior check — SNAPSHOT — TUE DEC 22, 2026 · MORNING SWEEP (~06:30 EST): 964 pins carried forward plus 9 new pins (965-973) — WA outages easing ~131k PSE (925 Tier1); Upper Midwest warnings Tue-Thu (943); South Slight Risk Tue (944); CA king tides (913); Sea-Tac recovery (933). No ongoing active-shooter found. FEMA no new declaration verified. 973 pins total, 50 states.
 Prior check — SNAPSHOT — MON DEC 21, 2026 · EVENING SWEEP (~18:30 EST): 941 pins carried forward plus 23 new pins (942-964) — WA outages ~316-350k (925 Tier1); Starship Flight 16 (942 Tier1); Plains warnings (943); South Slight Risk Tue (944); M5.5 Atka (946). No ongoing active-shooter found. FEMA no new declaration Mon. 964 pins total, 50 states.
@@ -673,7 +674,7 @@ Prior check — SNAPSHOT — FRI DEC 11, 2026 · MORNING SWEEP (~06:30 EST): 648
           </div>
         </div>
       </details>
-            <div class="tiernote"><b>How the two tiers work:</b> Zoomed out on the whole US, the map shows <b>Tier 1 — the biggest national events</b> only, so it stays uncluttered. Enter a ZIP, use GPS, pick a state, or zoom into an area and <b>Tier 2 — state &amp; county events for that area</b> appear on the map too. An area lookup reveals local pins in that state and within about 500 miles of it, so you may also see local pins from neighboring states. The feed below always lists <b>all 995 pins</b> with a Tier 1 / Tier 2 tag — nothing is hidden from the feed. <b>No official ZIP-level alerts found from official guidance in this sweep.</b></div>
+            <div class="tiernote"><b>How the two tiers work:</b> Zoomed out on the whole US, the map shows <b>Tier 1 — the biggest national events</b> only, so it stays uncluttered. Enter a ZIP, use GPS, pick a state, or zoom into an area and <b>Tier 2 — state &amp; county events for that area</b> appear on the map too. An area lookup reveals local pins in that state and within about 500 miles of it, so you may also see local pins from neighboring states. The feed below always lists <b>all 1007 pins</b> with a Tier 1 / Tier 2 tag — nothing is hidden from the feed. <b>No official ZIP-level alerts found from official guidance in this sweep.</b></div>
       <div class="basemap-note hidden" id="basemap-note" role="status" aria-live="polite"></div>
       <div id="map" role="application" aria-label="Interactive map of local events across the United States"></div>
       <div class="pointpanel hidden" id="point-panel">
@@ -755,9 +756,9 @@ Prior check — SNAPSHOT — FRI DEC 11, 2026 · MORNING SWEEP (~06:30 EST): 648
       <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">Read the house rules — confidence &amp; claim strength explained</button><div class="explain-body hidden"><ul>
         <li><b>Official warnings win.</b> If the National Weather Service, your sheriff, or your city says move, shelter, or avoid an area — do that. This board never overrules them.</li>
         <li><b>Your area is wherever you are.</b> The board opens on the whole US and never assumes a home state. The Your area panel personalizes from your device's location (with your permission), a state you pick, or a ZIP you check — in any state. Your coordinates are never stored.</li>
-        <li><b>The live sweep is national and county-level; the snapshot is a sample.</b> Live NWS alerts cover every county in every state; live USGS and FEMA checks are nationwide. The 995 snapshot pins are a curated, dated sample from blotters, DOTs, and news — no honest page can claim a real-time sweep of every county blotter, and this one doesn't.</li>
+        <li><b>The live sweep is national and county-level; the snapshot is a sample.</b> Live NWS alerts cover every county in every state; live USGS and FEMA checks are nationwide. The 1007 snapshot pins are a curated, dated sample from blotters, DOTs, and news — no honest page can claim a real-time sweep of every county blotter, and this one doesn't.</li>
         <li><b>Corroborate, never veto.</b> Every pin shows its confidence: <b>Verified</b> (official source in its own lane), <b>Corroborated</b> (2+ independent origins), or <b>Single-source</b> (one report — treat as a flag to check, not a fact). Ten outlets repeating one post still count as one origin.</li>
-        <li><b>No pin ≠ all clear.</b> This is a snapshot of what blotters, wire services, and agencies had published by the morning sweep (~06:30 EST) on Dec 23 — 983 of them carried forward from the Dec 22 evening board, updated in place where each pin notes it.</li>
+        <li><b>No pin ≠ all clear.</b> This is a snapshot of what blotters, wire services, and agencies had published by the evening sweep (~18:30 EST) on Dec 23 — 995 of them carried forward from the Dec 23 morning board, updated in place where each pin notes it.</li>
         <li><b>Two tiers.</b> Tier 1 pins are the biggest national events and show on the zoomed-out US map. Tier 2 pins are state/county events — hidden on the national map, revealed for your area by ZIP, GPS, state pick, or zoom-in, and always listed in the feed with a Tier tag.</li>
         <li><b>Dangerous-activity lane.</b> Shootings and structure fires are pinned only from police/fire statements or 2+ reputable outlets. Ongoing active-shooter pins show only while police say ongoing. There is no nationwide live crime database, so this lane runs on sweeps, not the 10-minute poll.</li>
         <li><b>Claim labels.</b> <b>CONFIRMED</b> = primary/official source or technical check plus corroboration. <b>WIDELY REPORTED</b> = 2+ reputable outlets or a single fire/police-sourced report as noted. <b>CLAIMED — PROVISIONAL</b> = single-source, not confirmed — treat as a flag to check.</li>
@@ -772,7 +773,7 @@ Prior check — SNAPSHOT — FRI DEC 11, 2026 · MORNING SWEEP (~06:30 EST): 648
       <h2>The national picture, Dec 11</h2>
 <p><b>St. Johns River — still at record flood.</b> NWS Melbourne flood warnings were reissued Fri Dec 11 about 10:44–10:52 a.m. EST until further notice. Astor 4.1 ft (major flood), DeLand 6.2 ft (several weeks to fall below major flood), above Lake Harney 11.7 ft; Cocoa was 17.08 ft at 3:15 a.m. EST Fri (provisional via Nivelmap mirror), still above flood stage (16.00 ft) and in major flood, declining very slowly. No evacuation order found. Crest was 18.77 ft ~1:30 a.m. Nov 21 (provisional, above the 1953 record 17.55 ft). Flood Warnings for all five St. Johns River points (Astor, DeLand, Sanford, Geneva, Cocoa) have expired, but the river remains in major flood. Point readings (Dec 2 statements, latest readable): DeLand 6.5 ft, forecast crest 6.6 ft late this week, above the former record crest; Sanford 9.2 ft (record exceeded, steady through Sat); Above Lake Harney (Geneva) 12.8 ft (record exceeded, very slow decline); Astor 4.3 ft (flood stage 2.3 ft), steady into the weekend, falling to ~4.1 ft mid-next week; SR-46 water-covered near Jungle/Prevatt Rds. DR-4956-FL was DECLARED Nov 24 (Individual Assistance for Brevard, Indian River, Martin, Okeechobee, Palm Beach and St. Lucie; debris removal and emergency protective measures also approved; FEMA press release Nov 24). DR-4957-FL was DECLARED Nov 26 — Florida's second request (Nov 17–20 flooding) APPROVED: Individual Assistance for Brevard and Broward counties ONLY; Public Assistance for Brevard, Broward, Flagler, Indian River, Orange, Putnam, Seminole and Volusia (incident begin Nov 16). Palm Bay Estates evacuations: mandatory evacuation for ~65 homes ordered Thu Nov 19; NOT verified whether the order is still in effect as of Dec 6 — last confirmation of 'still in effect' is Tue Nov 24; do not report it as current or lifted. Seminole County officials say flooding may not fully recede until Christmas. (Pin 23.)</p>
 <p><b>Severe weather — Thanksgiving nor'easter moved on; recovery continues; outages ~222 in PA; WSSC lift CONFIRMED.</b> The storm peaked Thu Nov 26 and has moved on. Power outages fell from ~935,000 at the Thu-evening peak to 671,178 Fri 6:09 a.m. CT, ~335,000–357,000 Fri evening, ~185,000–201,000 Sat morning (MassOutage 200,789 at 09:50 UTC; weatheralertsmap 185,286 at 2:28 a.m. EST), ~31,500 in PA at ~4:29 p.m. EST Sat, and ~12,373 in PA at ~4:38 a.m. EST Sun (Steagall tracker: PECO 3,308; PPL 7,193), and ~2,961 in PA at ~6:32 p.m. EST Sun (Steagall tracker), and ~4,834 in PA at ~6:27 a.m. EST Mon (Steagall tracker: FirstEnergy PA 2,901; PECO 1,100; PPL 830) — new wind-related outages overnight, and ~3,686 in PA at ~6:27 p.m. CST Mon (Steagall tracker: PPL 1,555; FirstEnergy 1,409; PECO 721; Duquesne Light 1) — DOWN from this morning, and ~1,907 in PA at ~6:32 p.m. EST Tue (Steagall tracker, 84 active outages) — DOWN from ~3,686 Mon evening, and ~1,745 in PA at ~6:30 a.m. EST Wed Dec 2 (Steagall tracker) — DOWN from ~1,907 Tue evening, and ~617 in PA at ~6:30 p.m. EST Wed Dec 2 (Steagall tracker) — DOWN from ~1,745 Wed morning, and ~135 in PA at ~6:30 a.m. EST Thu Dec 3 (Steagall tracker) — DOWN from ~617 Wed evening, and ~694 in PA at ~6:30 p.m. EST Thu Dec 3 (Steagall tracker) — UP from ~135 this morning, and ~238 in PA at ~6:30 a.m. EST Fri Dec 4 (Steagall tracker) — DOWN from ~694 Thu evening, and ~1,109 in PA at ~6:27 p.m. EST Fri Dec 4 (Steagall tracker, 47 active outages) — UP sharply from ~238 this morning, and ~688 in PA at ~6:30 a.m. EST Sat Dec 5 (Steagall tracker, 36 active outages) — DOWN from ~1,109 Fri evening, and ~562 in PA at ~6:32 p.m. EST Sat Dec 5 (Steagall tracker, 35 active outages) — DOWN from ~688 this morning, and ~231 in PA at ~6:27 a.m. EST Sun Dec 6 (Steagall tracker, 34 active outages) — DOWN from ~562 Sat evening, and ~2,224 in PA at ~6:32 p.m. EST Sun Dec 6 (Steagall tracker, 51 active outages) — UP sharply from ~231 this morning, and ~14,748 in PA at ~6:27 a.m. EST Mon Dec 7 (Steagall tracker, 243 active outages) — UP sharply from ~2,224 Sun evening, and ~26,703 in PA at ~6:28 p.m. EST Mon Dec 7 (Steagall tracker, 912 active outages) — UP sharply from ~14,748 this morning, and ~9,363 in PA at ~6:22 a.m. EST Tue Dec 8 (Steagall tracker, 430 active outages) — DOWN sharply from ~26,703 Mon evening; 48h peak 28,252, and ~1,839 in PA at ~6:35 p.m. EST Tue Dec 8 (Steagall tracker, 102 active outages) — DOWN sharply from ~9,363 this morning, and ~2,499 in PA at ~6:30 a.m. EST Wed Dec 9 (Steagall tracker, 43 active outages) — UP from ~1,839 Tue evening, and ~900 in PA at ~6:30 p.m. EST Wed Dec 9 (Steagall tracker, 48 active outages) — DOWN sharply from ~2,499 this morning, and ~488 in PA at ~6:30 a.m. EST Thu Dec 10 (Steagall tracker, 25 active outages) — DOWN sharply from ~900 Wed evening, and ~1,595 in PA at ~6:30 p.m. EST Thu Dec 10 (Steagall tracker, 24 active outages) — UP sharply from ~488 this morning. This morning PA outages were down sharply to ~222 customers across 10 active outages. Restoration: PPL says &gt;181,000 customers lost power since Thu; full restoration could run to Mon Nov 30 for some. WSSC Water LIFTED its Essential Water Use Only request at 8:30 a.m. Fri Nov 27 for all 1.9M customers in Montgomery and Prince George's counties, MD — CONFIRMED from WSSC's own final-update page — both filtration plants are producing safe drinking water and the system is operating normally. (The Philadelphia boil-water advisory is a SEPARATE item — Pin 420: ~18,000 accounts in upper West Philadelphia; LIFTED Sat morning Nov 28 after clean second-round tests — pin CLOSED.) New Jersey's statewide State of Emergency ran through Fri Nov 27. SPC Day 1 (Sun Dec 6, valid 061200Z–071200Z): ENHANCED RISK of severe thunderstorms across portions of the Southeast into the Ohio and Tennessee Valleys — several damaging wind gusts possible east of the lower Mississippi Valley into the Appalachians and Mid-Atlantic; a few tornadoes (one or two potentially strong) possible over the Tennessee Valley into the Southeast. The outbreak is over: SPC Dec 9 reports (reporting day closed 1159Z Dec 10; zero at the last read): ZERO tornado, ZERO hail, ZERO wind reports filed. SPC Dec 10 reports (reporting day still open): 0 tornado, 0 hail, 1 wind (Grover, NC — possible tornado, trees/power lines down); ONE Tornado Warning was active at the 18:30 read (Union County, NC) — expired by the evening build; ZERO Tornado Watches, ZERO Flash Flood Warnings at the 18:30 read. SPC Dec 8 reports (reporting day closed): ZERO tornado, ZERO hail, ZERO wind reports filed. SPC Dec 6 reports (final): 15 unique tornadoes (16 rows) — 3 late filings: brief EF0s near Pittsburg IL and Midway IL, and a confirmed EF0 at Canton MI (75 mph, 0.5 mi); hail final 6 reports; wind 152 rows. SPC Day 1 TODAY (Thu Dec 10): NO SEVERE THUNDERSTORM AREAS FORECAST — no severe threat anywhere in the CONUS. SPC Day 2 (Fri Dec 11): NO SEVERE THUNDERSTORM AREAS FORECAST — thunderstorms not expected anywhere in the CONUS. SPC storm reports for Dec 4 (now complete, 1200Z–1159Z): 11 tornado reports (8 MS — Clinton ×4 incl. the 1251 UTC report, Ratliff Ferry, Johns, Cross Roads, Polkville — + 2 GA, Saffold + Hentown — + 1 AL, Silverhill/Clay City, 11:42 UTC, pinned as 522), 0 hail, 0 wind. SPC Dec 5 reports (reporting day closed 1159Z Dec 6): 11 tornado (Snyder, TX filed; Randlett, OK and Shreveport, LA still NOT filed), 44 hail (largest 4.00 in at Ravia, OK), 24 wind. Tornadoes: Burkburnett, TX (5:03 p.m. CST; 10 homes severely damaged); Davis/Sulphur, OK (6:25 p.m.; 5 homes destroyed); Marlow, OK (6:33 p.m.; structural damage, semi overturned on US-81); Maysville/Wayne, OK (4:29 p.m.; captured on live broadcast); Roff/northwestern Ada, OK (7:12 p.m.; 1 home destroyed); Toltec Mounds, AR (9:52 p.m.; garage roof blown off, outbuilding destroyed); Siloam Springs, AR (~12:25 a.m. Dec 6; now rated EF3, 200+ buildings damaged/destroyed, 36 injured, no deaths — NWS Tulsa survey issued Sun evening: 135–145 mph, 5.4-mile path); Kamay, TX (5:39 p.m.) and Iowa Park, TX (5:50 p.m.), brief, no damage reported; Snyder, TX (3:08 p.m.; Scurry County EM dashcam video). No deaths reported anywhere in the outbreak as of the read. SPC Dec 6 reports (final): 15 unique tornadoes (16 rows), hail max 2.00 in (Patterson/Des Arc, Wayne Co MO), 152 wind reports (mostly trees/power lines down across GA/AL/TN/SC/KY/NC/OH/PA), wind max 64 mph (Lakefront New Orleans ASOS). Tornadoes: Birmingport, AL (1:15 p.m. CST; structure damage, likely tornado; Jefferson County tornado rated at least EF0); Legion Field/Birmingham, AL (1:49 p.m. CST; warehouse roof off Finley Blvd, TDS; now survey-confirmed EF0, 1.5 mi, 70 mph); Gordonville, AL (5:22 p.m. CST; TDS only, no damage reported; EF rating pending); plus 3 late filings: brief EF0s near Pittsburg, IL and Midway, IL, and a confirmed EF0 at Canton, MI (75 mph, 0.5 mi) — HELD, SPC-only, not pinned. SPC Dec 7 reports (reporting day closed): ZERO tornado, ZERO hail, ZERO wind reports filed. SPC Dec 3 storm reports (now complete): 1 tornado — Silverhill/Clay City, Baldwin Co AL, 11:42 UTC (5:42 a.m. CST). CORRECTION to the Dec 4 morning file: the morning sweep's 'ZERO tornado reports Dec 3' was correct at its 11:30 UTC read time, but the Silverhill tornado touched down at 11:42 UTC, twelve minutes later; it is pinned as 522, not a morning miss. Also 1 hail report (Harrison Co TX) and 7 wind reports on the Dec 3 page. A Tornado Warning ran 5:20–5:45 p.m. CST for south central Walton County, FL (Santa Rosa Beach; radar-indicated rotation, no touchdown or damage confirmed) — EXPIRED, past event; pin CLOSED Nov 30 (Pin 447). NHC Tropical Weather Outlook (Central Pacific, issued 8:00 p.m. HST Mon Nov 30): no tropical cyclone formation expected in the next 7 days; this is the last regularly scheduled outlook of the 2026 hurricane season — special outlooks only if conditions warrant. Flash Flood Warnings: 0 active at ~06:27 EST Fri; Flood Warnings: 11 in effect (Skokomish River at Potlatch, WA until Dec 11, 10:00 p.m. PST, minor; FL St. Johns basin five points, major flood until further notice; Cache River, AR; Big Black River at West, MS until Dec 12 noon CT; Maricopa, AZ dam-release warnings until Dec 12, 11:00 a.m. MST). Winter Storm Warning: 8 in the WA/OR Cascades until Dec 11, 10:00 p.m. PST; High Wind Warning: 6. The Coconino/Navajo, AZ warning (until Dec 9, 11:00 p.m. MST) is GONE from the feed — treat as expired. The St. Johns River gauges in FL remain in major flood. The George/Greene County and Wolf River flood warnings in Mississippi are NO LONGER LISTED (expired or cancelled). NWS filtered morning read: ZERO Tornado Warnings, ZERO Flash Flood Warnings, ZERO Severe Thunderstorm Warnings, ZERO Tsunami/Hurricane Warnings. Flood Warnings: 11. Winter Storm Warning: 8; High Wind Warning: 6. Records (unchanged): Cape May, NJ broke its all-time record high-water mark; Norfolk, VA (Sewell's Point) measured its highest storm tide since Hurricane Isabel in Sep 2003; Wachapreague, VA topped its 2006 record by 1.5+ ft; Duck, NC tidal gauge set a preliminary all-time record. Macy's Thanksgiving Day Parade RAN Sat Nov 28, 8:30 a.m. ET — postponed from Thu, first time in its 100-year history; no incidents in sources read. (Pin 305.)</p>
-<p><b>Also new this edition — 12 new pins (984-995): Jasper County TX deadly tornado (984 Tier1); Wed SPC Slight Risk ~47M (985 Tier1); Missouri Ozarks radar signatures (986); Goodlettsville fire 3 dead (987); Shady Hills barricade resolved (988); Miami shootings (989); Christmas air travel Wed (990 Tier1); San Ramon M3.4 (991); SE Alaska/Thompson Pass warnings (992); Fond du Lac fire (993); Anchorage avalanche TFR (994); West Palm Beach VIP TFR (995). <b>Updates —</b> Iowa-Minnesota blizzard I-80/I-35 closed (943 Tier1); Northeast High Wind Warnings (916 Tier1); WA outages ~58k (925 Tier1); CA king tides (913 Tier1); Bering Strait blizzard extended Fri (922); Kilauea Dec27-Jan4 (920); King Salmon warning closures (362); Marsh 2 85% (716); Mayport TFR expired (972). FEMA no new declaration verified Tue-Wed, Jasper county declaration is local not FEMA. No official ZIP-code alert verified. Held recycled/single-source/scanner items excluded. <b>Status —</b> NO ongoing active-shooter found where police say ongoing. 995 pins total, 50 states.</p>
+<p><b>Also new this edition — 12 new pins (996-1007): Southeast flash flooding Mobile rescue (996 Tier1); NJ State of Emergency 10pm (997 Tier1); Cincinnati Roselawn shooting 1 dead no public threat (998); UMN shots-fired advisory lifted no injuries (999); Minnetonka man shot dead investigation (1000); Jersey City fire 25 displaced (1001); Phoenix fire 9 displaced (1002); San Leandro fire 12 displaced (1003); Muskegon fire 5 displaced (1004); Detroit CO 57 evacuated returned (1005); Seattle gas leak secured (1006); M4.5 Adak (1007). <b>Updates —</b> Jasper TX preliminary EF3 140mph (984 Tier1); Iowa I-80/I-35 STILL closed no reopening (943 Tier1); SPC prelim 0 tornado reports (985 Tier1); Northeast High Wind Warning + NJ emergency (916 Tier1); WA PSE ~45-47.7k ETRs Dec26 (925 Tier1); air travel 8,006 delays/413 cancels 6pm ET (990 Tier1); SF Bay king-tide warning reissued (913 Tier1); Halltown EF0 confirmed (986); San Ramon revised M3.3 (991); Anchorage TFR expired (994). FEMA no new declaration verified Wed, NJ emergency is state not FEMA, Jasper county declaration local. No official ZIP-code alert verified. Held recycled/single-source/scanner items + Las Vegas barricade outcome unverified excluded. <b>Status —</b> NO ongoing active-shooter found where police say ongoing. 1007 pins total, 50 states.</p>
 <p><b>Fire — Dugger, AL 567 ac / 90% contained; Little Ridge, VA 1,507 ac / 100% contained; Apperson fire, OK 311 ac / 50% (Dec 1 IMSR); White Oak Flat 100% CONTAINED, closure lifted; Bee Haven + Wild River off the large-uncontained list but still active.</b> Little Ridge (Highland Co., VA): 1,507 acres, 100% contained (WFIGS feed, Dec 6, 07:30 UTC) — 12 miles SW of Monterey, VA; no longer in the Dec 5 IMSR incident table (routine reporting ended). Dugger Fire (Cleburne Co., AL): 567 acres, 90% contained (WFIGS feed, Dec 6; was 87% in the Dec 4 assessment); 5 miles SE of Piedmont, AL; threatened residences and trail closures; staffing down to 37 personnel. White Oak Flat (Alleghany Co., VA): 2,237 acres, 100% contained (NIFC feed, since Nov 27; final report Dec 1); the Forest Service closure order has been lifted. The Dec 1 IMSR figure (~1,000 ac, est. containment Dec 5) is superseded. Bee Haven (2), FL: 2,060 acres, 90% contained (Nov 26 data) — still listed active Nov 27, 4:43 p.m.; off the NIFC large-uncontained list but still active, NOT contained. Wild River, NH: 821 acres, 75% contained (Nov 24 data) — “winding down,” no measurable growth in 24h, 7 personnel; Wild River Road closure still in effect; off the NIFC large-uncontained list but still active, NOT contained. Nationally: NIFC National Fire News (read Dec 5) — Hagen Fire, OR, 61,380 acres, the largest active fire nationally; page still not directly readable (JS-rendered); NW FireWatch's latest IMSR article is still the Dec 2 piece (Dec 1 figures); 373 firefighters/support personnel assigned nationwide (Nov 27 figures); large fires named are Dugger (AL) and Little Ridge (VA) — White Oak Flat is now 100% contained. Apperson, OK (Osage Agency/BIA, 2 mi W of Burbank) — 311 ac, 50% contained (Dec 1 IMSR). Berry Farm West, TX (167 ac) is 100% contained; National Preparedness Level 1. YTD: 70,751 fires, 9,505,092 acres (Nov 27 report — not re-read this sweep). SPC Day 1 + Day 2 Fire Weather Outlooks: NO CRITICAL AREAS — fire-weather concerns low across CONUS. Hagen Fire, OR (61,380 acres) is NOT pinned — not verified as new; noted here only. (Pins 2, 7, 256, 272, 361.)</p>
 <p><b>FEMA —</b> Open API VERIFIED this morning via v2 (v1 still returns 404); filtered query for declarations dated Dec 3–11 returned count 0. CORRECTION: nine declarations are dated Dec 1, 2026 — DR-4958-KS (severe storms/straight-line winds), DR-4959-WA (wildfires — pinned as Pin 506), DR-4960-SD (severe storm/straight-line winds), DR-4961-WA (wildfires, tribal), DR-4962-WA (wildfires, tribal), DR-4963-AL (Hurricane Isaias, incident period Oct 7–12; Public Assistance for 23 Alabama counties — Baldwin, Barbour, Butler, Choctaw, Clarke, Coffee, Conecuh, Covington, Crenshaw, Dale, Dallas, Escambia, Geneva, Henry, Houston, Lowndes, Marengo, Monroe, Perry, Pike, Sumter, Washington and Wilcox; Individual Assistance and Hazard Mitigation funding remain under review), DR-4964-NM (severe storms/flooding associated with Hurricane Polo), DR-4965-KS (severe storms, straight-line winds, tornadoes, flooding), DR-4966-CO (severe storms, flooding, landslides, mudslides). The Dec 3 morning edition's 'no new declarations Dec 1–Dec 3' was based on a top-5-by-date query that returned only DR-4963 rows. DR-4967-NJ was declared Dec 2 (severe storms Sep 25–27; Atlantic, Cape May, Monmouth). No declarations dated Dec 3, 4, 5, 6, 7, 8, 9, 10 or 11. DR-4957-FL was DECLARED Nov 26 (severe storms and flooding, incident begin Nov 16; Individual Assistance for Brevard and Broward counties ONLY; Public Assistance for Brevard, Broward, Flagler, Indian River, Orange, Putnam, Seminole and Volusia — Florida's second flooding request, APPROVED). DR-4956-FL DECLARED Nov 24 (Individual Assistance for Brevard, Indian River, Martin, Okeechobee, Palm Beach and St. Lucie; debris removal + emergency protective measures also approved; FEMA press release Nov 24). A Dec 3 story about '$100M FEMA flood aid for Florida' re-announces the Nov 24 (DR-4956-FL) and Nov 26 (DR-4957-FL) declarations — not a new declaration. President Trump held a signing event at Mar-a-Lago on Thu Nov 26 expediting ~$100M in FEMA funding — the DR-4956 declaration itself was approved Nov 24; do NOT report Nov 26 as the DR-4956 declaration date. EM-3661-IA emergency declaration covers the Middletown, IA detonation (lead-azide response; all-clear confirmed evening Nov 25). (Pins 23, 233, 491, 506.)</p>
 <p><b>TFRs —</b> notable Dec 11 evening: Doral, FL G20 restrictions Dec 13–14 (NORAD/FAA; some news windows differ — use the NOTAM); Palm Beach VIP TFR Sat Dec 12–Jan 3, 2027 (end date WIDELY REPORTED); Aiken, SC hazard TFR 6/2595 Dec 11–13, cause not stated and not speculated on; Lisbon, ND incident TFR 6/2525 still in effect to Dec 12, 7:00 p.m. CT, incident still unidentified and held. (Pin 362.)</p>
@@ -820,7 +821,7 @@ Prior check — SNAPSHOT — FRI DEC 11, 2026 · MORNING SWEEP (~06:30 EST): 648
   </section>
 
   <footer>
-    <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">About this snapshot — full notes</button><div class="explain-body hidden"><p style="margin:0">Snapshot built Wednesday, December 23, 2026 — morning sweep (~06:30 EST) — from the public sources above: 983 pins carried forward from the Dec 22 evening board (updated in place where noted) plus 12 new pins (Pins 984–995) — 995 pins total. The snapshot pins (1–995) do not change; the LIVE layer refreshes itself in your browser every 10 minutes from the NWS and USGS feeds, with the retrieval time shown on each live pin and in the live panel. The live sweep covers all 50 states and every county through those national feeds; the snapshot is a curated national sample gathered from blotters, DOTs, wire services, and local news across the states. Your-area personalization uses your device location only in your browser for the current session — it is never stored or sent anywhere except the public place-name lookups named in Sources. This page is not an emergency service — for anything urgent, use 911, weather.gov, and your local emergency management. Event locations are city/county-level except USGS epicenters. Allegations in police items are charges or reports, not findings — everyone named is presumed innocent unless a court says otherwise.</p></div></div>
+    <div class="explain"><button type="button" class="explain-btn" aria-expanded="false">About this snapshot — full notes</button><div class="explain-body hidden"><p style="margin:0">Snapshot built Wednesday, December 23, 2026 — evening sweep (~18:30 EST) — from the public sources above: 995 pins carried forward from the Dec 23 morning board (updated in place where noted) plus 12 new pins (Pins 996–1007) — 1007 pins total. The snapshot pins (1–1007) do not change; the LIVE layer refreshes itself in your browser every 10 minutes from the NWS and USGS feeds, with the retrieval time shown on each live pin and in the live panel. The live sweep covers all 50 states and every county through those national feeds; the snapshot is a curated national sample gathered from blotters, DOTs, wire services, and local news across the states. Your-area personalization uses your device location only in your browser for the current session — it is never stored or sent anywhere except the public place-name lookups named in Sources. This page is not an emergency service — for anything urgent, use 911, weather.gov, and your local emergency management. Event locations are city/county-level except USGS epicenters. Allegations in police items are charges or reports, not findings — everyone named is presumed innocent unless a court says otherwise.</p></div></div>
   </footer>
 </div>
 
@@ -20902,15 +20903,15 @@ var EVENTS = [
   "level": "WARNING",
   "lvl": "warn",
   "conf": "CONFIRMED",
-  "title": "CA king tides peak Christmas Eve SF Bay warning Wed-Sat Orange/San Diego to Fri",
+  "title": "CA king tides SF Bay Coastal Flood Warning reissued Wed to Sat peak Thu morning",
   "loc": "I-5 Grapevine / LA-Ventura coast CA",
   "lat": 34.05,
   "lng": -118.24,
-  "time": "Sun Dec20-Tue Dec22, 2026 \u00b7 update Dec 20, 2026 (evening) \u00b7 update Dec 21, 2026 (morning) \u00b7 update Dec 21, 2026 (evening) \u00b7 update Dec 22, 2026 (morning) \u00b7 update Dec 22, 2026 (evening) \u00b7 update Dec 23, 2026 (morning)",
-  "src": "NWS via NY Post Dec19 \u00b7 NWS LOX/SGX Dec20 \u00b7 NWS LOX/San Diego Dec20-21 \u00b7 NWS SF/Newport Beach Dec21 \u00b7 NWS San Diego/SF Dec22 \u00b7 Metrolink/NWS San Diego Dec22 \u00b7 NWS Dec22-23",
+  "time": "Sun Dec20-Tue Dec22, 2026 \u00b7 update Dec 20, 2026 (evening) \u00b7 update Dec 21, 2026 (morning) \u00b7 update Dec 21, 2026 (evening) \u00b7 update Dec 22, 2026 (morning) \u00b7 update Dec 22, 2026 (evening) \u00b7 update Dec 23, 2026 (morning) \u00b7 update Dec 23, 2026 (evening)",
+  "src": "NWS via NY Post Dec19 \u00b7 NWS LOX/SGX Dec20 \u00b7 NWS LOX/San Diego Dec20-21 \u00b7 NWS SF/Newport Beach Dec21 \u00b7 NWS San Diego/SF Dec22 \u00b7 Metrolink/NWS San Diego Dec22 \u00b7 NWS Dec22-23 \u00b7 NWS SF/San Diego Dec23 evening",
   "url": "https://nypost.com/2026/12/19/us-news/powerful-winter-storm-threatens-to-derail-socal-christmas-travel-with-snow-dangerous-winds-and-flooding/",
-  "sum": "Update Dec 23, 2026 (morning): Wed: SF Bay Coastal Flood Warning noon Wed-3pm PST Sat up to 2.5ft inundation low areas gauge ~8.2ft Thu/Fri ~8.4 Sat; Orange/San Diego to 3pm Fri tides >8ft peak Thu morning, possible records forecast not observed. Humboldt Bay warning Wed morning watch to Sat. Metrolink to Dec27/Amtrak buses Dec23-25 remain. Update Dec 22, 2026 (evening): Tue: Metrolink suspends Laguna Niguel/Mission Viejo-Oceanside trains Dec22-27 king tides, no alternate transport, resumes Dec28; Amtrak Surfliner buses Irvine-Oceanside Dec23-25. Orange County Coastal Flood Warning to 3pm PST Fri Dec25 tides >8ft Wed-Fri peak Thu. Preemptive, not track damage. Update Dec 22, 2026 (morning): Tue upgrade: NWS San Diego Coastal Flood Warnings Orange/San Diego Tue 4am PST-Fri 3pm, tides likely >8.0ft MLLW Wed-Fri peak Thu possibly records, flooded beach roads/lots/harbor walkways. SF Bay Wed noon-Sat 3pm up to 2.5ft inundation, SF gauge 8.2ft Thu/Fri 8.3 Sat. High surf Tue San Diego 5-9ft sets 10-11. Update Dec 21, 2026 (evening): Mon advisories, no confirmed major street flooding found. NWS SF upgraded Coastal Flood WARNING Mon 3:04pm PST valid noon Wed Dec23-3pm Sat Dec26 king tides: up to 2.7ft inundation Southern Monterey Bay/Big Sur, surf 20-25ft. Orange tides ~7.9ft Tue >8ft Wed-Christmas peak Christmas Eve; Newport Beach king-tide prep Dec22-26 sandbags. No evacuation order verified. Update Dec 21, 2026 (morning): ONGOING Mon: Coastal Flood Warning SLO/Santa Barbara central coast Mon 3-10am PST, High Surf Warning Mon 8am-10pm waves 15-22ft; Ventura/Malibu/LA advisory Mon 4-9am, surf into Tue; Orange/San Diego advisory to Tue 4am, watch Tue-Thu, tides ~8.0ft Tue, >8.0ft Wed-Fri peaking Thu Dec24, roads may close. No evacuation order verified. Update Dec 20, 2026 (evening): ONGOING: Coastal Flood Warning + High Surf Warning Mon San Luis Obispo/Santa Barbara central coast waves 15-22ft; Ventura/LA advisory Mon 4-9am; San Diego advisory to Tue 4am, watch Tue-Thu; Orange advisory Mon-Tue tides ~7.9ft Tue. No evacuation order found. Winter Storm Warning I-5/northern Ventura mountains midnight Sun-9am Tue, up to 6in, Tejon 1-2in, gusts 65mph; coastal flood/high surf Mon, Orange/San Diego watch Tue-Christmas Eve tides >8ft possible. No evacuation order found. ONGOING/upcoming.",
-  "changed": "UPDATE Dec 23 morning: Wed: SF Bay Coastal Flood Warning noon Wed-3pm PST Sat up to 2.5ft inundation low areas gauge ~8.2ft Thu/Fri ~8.4 Sat; Orange/San Diego to 3pm Fri tides >8ft peak Thu morning, possible records forecast not observed. Humboldt Bay warning Wed morning watch to Sat. Metrolink to Dec27/Amtrak buses Dec23-25 remain. UPDATE Dec 22 evening: Tue: Metrolink suspends Laguna Niguel/Mission Viejo-Oceanside trains Dec22-27 king tides, no alternate transport, resumes Dec28; Amtrak Surfliner buses Irvine-Oceanside Dec23-25. Orange County Coastal Flood Warning to 3pm PST Fri Dec25 tides >8ft Wed-Fri peak Thu. Preemptive, not track damage. UPDATE Dec 22 morning: Tue upgrade: NWS San Diego Coastal Flood Warnings Orange/San Diego Tue 4am PST-Fri 3pm, tides likely >8.0ft MLLW Wed-Fri peak Thu possibly records, flooded beach roads/lots/harbor walkways. SF Bay Wed noon-Sat 3pm up to 2.5ft inundation, SF gauge 8.2ft Thu/Fri 8.3 Sat. High surf Tue San Diego 5-9ft sets 10-11. UPDATE Dec 21 evening: Mon advisories, no confirmed major street flooding found. NWS SF upgraded Coastal Flood WARNING Mon 3:04pm PST valid noon Wed Dec23-3pm Sat Dec26 king tides: up to 2.7ft inundation Southern Monterey Bay/Big Sur, surf 20-25ft. Orange tides ~7.9ft Tue >8ft Wed-Christmas peak Christmas Eve; Newport Beach king-tide prep Dec22-26 sandbags. No evacuation order verified. UPDATE Dec 21 morning: ONGOING Mon: Coastal Flood Warning SLO/Santa Barbara central coast Mon 3-10am PST, High Surf Warning Mon 8am-10pm waves 15-22ft; Ventura/Malibu/LA advisory Mon 4-9am, surf into Tue; Orange/San Diego advisory to Tue 4am, watch Tue-Thu, tides ~8.0ft Tue, >8.0ft Wed-Fri peaking Thu Dec24, roads may close. No evacuation order verified. UPDATE Dec 20 evening: ONGOING: Coastal Flood Warning + High Surf Warning Mon San Luis Obispo/Santa Barbara central coast waves 15-22ft; Ventura/LA advisory Mon 4-9am; San Diego advisory to Tue 4am, watch Tue-Thu; Orange advisory Mon-Tue tides ~7.9ft Tue. No evacuation order found. New pin Dec20 morning. Tier1.",
+  "sum": "Update Dec 23, 2026 (evening): Wed evening: NWS SF Coastal Flood Warning reissued 12:29pm PST Wed SF County + SF/San Pablo Bay shorelines to Sat noon/3pm, up to 2.5ft inundation low areas numerous road closures possible, SF gauge forecast ~8.1ft MLLW Thu 10:37am + Fri 11:30am incl 1-1.5ft surge forecast can change. S Monterey Bay/Big Sur to Sat noon ~2.6ft, Pacific coast advisory Sat 3pm 2ft, beach hazards 13-18ft waves Wed. Record tides forecast not observed. King Salmon warning no change verified evening. Update Dec 23, 2026 (morning): Wed: SF Bay Coastal Flood Warning noon Wed-3pm PST Sat up to 2.5ft inundation low areas gauge ~8.2ft Thu/Fri ~8.4 Sat; Orange/San Diego to 3pm Fri tides >8ft peak Thu morning, possible records forecast not observed. Humboldt Bay warning Wed morning watch to Sat. Metrolink to Dec27/Amtrak buses Dec23-25 remain. Update Dec 22, 2026 (evening): Tue: Metrolink suspends Laguna Niguel/Mission Viejo-Oceanside trains Dec22-27 king tides, no alternate transport, resumes Dec28; Amtrak Surfliner buses Irvine-Oceanside Dec23-25. Orange County Coastal Flood Warning to 3pm PST Fri Dec25 tides >8ft Wed-Fri peak Thu. Preemptive, not track damage. Update Dec 22, 2026 (morning): Tue upgrade: NWS San Diego Coastal Flood Warnings Orange/San Diego Tue 4am PST-Fri 3pm, tides likely >8.0ft MLLW Wed-Fri peak Thu possibly records, flooded beach roads/lots/harbor walkways. SF Bay Wed noon-Sat 3pm up to 2.5ft inundation, SF gauge 8.2ft Thu/Fri 8.3 Sat. High surf Tue San Diego 5-9ft sets 10-11. Update Dec 21, 2026 (evening): Mon advisories, no confirmed major street flooding found. NWS SF upgraded Coastal Flood WARNING Mon 3:04pm PST valid noon Wed Dec23-3pm Sat Dec26 king tides: up to 2.7ft inundation Southern Monterey Bay/Big Sur, surf 20-25ft. Orange tides ~7.9ft Tue >8ft Wed-Christmas peak Christmas Eve; Newport Beach king-tide prep Dec22-26 sandbags. No evacuation order verified. Update Dec 21, 2026 (morning): ONGOING Mon: Coastal Flood Warning SLO/Santa Barbara central coast Mon 3-10am PST, High Surf Warning Mon 8am-10pm waves 15-22ft; Ventura/Malibu/LA advisory Mon 4-9am, surf into Tue; Orange/San Diego advisory to Tue 4am, watch Tue-Thu, tides ~8.0ft Tue, >8.0ft Wed-Fri peaking Thu Dec24, roads may close. No evacuation order verified. Update Dec 20, 2026 (evening): ONGOING: Coastal Flood Warning + High Surf Warning Mon San Luis Obispo/Santa Barbara central coast waves 15-22ft; Ventura/LA advisory Mon 4-9am; San Diego advisory to Tue 4am, watch Tue-Thu; Orange advisory Mon-Tue tides ~7.9ft Tue. No evacuation order found. Winter Storm Warning I-5/northern Ventura mountains midnight Sun-9am Tue, up to 6in, Tejon 1-2in, gusts 65mph; coastal flood/high surf Mon, Orange/San Diego watch Tue-Christmas Eve tides >8ft possible. No evacuation order found. ONGOING/upcoming.",
+  "changed": "UPDATE Dec 23 evening: Wed evening: NWS SF Coastal Flood Warning reissued 12:29pm PST Wed SF County + SF/San Pablo Bay shorelines to Sat noon/3pm, up to 2.5ft inundation low areas numerous road closures possible, SF gauge forecast ~8.1ft MLLW Thu 10:37am + Fri 11:30am incl 1-1.5ft surge forecast can change. S Monterey Bay/Big Sur to Sat noon ~2.6ft, Pacific coast advisory Sat 3pm 2ft, beach hazards 13-18ft waves Wed. Record tides forecast not observed. King Salmon warning no change verified evening. UPDATE Dec 23 morning: Wed: SF Bay Coastal Flood Warning noon Wed-3pm PST Sat up to 2.5ft inundation low areas gauge ~8.2ft Thu/Fri ~8.4 Sat; Orange/San Diego to 3pm Fri tides >8ft peak Thu morning, possible records forecast not observed. Humboldt Bay warning Wed morning watch to Sat. Metrolink to Dec27/Amtrak buses Dec23-25 remain. UPDATE Dec 22 evening: Tue: Metrolink suspends Laguna Niguel/Mission Viejo-Oceanside trains Dec22-27 king tides, no alternate transport, resumes Dec28; Amtrak Surfliner buses Irvine-Oceanside Dec23-25. Orange County Coastal Flood Warning to 3pm PST Fri Dec25 tides >8ft Wed-Fri peak Thu. Preemptive, not track damage. UPDATE Dec 22 morning: Tue upgrade: NWS San Diego Coastal Flood Warnings Orange/San Diego Tue 4am PST-Fri 3pm, tides likely >8.0ft MLLW Wed-Fri peak Thu possibly records, flooded beach roads/lots/harbor walkways. SF Bay Wed noon-Sat 3pm up to 2.5ft inundation, SF gauge 8.2ft Thu/Fri 8.3 Sat. High surf Tue San Diego 5-9ft sets 10-11. UPDATE Dec 21 evening: Mon advisories, no confirmed major street flooding found. NWS SF upgraded Coastal Flood WARNING Mon 3:04pm PST valid noon Wed Dec23-3pm Sat Dec26 king tides: up to 2.7ft inundation Southern Monterey Bay/Big Sur, surf 20-25ft. Orange tides ~7.9ft Tue >8ft Wed-Christmas peak Christmas Eve; Newport Beach king-tide prep Dec22-26 sandbags. No evacuation order verified. UPDATE Dec 21 morning: ONGOING Mon: Coastal Flood Warning SLO/Santa Barbara central coast Mon 3-10am PST, High Surf Warning Mon 8am-10pm waves 15-22ft; Ventura/Malibu/LA advisory Mon 4-9am, surf into Tue; Orange/San Diego advisory to Tue 4am, watch Tue-Thu, tides ~8.0ft Tue, >8.0ft Wed-Fri peaking Thu Dec24, roads may close. No evacuation order verified. UPDATE Dec 20 evening: ONGOING: Coastal Flood Warning + High Surf Warning Mon San Luis Obispo/Santa Barbara central coast waves 15-22ft; Ventura/LA advisory Mon 4-9am; San Diego advisory to Tue 4am, watch Tue-Thu; Orange advisory Mon-Tue tides ~7.9ft Tue. No evacuation order found. New pin Dec20 morning. Tier1.",
   "action": "Follow NWS LA/Oxnard.",
   "prec": "Los Angeles CA"
 },
@@ -20968,15 +20969,15 @@ var EVENTS = [
   "level": "WATCH",
   "lvl": "watch",
   "conf": "CONFIRMED",
-  "title": "Northeast Christmas Eve Flood Watches DE/PA-Maine High Wind Warnings 55-65mph 2-4in locally 5-6",
+  "title": "Northeast Christmas Eve storm NJ emergency 10pm High Wind Warning RI/E MA 60mph flood watches",
   "loc": "NY/NJ/PA/New England I-95 corridor",
   "lat": 40.71,
   "lng": -74.0,
-  "time": "Mon Dec21 clipper; Wed Dec23-Fri Dec25, 2026 forecast \u00b7 update Dec 21, 2026 (morning) \u00b7 update Dec 21, 2026 (evening) \u00b7 update Dec 22, 2026 (morning) \u00b7 update Dec 22, 2026 (evening) \u00b7 update Dec 23, 2026 (morning)",
-  "src": "NWS offices via news Dec19-20 \u00b7 NWS offices Dec20-21 \u00b7 NWS Boston/Mount Holly Dec21 \u00b7 NWS Boston/New York/Mount Holly Dec21-22 \u00b7 NWS Boston/Albany/New York/Gray Dec22 \u00b7 NWS offices Dec23",
+  "time": "Mon Dec21 clipper; Wed Dec23-Fri Dec25, 2026 forecast \u00b7 update Dec 21, 2026 (morning) \u00b7 update Dec 21, 2026 (evening) \u00b7 update Dec 22, 2026 (morning) \u00b7 update Dec 22, 2026 (evening) \u00b7 update Dec 23, 2026 (morning) \u00b7 update Dec 23, 2026 (evening)",
+  "src": "NWS offices via news Dec19-20 \u00b7 NWS offices Dec20-21 \u00b7 NWS Boston/Mount Holly Dec21 \u00b7 NWS Boston/New York/Mount Holly Dec21-22 \u00b7 NWS Boston/Albany/New York/Gray Dec22 \u00b7 NWS offices Dec23 \u00b7 NJ Governor/NWS Dec23 evening",
   "url": "https://www.democratandchronicle.com/story/weather/2026/12/19/ny-christmas-storm-forecast-rain-wind-travel-2026/93308221007/",
-  "sum": "Update Dec 23, 2026 (morning): Wed ESCALATED: High Wind Warnings replaced watches N NY to coastal Maine gusts 55-65mph (RI/E MA/coastal ME 60). Flood Watches PA/NJ/DE/NYC 10pm Wed-7am Fri/E NY/most New England, Boston 2-4in isolated 5-6in ~18h Christmas Eve, central NH/W Maine Moderate flash-flood risk snowmelt. Coastal flood 1-2ft locally 2.5 Brooklyn/S Queens/S Nassau Thu high tide. Buffalo lake-effect warning Erie/Genesee/Wyoming 7pm Thu-7am Sat 1-2ft favored. Forecast/watch, not flooding occurring. Update Dec 22, 2026 (evening): Tue watches POSTED: Flood Watches DE/PA to Maine Wed night-Christmas morning 2-4in locally 6in 12-18h burst, High Wind Watches Thu gusts 60-65mph RI/SE MA + N NY/VT. NYC 3-3.5in near 4 S CT, ME/NH snowmelt moderate river flooding possible major spots. Coastal flood watches Baltimore/Anne Arundel Thu 1-2ft. Forecast/watch, not flooding occurring. Update Dec 22, 2026 (morning): Forecast Wed afternoon-Thu Christmas Eve NY/NJ/PA/DE/CT/RI/MA heavy rain 2-4in, coastal gusts 50+mph, river/coastal flooding. NWS Boston >2in/24h 80+% ending 7am Christmas, 50-70% 3+in central/eastern CT/central RI. No land watch/warning verified Mon sources. Forecast, not flooding occurring. Update Dec 21, 2026 (evening): Mon clipper light snow interior MA gusts 30-40mph Gale Warning expanded. Christmas Eve confidence rising: Boston 80+% >2in/24h ending 7am Christmas, 50-70% >3in central/eastern CT and central RI, river flood, gusts 45+mph; Mount Holly 2-3in NYC metro isolated 4, coastal gusts 50+mph, minor-locally moderate coastal flooding. NO Flood/High Wind/Coastal Flood Watch or Warning found Mon - forecast only. Update Dec 21, 2026 (morning): UPDATE: Mon clipper 4-8in more Tug Hill, 2-4in NH/western ME, 1-3in northern NY/VT; MD/WV Alleghenies wind gusts 50-55mph to 9am. Christmas Eve storm forecast: NWS NY >2in rain chance 80-95%, >3in 50-75%, minor-moderate coastal flooding mainly Christmas Eve; Mount Holly tidal flooding quite possible Wed night-Thu, 40-60% odds 50mph coastal gusts; Boston 80%+ chance 2+in/24h. Forecast only, no storm watches yet in sources read. Heavy rain 2-3+in possible, gusts 45-60mph coast, minor-moderate coastal flooding Christmas Eve full-moon tides, snowpack melt. No watches yet Sun morning \u2014 forecast only.",
-  "changed": "UPDATE Dec 23 morning: Wed ESCALATED: High Wind Warnings replaced watches N NY to coastal Maine gusts 55-65mph (RI/E MA/coastal ME 60). Flood Watches PA/NJ/DE/NYC 10pm Wed-7am Fri/E NY/most New England, Boston 2-4in isolated 5-6in ~18h Christmas Eve, central NH/W Maine Moderate flash-flood risk snowmelt. Coastal flood 1-2ft locally 2.5 Brooklyn/S Queens/S Nassau Thu high tide. Buffalo lake-effect warning Erie/Genesee/Wyoming 7pm Thu-7am Sat 1-2ft favored. Forecast/watch, not flooding occurring. UPDATE Dec 22 evening: Tue watches POSTED: Flood Watches DE/PA to Maine Wed night-Christmas morning 2-4in locally 6in 12-18h burst, High Wind Watches Thu gusts 60-65mph RI/SE MA + N NY/VT. NYC 3-3.5in near 4 S CT, ME/NH snowmelt moderate river flooding possible major spots. Coastal flood watches Baltimore/Anne Arundel Thu 1-2ft. Forecast/watch, not flooding occurring. UPDATE Dec 22 morning: Forecast Wed afternoon-Thu Christmas Eve NY/NJ/PA/DE/CT/RI/MA heavy rain 2-4in, coastal gusts 50+mph, river/coastal flooding. NWS Boston >2in/24h 80+% ending 7am Christmas, 50-70% 3+in central/eastern CT/central RI. No land watch/warning verified Mon sources. Forecast, not flooding occurring. UPDATE Dec 21 evening: Mon clipper light snow interior MA gusts 30-40mph Gale Warning expanded. Christmas Eve confidence rising: Boston 80+% >2in/24h ending 7am Christmas, 50-70% >3in central/eastern CT and central RI, river flood, gusts 45+mph; Mount Holly 2-3in NYC metro isolated 4, coastal gusts 50+mph, minor-locally moderate coastal flooding. NO Flood/High Wind/Coastal Flood Watch or Warning found Mon - forecast only. UPDATE Dec 21 morning: UPDATE: Mon clipper 4-8in more Tug Hill, 2-4in NH/western ME, 1-3in northern NY/VT; MD/WV Alleghenies wind gusts 50-55mph to 9am. Christmas Eve storm forecast: NWS NY >2in rain chance 80-95%, >3in 50-75%, minor-moderate coastal flooding mainly Christmas Eve; Mount Holly tidal flooding quite possible Wed night-Thu, 40-60% odds 50mph coastal gusts; Boston 80%+ chance 2+in/24h. Forecast only, no storm watches yet in sources read. New pin Dec20 morning. Tier1 forecast.",
+  "sum": "Update Dec 23, 2026 (evening): Wed evening: NJ statewide State of Emergency 10pm Wed all 21 counties pin 997. NWS Boston High Wind Watch->Warning 7am Thu-1am Fri RI/E MA gusts 60mph, Flood Watch late Wed night-Fri morning S New England 2-4in locally 4-6, WPC Moderate excessive rainfall central CT/RI/S MA + N New England snowmelt, river flood warnings S New England Pawtuxet Cranston forecast major + Connecticut/Taunton/Pawcatuck forecast crests not yet flooding. NWS Gray widespread flooding likely Christmas Eve/Day, coastal advisory Thu late-morning tide. Forecast/watch not flooding occurring. Update Dec 23, 2026 (morning): Wed ESCALATED: High Wind Warnings replaced watches N NY to coastal Maine gusts 55-65mph (RI/E MA/coastal ME 60). Flood Watches PA/NJ/DE/NYC 10pm Wed-7am Fri/E NY/most New England, Boston 2-4in isolated 5-6in ~18h Christmas Eve, central NH/W Maine Moderate flash-flood risk snowmelt. Coastal flood 1-2ft locally 2.5 Brooklyn/S Queens/S Nassau Thu high tide. Buffalo lake-effect warning Erie/Genesee/Wyoming 7pm Thu-7am Sat 1-2ft favored. Forecast/watch, not flooding occurring. Update Dec 22, 2026 (evening): Tue watches POSTED: Flood Watches DE/PA to Maine Wed night-Christmas morning 2-4in locally 6in 12-18h burst, High Wind Watches Thu gusts 60-65mph RI/SE MA + N NY/VT. NYC 3-3.5in near 4 S CT, ME/NH snowmelt moderate river flooding possible major spots. Coastal flood watches Baltimore/Anne Arundel Thu 1-2ft. Forecast/watch, not flooding occurring. Update Dec 22, 2026 (morning): Forecast Wed afternoon-Thu Christmas Eve NY/NJ/PA/DE/CT/RI/MA heavy rain 2-4in, coastal gusts 50+mph, river/coastal flooding. NWS Boston >2in/24h 80+% ending 7am Christmas, 50-70% 3+in central/eastern CT/central RI. No land watch/warning verified Mon sources. Forecast, not flooding occurring. Update Dec 21, 2026 (evening): Mon clipper light snow interior MA gusts 30-40mph Gale Warning expanded. Christmas Eve confidence rising: Boston 80+% >2in/24h ending 7am Christmas, 50-70% >3in central/eastern CT and central RI, river flood, gusts 45+mph; Mount Holly 2-3in NYC metro isolated 4, coastal gusts 50+mph, minor-locally moderate coastal flooding. NO Flood/High Wind/Coastal Flood Watch or Warning found Mon - forecast only. Update Dec 21, 2026 (morning): UPDATE: Mon clipper 4-8in more Tug Hill, 2-4in NH/western ME, 1-3in northern NY/VT; MD/WV Alleghenies wind gusts 50-55mph to 9am. Christmas Eve storm forecast: NWS NY >2in rain chance 80-95%, >3in 50-75%, minor-moderate coastal flooding mainly Christmas Eve; Mount Holly tidal flooding quite possible Wed night-Thu, 40-60% odds 50mph coastal gusts; Boston 80%+ chance 2+in/24h. Forecast only, no storm watches yet in sources read. Heavy rain 2-3+in possible, gusts 45-60mph coast, minor-moderate coastal flooding Christmas Eve full-moon tides, snowpack melt. No watches yet Sun morning \u2014 forecast only.",
+  "changed": "UPDATE Dec 23 evening: Wed evening: NJ statewide State of Emergency 10pm Wed all 21 counties pin 997. NWS Boston High Wind Watch->Warning 7am Thu-1am Fri RI/E MA gusts 60mph, Flood Watch late Wed night-Fri morning S New England 2-4in locally 4-6, WPC Moderate excessive rainfall central CT/RI/S MA + N New England snowmelt, river flood warnings S New England Pawtuxet Cranston forecast major + Connecticut/Taunton/Pawcatuck forecast crests not yet flooding. NWS Gray widespread flooding likely Christmas Eve/Day, coastal advisory Thu late-morning tide. Forecast/watch not flooding occurring. UPDATE Dec 23 morning: Wed ESCALATED: High Wind Warnings replaced watches N NY to coastal Maine gusts 55-65mph (RI/E MA/coastal ME 60). Flood Watches PA/NJ/DE/NYC 10pm Wed-7am Fri/E NY/most New England, Boston 2-4in isolated 5-6in ~18h Christmas Eve, central NH/W Maine Moderate flash-flood risk snowmelt. Coastal flood 1-2ft locally 2.5 Brooklyn/S Queens/S Nassau Thu high tide. Buffalo lake-effect warning Erie/Genesee/Wyoming 7pm Thu-7am Sat 1-2ft favored. Forecast/watch, not flooding occurring. UPDATE Dec 22 evening: Tue watches POSTED: Flood Watches DE/PA to Maine Wed night-Christmas morning 2-4in locally 6in 12-18h burst, High Wind Watches Thu gusts 60-65mph RI/SE MA + N NY/VT. NYC 3-3.5in near 4 S CT, ME/NH snowmelt moderate river flooding possible major spots. Coastal flood watches Baltimore/Anne Arundel Thu 1-2ft. Forecast/watch, not flooding occurring. UPDATE Dec 22 morning: Forecast Wed afternoon-Thu Christmas Eve NY/NJ/PA/DE/CT/RI/MA heavy rain 2-4in, coastal gusts 50+mph, river/coastal flooding. NWS Boston >2in/24h 80+% ending 7am Christmas, 50-70% 3+in central/eastern CT/central RI. No land watch/warning verified Mon sources. Forecast, not flooding occurring. UPDATE Dec 21 evening: Mon clipper light snow interior MA gusts 30-40mph Gale Warning expanded. Christmas Eve confidence rising: Boston 80+% >2in/24h ending 7am Christmas, 50-70% >3in central/eastern CT and central RI, river flood, gusts 45+mph; Mount Holly 2-3in NYC metro isolated 4, coastal gusts 50+mph, minor-locally moderate coastal flooding. NO Flood/High Wind/Coastal Flood Watch or Warning found Mon - forecast only. UPDATE Dec 21 morning: UPDATE: Mon clipper 4-8in more Tug Hill, 2-4in NH/western ME, 1-3in northern NY/VT; MD/WV Alleghenies wind gusts 50-55mph to 9am. Christmas Eve storm forecast: NWS NY >2in rain chance 80-95%, >3in 50-75%, minor-moderate coastal flooding mainly Christmas Eve; Mount Holly tidal flooding quite possible Wed night-Thu, 40-60% odds 50mph coastal gusts; Boston 80%+ chance 2+in/24h. Forecast only, no storm watches yet in sources read. New pin Dec20 morning. Tier1 forecast.",
   "action": "Follow NWS.",
   "prec": "New York NY"
 },
@@ -21166,15 +21167,15 @@ var EVENTS = [
   "level": "WARNING",
   "lvl": "warn",
   "conf": "WIDELY REPORTED",
-  "title": "Western Washington outages down ~58k statewide PSE ~50k Wed early",
+  "title": "Western Washington PSE ~45-47.7k out Wed some ETRs Dec26 new wind storm Wed night",
   "loc": "Seattle / Puget Sound WA",
   "lat": 47.61,
   "lng": -122.33,
-  "time": "Sun Dec20-Mon Dec21, 2026 early PST peak late Sun \u00b7 update Dec 21, 2026 (morning) \u00b7 update Dec 21, 2026 (evening) \u00b7 update Dec 22, 2026 (morning) \u00b7 update Dec 22, 2026 (evening) \u00b7 update Dec 23, 2026 (morning)",
-  "src": "Outage Desk / utility maps Dec20 \u00b7 PowerOutage/PSE/NWS via Watchers/ElectricChoice Dec21 \u00b7 KOMO/AP/PSE/NWS Seattle Dec21 \u00b7 PSE/KIRO/NWS Seattle Dec22 \u00b7 PSE/trackers Dec22 evening \u00b7 PSE/trackers Dec23",
+  "time": "Sun Dec20-Mon Dec21, 2026 early PST peak late Sun \u00b7 update Dec 21, 2026 (morning) \u00b7 update Dec 21, 2026 (evening) \u00b7 update Dec 22, 2026 (morning) \u00b7 update Dec 22, 2026 (evening) \u00b7 update Dec 23, 2026 (morning) \u00b7 update Dec 23, 2026 (evening)",
+  "src": "Outage Desk / utility maps Dec20 \u00b7 PowerOutage/PSE/NWS via Watchers/ElectricChoice Dec21 \u00b7 KOMO/AP/PSE/NWS Seattle Dec21 \u00b7 PSE/KIRO/NWS Seattle Dec22 \u00b7 PSE/trackers Dec22 evening \u00b7 PSE/trackers Dec23 \u00b7 PSE via Bainbridge Island Dec23",
   "url": "https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/",
-  "sum": "Update Dec 23, 2026 (morning): Wed early down: ~57,922 statewide out 3:44am ET tracker, PSE 50,378 (second tracker 51,465 - range), Seattle City Light 2,229, from ~80k Tue evening peak >429k. PSE 114 crews overnight, restoration times on outage map; City Light >90% restored Tue evening some wait Wed+. No evacuation order verified. Update Dec 22, 2026 (evening): Tue afternoon down: statewide ~105,550 out 1:44pm PST tracker, PSE ~88,102 (second tracker PSE 98,364 12:20pm - range, trackers differ), from ~140k Tue morning. PSE 109 crews, 220k restored since storm began. King County largest pocket ~58,800-72,000. No evacuation order verified. Update Dec 22, 2026 (morning): ONGOING Tue early: PSE map 131,294 out 12:45am PST Tue, down from >200k Mon evening, peak ~300k PSE; Seattle City Light ~8,200. Statewide trackers >150k-~160,500 early Tue - range, trackers differ. Multi-day restoration, >100 crews, many no restoration time, temps 20s cold-without-heat concern. No evacuation order verified. Update Dec 21, 2026 (evening): ONGOING Mon: still ~316,000-350,000 out statewide Mon midday-afternoon (KOMO utility tally 316k at 12:30pm PST, PSE 251,397; AP ~350k Mon afternoon, no restoration estimate) - range by tracker/time. PSE multi-day restoration, possible dark Christmas; coldest morning Tue lows 20s refreeze, next system Wed night-Thu, king-tide coastal flooding peaking Christmas Eve/Day. No evacuation order verified. Update Dec 21, 2026 (morning): ONGOING Mon early: ~415,000-428,000 customers out statewide early Mon (414,590 at 1:59am PST; 427,793 at 9:49pm PST Sun), peak reported 463,358-466,768 late Sun - range by tracker, not one settled figure. King/Pierce/Kitsap hardest; PSE alone ~287,000-290,000, restoration could take at least 24h after storm, PSE outage map accuracy problem noted. Sea-Tac tied Dec20 snowfall record 3in by 5pm. No evacuation order verified. Evening ~23,681 midday peak superseded. Utility trackers peak ~23,681 customers 12:31pm PST, PSE largest share; exact live count varies by tracker - peak/range only, not settled live count. Cause not given by PSE in listings read. ONGOING Sun afternoon.",
-  "changed": "UPDATE Dec 23 morning: Wed early down: ~57,922 statewide out 3:44am ET tracker, PSE 50,378 (second tracker 51,465 - range), Seattle City Light 2,229, from ~80k Tue evening peak >429k. PSE 114 crews overnight, restoration times on outage map; City Light >90% restored Tue evening some wait Wed+. No evacuation order verified. UPDATE Dec 22 evening: Tue afternoon down: statewide ~105,550 out 1:44pm PST tracker, PSE ~88,102 (second tracker PSE 98,364 12:20pm - range, trackers differ), from ~140k Tue morning. PSE 109 crews, 220k restored since storm began. King County largest pocket ~58,800-72,000. No evacuation order verified. UPDATE Dec 22 morning: ONGOING Tue early: PSE map 131,294 out 12:45am PST Tue, down from >200k Mon evening, peak ~300k PSE; Seattle City Light ~8,200. Statewide trackers >150k-~160,500 early Tue - range, trackers differ. Multi-day restoration, >100 crews, many no restoration time, temps 20s cold-without-heat concern. No evacuation order verified. UPDATE Dec 21 evening: ONGOING Mon: still ~316,000-350,000 out statewide Mon midday-afternoon (KOMO utility tally 316k at 12:30pm PST, PSE 251,397; AP ~350k Mon afternoon, no restoration estimate) - range by tracker/time. PSE multi-day restoration, possible dark Christmas; coldest morning Tue lows 20s refreeze, next system Wed night-Thu, king-tide coastal flooding peaking Christmas Eve/Day. No evacuation order verified. UPDATE Dec 21 morning: ONGOING Mon early: ~415,000-428,000 customers out statewide early Mon (414,590 at 1:59am PST; 427,793 at 9:49pm PST Sun), peak reported 463,358-466,768 late Sun - range by tracker, not one settled figure. King/Pierce/Kitsap hardest; PSE alone ~287,000-290,000, restoration could take at least 24h after storm, PSE outage map accuracy problem noted. Sea-Tac tied Dec20 snowfall record 3in by 5pm. No evacuation order verified. Evening ~23,681 midday peak superseded. New pin Dec20 evening. Tier2.",
+  "sum": "Update Dec 23, 2026 (evening): Wed evening: PSE ~45,400 out ~6:30am, 10am advisory 47,709 total (N King 19,534 Kitsap 10,091 S King 8,505 Thurston 5,887 Pierce 3,690), Seattle City Light ~1,300 Tacoma/Snohomish <500, nearly 90% restored from >429k peak. Most Wed/Thu but many ETRs 11:59pm Dec26 - ETR not promise, some past Christmas. Another wind storm Wed night-Thu morning could add numerous outages. Nationwide Wed morning snapshots >200k before 8am ET / ~180,600 9:40am ET stale by evening, not current. Update Dec 23, 2026 (morning): Wed early down: ~57,922 statewide out 3:44am ET tracker, PSE 50,378 (second tracker 51,465 - range), Seattle City Light 2,229, from ~80k Tue evening peak >429k. PSE 114 crews overnight, restoration times on outage map; City Light >90% restored Tue evening some wait Wed+. No evacuation order verified. Update Dec 22, 2026 (evening): Tue afternoon down: statewide ~105,550 out 1:44pm PST tracker, PSE ~88,102 (second tracker PSE 98,364 12:20pm - range, trackers differ), from ~140k Tue morning. PSE 109 crews, 220k restored since storm began. King County largest pocket ~58,800-72,000. No evacuation order verified. Update Dec 22, 2026 (morning): ONGOING Tue early: PSE map 131,294 out 12:45am PST Tue, down from >200k Mon evening, peak ~300k PSE; Seattle City Light ~8,200. Statewide trackers >150k-~160,500 early Tue - range, trackers differ. Multi-day restoration, >100 crews, many no restoration time, temps 20s cold-without-heat concern. No evacuation order verified. Update Dec 21, 2026 (evening): ONGOING Mon: still ~316,000-350,000 out statewide Mon midday-afternoon (KOMO utility tally 316k at 12:30pm PST, PSE 251,397; AP ~350k Mon afternoon, no restoration estimate) - range by tracker/time. PSE multi-day restoration, possible dark Christmas; coldest morning Tue lows 20s refreeze, next system Wed night-Thu, king-tide coastal flooding peaking Christmas Eve/Day. No evacuation order verified. Update Dec 21, 2026 (morning): ONGOING Mon early: ~415,000-428,000 customers out statewide early Mon (414,590 at 1:59am PST; 427,793 at 9:49pm PST Sun), peak reported 463,358-466,768 late Sun - range by tracker, not one settled figure. King/Pierce/Kitsap hardest; PSE alone ~287,000-290,000, restoration could take at least 24h after storm, PSE outage map accuracy problem noted. Sea-Tac tied Dec20 snowfall record 3in by 5pm. No evacuation order verified. Evening ~23,681 midday peak superseded. Utility trackers peak ~23,681 customers 12:31pm PST, PSE largest share; exact live count varies by tracker - peak/range only, not settled live count. Cause not given by PSE in listings read. ONGOING Sun afternoon.",
+  "changed": "UPDATE Dec 23 evening: Wed evening: PSE ~45,400 out ~6:30am, 10am advisory 47,709 total (N King 19,534 Kitsap 10,091 S King 8,505 Thurston 5,887 Pierce 3,690), Seattle City Light ~1,300 Tacoma/Snohomish <500, nearly 90% restored from >429k peak. Most Wed/Thu but many ETRs 11:59pm Dec26 - ETR not promise, some past Christmas. Another wind storm Wed night-Thu morning could add numerous outages. Nationwide Wed morning snapshots >200k before 8am ET / ~180,600 9:40am ET stale by evening, not current. UPDATE Dec 23 morning: Wed early down: ~57,922 statewide out 3:44am ET tracker, PSE 50,378 (second tracker 51,465 - range), Seattle City Light 2,229, from ~80k Tue evening peak >429k. PSE 114 crews overnight, restoration times on outage map; City Light >90% restored Tue evening some wait Wed+. No evacuation order verified. UPDATE Dec 22 evening: Tue afternoon down: statewide ~105,550 out 1:44pm PST tracker, PSE ~88,102 (second tracker PSE 98,364 12:20pm - range, trackers differ), from ~140k Tue morning. PSE 109 crews, 220k restored since storm began. King County largest pocket ~58,800-72,000. No evacuation order verified. UPDATE Dec 22 morning: ONGOING Tue early: PSE map 131,294 out 12:45am PST Tue, down from >200k Mon evening, peak ~300k PSE; Seattle City Light ~8,200. Statewide trackers >150k-~160,500 early Tue - range, trackers differ. Multi-day restoration, >100 crews, many no restoration time, temps 20s cold-without-heat concern. No evacuation order verified. UPDATE Dec 21 evening: ONGOING Mon: still ~316,000-350,000 out statewide Mon midday-afternoon (KOMO utility tally 316k at 12:30pm PST, PSE 251,397; AP ~350k Mon afternoon, no restoration estimate) - range by tracker/time. PSE multi-day restoration, possible dark Christmas; coldest morning Tue lows 20s refreeze, next system Wed night-Thu, king-tide coastal flooding peaking Christmas Eve/Day. No evacuation order verified. UPDATE Dec 21 morning: ONGOING Mon early: ~415,000-428,000 customers out statewide early Mon (414,590 at 1:59am PST; 427,793 at 9:49pm PST Sun), peak reported 463,358-466,768 late Sun - range by tracker, not one settled figure. King/Pierce/Kitsap hardest; PSE alone ~287,000-290,000, restoration could take at least 24h after storm, PSE outage map accuracy problem noted. Sea-Tac tied Dec20 snowfall record 3in by 5pm. No evacuation order verified. Evening ~23,681 midday peak superseded. New pin Dec20 evening. Tier2.",
   "action": "Follow PSE/utility maps.",
   "prec": "Seattle WA"
 },
@@ -21562,15 +21563,15 @@ var EVENTS = [
   "level": "WARNING",
   "lvl": "warn",
   "conf": "CONFIRMED",
-  "title": "Iowa-Minnesota blizzard I-80/I-35 closed Tue night warnings to 6am Thu",
+  "title": "Iowa blizzard I-80/I-35 STILL closed Wed evening no reopening time up to 11in 100+ crashes",
   "loc": "Minneapolis MN / IA NE KS NW MO N WI",
   "lat": 44.98,
   "lng": -93.27,
-  "time": "Warnings issued Mon Dec21, 2026, valid Tue evening-Thu 6am CST \u00b7 update Dec 22, 2026 (morning) \u00b7 update Dec 22, 2026 (evening) \u00b7 update Dec 23, 2026 (morning)",
-  "src": "NWS Omaha/KC/Des Moines/Topeka Dec21 \u00b7 NWS Duluth/La Crosse/Des Moines Dec22 \u00b7 WPC/NWS/511 Dec22 evening \u00b7 Iowa DOT/NWS Dec22-23",
+  "time": "Warnings issued Mon Dec21, 2026, valid Tue evening-Thu 6am CST \u00b7 update Dec 22, 2026 (morning) \u00b7 update Dec 22, 2026 (evening) \u00b7 update Dec 23, 2026 (morning) \u00b7 update Dec 23, 2026 (evening)",
+  "src": "NWS Omaha/KC/Des Moines/Topeka Dec21 \u00b7 NWS Duluth/La Crosse/Des Moines Dec22 \u00b7 WPC/NWS/511 Dec22 evening \u00b7 Iowa DOT/NWS Dec22-23 \u00b7 Iowa DOT/State Patrol Dec23 evening",
   "url": "https://www.cdlwire.com/2026/12/21/christmas-storm-watches-upper-midwest-monday",
-  "sum": "Update Dec 23, 2026 (morning): Wed ONGOING: Iowa DOT closed I-80 both directions MM8 Council Bluffs to MM121 West Des Moines + I-880 from ~9pm CST Tue, I-35 Ames US30 to Minnesota line + US18 segment from ~10pm, MN SB I-35 Albert Lea to Iowa line by 11pm. DOT shelter in place, do not use parallel routes, no reopening time. Blizzard Warnings to 6am CST Thu: Des Moines 6-10in, I-35 corridor 7-12in light glaze gusts 45mph, S-central MN 5-9in gusts 50, Twin Cities/W WI Winter Storm 6-12in, NW WI 12-16in up to 20 northern Bayfield. Snow 1-2in/hr heaviest band Wed. Update Dec 22, 2026 (evening): Tue evening warnings begin KS 6pm CST Tue-noon Wed 4-6in gusts 50, IA midnight, Twin Cities/Duluth/W WI early Wed. WPC: rapidly strengthening, expansive travel disruptions, near-zero visibility Wed, track shifted 50-75mi east heaviest central IA-SE MN-NW WI-W UP/Arrowhead. No interstate weather restrictions listed Tue afternoon 511 checks - warning is not closure. CO I-70 chain law Vail Pass/Eisenhower. Update Dec 22, 2026 (morning): Tue update: warnings Tue night-Thu, Minneapolis-St Paul 5-8in gusts 40mph, Iowa 3-7in near 10 near I-35, N WI/MI Lake Superior 10-14+ localized >15in, North Shore/Iron Range 5-8in to 12 high ground gusts 50. Snow central Iowa late Tue night, heaviest Wed. 178 winter alerts 18 states 4:50am ET Tue aggregator count. IA 3-6in + ice glaze gusts 40mph; NE Kansas 3-6in gusts 45 near-blizzard; NW Missouri 3-5in; 6-10in narrow band N Iowa-E Minnesota-NW Wisconsin incl Minneapolis-St Paul, near-blizzard driving Wed. Snow not yet fallen Mon - forecast issuance.",
-  "changed": "UPDATE Dec 23 morning: Wed ONGOING: Iowa DOT closed I-80 both directions MM8 Council Bluffs to MM121 West Des Moines + I-880 from ~9pm CST Tue, I-35 Ames US30 to Minnesota line + US18 segment from ~10pm, MN SB I-35 Albert Lea to Iowa line by 11pm. DOT shelter in place, do not use parallel routes, no reopening time. Blizzard Warnings to 6am CST Thu: Des Moines 6-10in, I-35 corridor 7-12in light glaze gusts 45mph, S-central MN 5-9in gusts 50, Twin Cities/W WI Winter Storm 6-12in, NW WI 12-16in up to 20 northern Bayfield. Snow 1-2in/hr heaviest band Wed. UPDATE Dec 22 evening: Tue evening warnings begin KS 6pm CST Tue-noon Wed 4-6in gusts 50, IA midnight, Twin Cities/Duluth/W WI early Wed. WPC: rapidly strengthening, expansive travel disruptions, near-zero visibility Wed, track shifted 50-75mi east heaviest central IA-SE MN-NW WI-W UP/Arrowhead. No interstate weather restrictions listed Tue afternoon 511 checks - warning is not closure. CO I-70 chain law Vail Pass/Eisenhower. UPDATE Dec 22 morning: Tue update: warnings Tue night-Thu, Minneapolis-St Paul 5-8in gusts 40mph, Iowa 3-7in near 10 near I-35, N WI/MI Lake Superior 10-14+ localized >15in, North Shore/Iron Range 5-8in to 12 high ground gusts 50. Snow central Iowa late Tue night, heaviest Wed. 178 winter alerts 18 states 4:50am ET Tue aggregator count. New pin Dec21 evening. Tier1.",
+  "sum": "Update Dec 23, 2026 (evening): Wed evening ONGOING: I-80 Council Bluffs-West Des Moines + I-35 Ames-Albert Lea MN still closed noon and 6:20pm ET update, NO reopening time, DOT stay off roads except emergencies reopenings announced possibly different times. Up to 11in snow, State Patrol 100 crashes one update (270+ calls/67 crashes/4 injuries other cutoff - ranges). MidAmerican ~1,000 out Wed afternoon Dallas County down from ~6,890 Des Moines metro early, statewide tracker 2,231 3:22pm ET - snapshots differ. Blizzard Warnings to 6am CST Thu. Update Dec 23, 2026 (morning): Wed ONGOING: Iowa DOT closed I-80 both directions MM8 Council Bluffs to MM121 West Des Moines + I-880 from ~9pm CST Tue, I-35 Ames US30 to Minnesota line + US18 segment from ~10pm, MN SB I-35 Albert Lea to Iowa line by 11pm. DOT shelter in place, do not use parallel routes, no reopening time. Blizzard Warnings to 6am CST Thu: Des Moines 6-10in, I-35 corridor 7-12in light glaze gusts 45mph, S-central MN 5-9in gusts 50, Twin Cities/W WI Winter Storm 6-12in, NW WI 12-16in up to 20 northern Bayfield. Snow 1-2in/hr heaviest band Wed. Update Dec 22, 2026 (evening): Tue evening warnings begin KS 6pm CST Tue-noon Wed 4-6in gusts 50, IA midnight, Twin Cities/Duluth/W WI early Wed. WPC: rapidly strengthening, expansive travel disruptions, near-zero visibility Wed, track shifted 50-75mi east heaviest central IA-SE MN-NW WI-W UP/Arrowhead. No interstate weather restrictions listed Tue afternoon 511 checks - warning is not closure. CO I-70 chain law Vail Pass/Eisenhower. Update Dec 22, 2026 (morning): Tue update: warnings Tue night-Thu, Minneapolis-St Paul 5-8in gusts 40mph, Iowa 3-7in near 10 near I-35, N WI/MI Lake Superior 10-14+ localized >15in, North Shore/Iron Range 5-8in to 12 high ground gusts 50. Snow central Iowa late Tue night, heaviest Wed. 178 winter alerts 18 states 4:50am ET Tue aggregator count. IA 3-6in + ice glaze gusts 40mph; NE Kansas 3-6in gusts 45 near-blizzard; NW Missouri 3-5in; 6-10in narrow band N Iowa-E Minnesota-NW Wisconsin incl Minneapolis-St Paul, near-blizzard driving Wed. Snow not yet fallen Mon - forecast issuance.",
+  "changed": "UPDATE Dec 23 evening: Wed evening ONGOING: I-80 Council Bluffs-West Des Moines + I-35 Ames-Albert Lea MN still closed noon and 6:20pm ET update, NO reopening time, DOT stay off roads except emergencies reopenings announced possibly different times. Up to 11in snow, State Patrol 100 crashes one update (270+ calls/67 crashes/4 injuries other cutoff - ranges). MidAmerican ~1,000 out Wed afternoon Dallas County down from ~6,890 Des Moines metro early, statewide tracker 2,231 3:22pm ET - snapshots differ. Blizzard Warnings to 6am CST Thu. UPDATE Dec 23 morning: Wed ONGOING: Iowa DOT closed I-80 both directions MM8 Council Bluffs to MM121 West Des Moines + I-880 from ~9pm CST Tue, I-35 Ames US30 to Minnesota line + US18 segment from ~10pm, MN SB I-35 Albert Lea to Iowa line by 11pm. DOT shelter in place, do not use parallel routes, no reopening time. Blizzard Warnings to 6am CST Thu: Des Moines 6-10in, I-35 corridor 7-12in light glaze gusts 45mph, S-central MN 5-9in gusts 50, Twin Cities/W WI Winter Storm 6-12in, NW WI 12-16in up to 20 northern Bayfield. Snow 1-2in/hr heaviest band Wed. UPDATE Dec 22 evening: Tue evening warnings begin KS 6pm CST Tue-noon Wed 4-6in gusts 50, IA midnight, Twin Cities/Duluth/W WI early Wed. WPC: rapidly strengthening, expansive travel disruptions, near-zero visibility Wed, track shifted 50-75mi east heaviest central IA-SE MN-NW WI-W UP/Arrowhead. No interstate weather restrictions listed Tue afternoon 511 checks - warning is not closure. CO I-70 chain law Vail Pass/Eisenhower. UPDATE Dec 22 morning: Tue update: warnings Tue night-Thu, Minneapolis-St Paul 5-8in gusts 40mph, Iowa 3-7in near 10 near I-35, N WI/MI Lake Superior 10-14+ localized >15in, North Shore/Iron Range 5-8in to 12 high ground gusts 50. Snow central Iowa late Tue night, heaviest Wed. 178 winter alerts 18 states 4:50am ET Tue aggregator count. New pin Dec21 evening. Tier1.",
   "action": "Follow NWS.",
   "prec": "Minneapolis MN"
 },
@@ -22464,15 +22465,15 @@ var EVENTS = [
   "level": "WARNING",
   "lvl": "warn",
   "conf": "CONFIRMED",
-  "title": "Jasper County TX tornado Tue evening 1 dead 1 critical 100-150 homes damaged disaster declaration",
+  "title": "Jasper County TX tornado preliminary EF3 140mph 1 dead 7 injured ~50 homes survey est",
   "loc": "Evadale to Buna Jasper County TX",
   "lat": 30.44,
   "lng": -93.96,
-  "time": "Tue Dec22, 2026 ~6:29-7pm CST",
-  "src": "Jasper County Sheriff/NWS Lake Charles via AP/FOX Weather Dec23",
+  "time": "Tue Dec22, 2026 ~6:29-7pm CST \u00b7 update Dec 23, 2026 (evening)",
+  "src": "Jasper County Sheriff/NWS Lake Charles via AP/FOX Weather Dec23 \u00b7 NWS Lake Charles survey Dec23",
   "url": "https://www.wvlt.tv/2026/12/23/storms-texas-leave-least-1-dead-severe-weather-arrives-before-holiday-travel/",
-  "sum": "PDS tornado warning 6:51pm confirmed extremely dangerous tornado Buna NE 40mph. Paper-mill worker died hospital, another critical stable, other non-life-threatening injuries. Sheriff preliminary 100-150 homes damaged assessment ongoing, county disaster declaration (not FEMA), door-to-door, semis/rail cars overturned, Buna Junior High shelter. EF pending survey, no victim name released, no evacuation order/route verified.",
-  "changed": "New pin Dec23 morning. Tier1.",
+  "sum": "Update Dec 23, 2026 (evening): Wed evening EF3: NWS Lake Charles survey 1:56pm CST preliminary EF3 peak 140mph path 17.36mi max width 880yd 2mi WSW Evadale to 6mi ENE Buna Newton County, 1 death 7 injuries (2 critical), NWS est ~50 homes damaged vs sheriff preliminary 100-150 - both attributed, survey figure is estimate pending satellite/final Storm Data. Evadale paper mill guard shack/mobile home destroyed warehouse damaged, poles snapped SH62. No victim name - official release not verified. County declaration local not FEMA, no federal declaration verified. PDS tornado warning 6:51pm confirmed extremely dangerous tornado Buna NE 40mph. Paper-mill worker died hospital, another critical stable, other non-life-threatening injuries. Sheriff preliminary 100-150 homes damaged assessment ongoing, county disaster declaration (not FEMA), door-to-door, semis/rail cars overturned, Buna Junior High shelter. EF pending survey, no victim name released, no evacuation order/route verified.",
+  "changed": "UPDATE Dec 23 evening: Wed evening EF3: NWS Lake Charles survey 1:56pm CST preliminary EF3 peak 140mph path 17.36mi max width 880yd 2mi WSW Evadale to 6mi ENE Buna Newton County, 1 death 7 injuries (2 critical), NWS est ~50 homes damaged vs sheriff preliminary 100-150 - both attributed, survey figure is estimate pending satellite/final Storm Data. Evadale paper mill guard shack/mobile home destroyed warehouse damaged, poles snapped SH62. No victim name - official release not verified. County declaration local not FEMA, no federal declaration verified. New pin Dec23 morning. Tier1.",
   "action": "Follow Jasper County Sheriff/NWS Lake Charles.",
   "prec": "Buna TX"
 },
@@ -22486,15 +22487,15 @@ var EVENTS = [
   "level": "WATCH",
   "lvl": "watch",
   "conf": "CONFIRMED",
-  "title": "Wednesday SPC Slight Risk Gulf Coast to Chicago ~47M tornadoes damaging wind",
+  "title": "Southeast Wed severe outcome SPC prelim 0 tornado reports 10 wind watches expiring",
   "loc": "Midwest Ohio/Tennessee Valleys Gulf Coast Carolinas",
   "lat": 41.88,
   "lng": -87.63,
-  "time": "Wed Dec23, 2026 6am CST-Thu 6am CST",
-  "src": "SPC Day1 outlook Dec22-23",
+  "time": "Wed Dec23, 2026 6am CST-Thu 6am CST \u00b7 update Dec 23, 2026 (evening)",
+  "src": "SPC Day1 outlook Dec22-23 \u00b7 SPC/NWS Dec23 evening",
   "url": "https://stormtracking.com/severe/2026-12-23-0559z",
-  "sum": "Slight Risk 2/5 several severe storms gusts+tornadoes main, couple Gulf Coast tornadoes could be strong. 5% tornado ~34.3M people, 30% wind Ohio Valley Indianapolis/Cincinnati/Louisville. Tornado Watches 735/736 + Severe Watch 737 LA/MS/Gulf/SE TX overnight. Forecast/watches not confirmed Wed tornadoes.",
-  "changed": "New pin Dec23 morning. Tier1.",
+  "sum": "Update Dec 23, 2026 (evening): Wed evening outcome: SPC preliminary Dec23 list 0 tornado reports 2 hail 10 wind FL/GA/LA tree/power damage, Leon County FL road closed 1 home damaged no injuries. Slight Risk kept 2:03pm CST Ohio Valley + NE Gulf Coast/Southeast, tornado watches S AL/FL Panhandle/S GA to 6pm CST, E FL/SE GA/S SC to 7pm EST expiring. Berrien/Irwin/Tift GA radar-confirmed warning late morning to 12:15pm EST warning only no confirmed damage. Lake Iamonia tree = wind damage in SPC list, NOT confirmed tornado. Flash flooding Mobile/Panhandle pin 996. Slight Risk 2/5 several severe storms gusts+tornadoes main, couple Gulf Coast tornadoes could be strong. 5% tornado ~34.3M people, 30% wind Ohio Valley Indianapolis/Cincinnati/Louisville. Tornado Watches 735/736 + Severe Watch 737 LA/MS/Gulf/SE TX overnight. Forecast/watches not confirmed Wed tornadoes.",
+  "changed": "UPDATE Dec 23 evening: Wed evening outcome: SPC preliminary Dec23 list 0 tornado reports 2 hail 10 wind FL/GA/LA tree/power damage, Leon County FL road closed 1 home damaged no injuries. Slight Risk kept 2:03pm CST Ohio Valley + NE Gulf Coast/Southeast, tornado watches S AL/FL Panhandle/S GA to 6pm CST, E FL/SE GA/S SC to 7pm EST expiring. Berrien/Irwin/Tift GA radar-confirmed warning late morning to 12:15pm EST warning only no confirmed damage. Lake Iamonia tree = wind damage in SPC list, NOT confirmed tornado. Flash flooding Mobile/Panhandle pin 996. New pin Dec23 morning. Tier1.",
   "action": "Follow SPC/NWS.",
   "prec": "Chicago IL"
 },
@@ -22508,15 +22509,15 @@ var EVENTS = [
   "level": "WATCH",
   "lvl": "watch",
   "conf": "CONFIRMED",
-  "title": "Missouri Ozarks radar tornado debris signatures overnight Watch 734 expired no survey yet",
+  "title": "Missouri Ozarks Halltown tornado confirmed EF0 Goodhope still unrated",
   "loc": "Halltown/Goodhope MO",
   "lat": 37.2,
   "lng": -93.62,
-  "time": "Wed Dec23, 2026 ~12:04-12:57am CST",
-  "src": "NWS Springfield/SPC reports Dec23",
+  "time": "Wed Dec23, 2026 ~12:04-12:57am CST \u00b7 update Dec 23, 2026 (evening)",
+  "src": "NWS Springfield/SPC reports Dec23 \u00b7 NWS Springfield Dec23",
   "url": "https://forecastquant.com/news/tornado-watch-734-springfield-fort-smith-until-2am-44-counties/",
-  "sum": "Debris signature N Halltown + likely N Goodhope, Ash Grove warning radar-confirmed 12:08am. 29 tornado warnings Tue night-Wed, Watch 734 expired 2am CST. Wind/tree/power reports, no injuries preliminary, no survey-confirmed tornado/EF/damage total yet.",
-  "changed": "New pin Dec23 morning. Tier2.",
+  "sum": "Update Dec 23, 2026 (evening): Wed evening CONFIRMED Halltown: NWS Springfield weak EF0 winds ~85mph path ~4.5mi width 150yd just after midnight toward Ash Grove, two barns destroyed one report. Goodhope/Douglas debris still unrated/unconfirmed survey. No injuries reported. Debris signature N Halltown + likely N Goodhope, Ash Grove warning radar-confirmed 12:08am. 29 tornado warnings Tue night-Wed, Watch 734 expired 2am CST. Wind/tree/power reports, no injuries preliminary, no survey-confirmed tornado/EF/damage total yet.",
+  "changed": "UPDATE Dec 23 evening: Wed evening CONFIRMED Halltown: NWS Springfield weak EF0 winds ~85mph path ~4.5mi width 150yd just after midnight toward Ash Grove, two barns destroyed one report. Goodhope/Douglas debris still unrated/unconfirmed survey. No injuries reported. New pin Dec23 morning. Tier2.",
   "action": "Follow NWS Springfield.",
   "prec": "Halltown MO"
 },
@@ -22596,15 +22597,15 @@ var EVENTS = [
   "level": "WATCH",
   "lvl": "watch",
   "conf": "WIDELY REPORTED",
-  "title": "Christmas air travel Wed busiest ~49-50k flights >2800 Wed delays waivers",
+  "title": "Christmas air travel Wed evening 8006 delays 413 cancellations 6pm ET",
   "loc": "Nationwide US airports",
   "lat": 39.8,
   "lng": -98.5,
-  "time": "Wed Dec23, 2026",
-  "src": "FAA/FlightAware via reporting Dec23",
+  "time": "Wed Dec23, 2026 \u00b7 update Dec 23, 2026 (evening)",
+  "src": "FAA/FlightAware via reporting Dec23 \u00b7 FlightAware/FAA via USA Today Dec23 evening",
   "url": "https://www.thelocalus.com/2026/12/23/severe-weather-threatens-busy-us-holiday-travel",
-  "sum": "FAA busiest holiday day nearly 50k flights. >8,000 US cancelled or delayed Tue combined, >2,800 delayed Wed reported. American/Delta/Southwest/JetBlue waivers Dec23-24. No nationwide Wed cancellation total verified - check airline/FAA. Risk Midwest snow SE/Ohio severe NE rain/wind Thu.",
-  "changed": "New pin Dec23 morning. Tier1.",
+  "sum": "Update Dec 23, 2026 (evening): Wed evening 6pm ET: 8,006 delays 413 cancellations FlightAware via USA Today (1pm 4,235/191), worst MSP/ATL/ORD afternoon. FAA busiest day busiest holiday season 20 years. Waivers American/Delta/Southwest/United/JetBlue/Frontier/Alaska reported. NJ emergency + NE rain/wind Thu next risk, no verified Thu cancellation total yet. FAA busiest holiday day nearly 50k flights. >8,000 US cancelled or delayed Tue combined, >2,800 delayed Wed reported. American/Delta/Southwest/JetBlue waivers Dec23-24. No nationwide Wed cancellation total verified - check airline/FAA. Risk Midwest snow SE/Ohio severe NE rain/wind Thu.",
+  "changed": "UPDATE Dec 23 evening: Wed evening 6pm ET: 8,006 delays 413 cancellations FlightAware via USA Today (1pm 4,235/191), worst MSP/ATL/ORD afternoon. FAA busiest day busiest holiday season 20 years. Waivers American/Delta/Southwest/United/JetBlue/Frontier/Alaska reported. NJ emergency + NE rain/wind Thu next risk, no verified Thu cancellation total yet. New pin Dec23 morning. Tier1.",
   "action": "Check airline/FAA status.",
   "prec": "Nationwide"
 },
@@ -22618,15 +22619,15 @@ var EVENTS = [
   "level": "WATCH",
   "lvl": "watch",
   "conf": "CONFIRMED",
-  "title": "M3.4 + M3.1 earthquakes San Ramon CA overnight Wed",
+  "title": "San Ramon CA earthquake revised M3.3 Wed",
   "loc": "3km NE San Ramon CA",
   "lat": 37.8,
   "lng": -121.95,
-  "time": "Wed Dec23, 2026 12:41am + 2:02am PST",
-  "src": "USGS catalog Dec23",
+  "time": "Wed Dec23, 2026 12:41am + 2:02am PST \u00b7 update Dec 23, 2026 (evening)",
+  "src": "USGS catalog Dec23 \u00b7 USGS-derived Dec23 evening",
   "url": "https://earthwatch247.com/e/2026-12-23-m3-4-earthquake-near-san-ramon-california/",
-  "sum": "Depth ~9km sequence continues Tue M2.7. No US M4.5+ Wed list read, no damage/injury/tsunami statement sources read.",
-  "changed": "New pin Dec23 morning. Tier2.",
+  "sum": "Update Dec 23, 2026 (evening): Wed evening revised: San Ramon morning quake M3.3 10:02 UTC later USGS-derived lists (morning M3.4 preliminary superseded). Largest Wed US M4.5 S of Adak pin 1007. No damage/tsunami statement sources read. Depth ~9km sequence continues Tue M2.7. No US M4.5+ Wed list read, no damage/injury/tsunami statement sources read.",
+  "changed": "UPDATE Dec 23 evening: Wed evening revised: San Ramon morning quake M3.3 10:02 UTC later USGS-derived lists (morning M3.4 preliminary superseded). Largest Wed US M4.5 S of Adak pin 1007. No damage/tsunami statement sources read. New pin Dec23 morning. Tier2.",
   "action": "Follow USGS.",
   "prec": "San Ramon CA"
 },
@@ -22684,15 +22685,15 @@ var EVENTS = [
   "level": "WATCH",
   "lvl": "watch",
   "conf": "WIDELY REPORTED",
-  "title": "Anchorage Alyeska avalanche control TFR Wed 1600-1900 UTC",
+  "title": "Anchorage Alyeska avalanche TFR EXPIRED Wed 1900 UTC",
   "loc": "Alyeska Anchorage AK",
   "lat": 60.97,
   "lng": -149.1,
-  "time": "Wed Dec23, 2026 1600-1900 UTC",
-  "src": "FAA TFR relay Dec23 verify tfr.faa.gov",
+  "time": "Wed Dec23, 2026 1600-1900 UTC \u00b7 update Dec 23, 2026 (evening)",
+  "src": "FAA TFR relay Dec23 verify tfr.faa.gov \u00b7 FAA relays Dec23 evening",
   "url": "https://bsky.app/profile/faa-tfr.paxex.aero/post/3n5cci555nd2v",
-  "sum": "HAZARDS TFR FDC 6/4971 surface-6,000ft relief aircraft only avalanche control. Verify current NOTAM.",
-  "changed": "New pin Dec23 morning. Tier2.",
+  "sum": "Update Dec 23, 2026 (evening): EXPIRED Wed Dec23 1900 UTC - Anchorage Alyeska avalanche-control TFR ended. No new TFR verified evening; West Palm Beach VIP to Jan4 + Belgrade/Big Sky Dec22-27 verify NOTAM tfr.faa.gov. HAZARDS TFR FDC 6/4971 surface-6,000ft relief aircraft only avalanche control. Verify current NOTAM.",
+  "changed": "UPDATE Dec 23 evening: EXPIRED Wed Dec23 1900 UTC - Anchorage Alyeska avalanche-control TFR ended. No new TFR verified evening; West Palm Beach VIP to Jan4 + Belgrade/Big Sky Dec22-27 verify NOTAM tfr.faa.gov. New pin Dec23 morning. Tier2.",
   "action": "Verify FAA TFRs.",
   "prec": "Anchorage AK"
 },
@@ -22717,6 +22718,270 @@ var EVENTS = [
   "changed": "New pin Dec23 morning. Tier2.",
   "action": "Verify FAA TFRs.",
   "prec": "West Palm Beach FL"
+},
+{
+  "n": 996,
+  "tier": 1,
+  "st": "Alabama",
+  "county": "Mobile County",
+  "cat": "weather",
+  "catLabel": "Weather \u2014 flash flooding water rescue",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "CONFIRMED",
+  "title": "Southeast flash flooding Wed Mobile water rescue 3 rescued 7+in Panhandle rain",
+  "loc": "Halls Mill Creek Mobile AL + FL Panhandle",
+  "lat": 30.69,
+  "lng": -88.04,
+  "time": "Wed Dec23, 2026 afternoon into Wed night",
+  "src": "NWS Mobile/Tallahassee City of Mobile Dec23",
+  "url": "https://forecastquant.com/news/panhandle-flash-flood-warnings-milton-crestview-dothan-4-5-inches-rain-dec-23/",
+  "sum": "Mobile Police/Fire-Rescue rescued 3 (one pregnant, none in vehicle) flooded Halls Mill Creek, Halls Mill Road closed. 27 flash flood warnings 1am-1:44pm CST one count, rain >6in dozen-plus Panhandle sites ~7in Pine Log FL, Styx River Elsanor forecast major flooding crest ~18.2ft after midnight. Flash-flood risk ongoing Wed night. No tornado reports SPC prelim pin 985.",
+  "changed": "New pin Dec23 evening. Tier1.",
+  "action": "Follow NWS Mobile/Tallahassee, never drive flooded roads.",
+  "prec": "Mobile AL"
+},
+{
+  "n": 997,
+  "tier": 1,
+  "st": "New Jersey",
+  "county": "Statewide",
+  "cat": "weather",
+  "catLabel": "Weather \u2014 state of emergency",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "CONFIRMED",
+  "title": "New Jersey statewide State of Emergency 10pm Wed all 21 counties Christmas Eve storm",
+  "loc": "Statewide NJ Trenton",
+  "lat": 40.22,
+  "lng": -74.76,
+  "time": "Wed Dec23, 2026 10:00pm EST through Fri morning",
+  "src": "NJ Governor office Executive Order 36/NWS Dec23",
+  "url": "https://www.nj.gov/governor/news/2026/20261223a.shtml",
+  "sum": "Excessive rainfall high winds potential flash/river/coastal flooding through Fri morning. Flood watch all 21 counties 2-4in Wed night-early Fri gusts ~50mph. Declaration does NOT restrict travel, state offices closed Thu. State declaration NOT FEMA - no new FEMA declaration verified Wed. Northeast storm pin 916.",
+  "changed": "New pin Dec23 evening. Tier1.",
+  "action": "Follow NJ OEM/NWS.",
+  "prec": "Trenton NJ"
+},
+{
+  "n": 998,
+  "tier": 2,
+  "st": "Ohio",
+  "county": "Hamilton County",
+  "cat": "shooting",
+  "catLabel": "Dangerous activity \u2014 fatal shooting",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "WIDELY REPORTED",
+  "title": "Cincinnati Roselawn shooting 1 dead 2 injured police no public threat Wed",
+  "loc": "1600 block Summit Road Roselawn Cincinnati OH",
+  "lat": 39.19,
+  "lng": -84.46,
+  "time": "Wed Dec23, 2026 ~3:30pm EST",
+  "src": "Cincinnati Police via Enquirer/WCPO/WLWT/FOX19 Dec23",
+  "url": "https://www.cincinnati.com/story/news/crime/2026/12/23/roselawn-shooting-leaves-1-dead-multiple-injured/93365992007/",
+  "sum": "One man dead scene, two injured UC Medical Center, believed known each other isolated no threat general public, no suspect info released sources read. No victim names released - do not name, no motive speculation. NOT ongoing active shooter.",
+  "changed": "New pin Dec23 evening. Tier2.",
+  "action": "Follow Cincinnati Police.",
+  "prec": "Cincinnati OH"
+},
+{
+  "n": 999,
+  "tier": 2,
+  "st": "Minnesota",
+  "county": "Hennepin County",
+  "cat": "shooting",
+  "catLabel": "Dangerous activity \u2014 shots fired advisory lifted",
+  "level": "WATCH",
+  "lvl": "watch",
+  "conf": "WIDELY REPORTED",
+  "title": "University of Minnesota shots fired shelter advisory 3:54pm lifted no injuries reported",
+  "loc": "25th Ave SE/Delaware St SE Minneapolis MN",
+  "lat": 44.97,
+  "lng": -93.23,
+  "time": "Wed Dec23, 2026 afternoon advisory lifted same afternoon",
+  "src": "University of Minnesota alert via FOX 9/CBS Minnesota Dec23",
+  "url": "https://fox9.com/news/u-m-issues-safe-u-alert-after-shots-fired-no-injuries-dec-23-2026",
+  "sum": "Alert avoid area/shelter nearby after shots-fired reports, later police believe suspect left area no longer avoid. FOX 9 no injuries reported. Low-authority critical-injury claim conflicts UNVERIFIED held - do not pin injury. NOT active shooter, resolved advisory.",
+  "changed": "New pin Dec23 evening. Tier2.",
+  "action": "Follow UMN/MPD alerts.",
+  "prec": "Minneapolis MN"
+},
+{
+  "n": 1000,
+  "tier": 2,
+  "st": "Minnesota",
+  "county": "Hennepin County",
+  "cat": "shooting",
+  "catLabel": "Dangerous activity \u2014 fatal shooting investigation",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "CONFIRMED",
+  "title": "Minnetonka MN man found shot dead in road Wed morning investigation open",
+  "loc": "Eden Prairie Road near County Road 62 Minnetonka MN",
+  "lat": 44.91,
+  "lng": -93.47,
+  "time": "Wed Dec23, 2026 ~6:20am CST",
+  "src": "City of Minnetonka Police Dec23",
+  "url": "https://www.minnetonkamn.gov/Home/Components/News/News/3105/3753?backlist=%2fgovernment%2fdepartments%2fpolice-department",
+  "sum": "Reports man lying road, officers found deceased male apparent gunshot wound. City 9:14am case open/active avoid area scene work. No victim name/suspect/arrest announced sources read - do not name/speculate.",
+  "changed": "New pin Dec23 evening. Tier2.",
+  "action": "Follow Minnetonka Police.",
+  "prec": "Minnetonka MN"
+},
+{
+  "n": 1001,
+  "tier": 2,
+  "st": "New Jersey",
+  "county": "Hudson County",
+  "cat": "fire",
+  "catLabel": "Dangerous activity \u2014 structure fire",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "WIDELY REPORTED",
+  "title": "Jersey City four-story fire 25 displaced firefighter hospitalized Wed",
+  "loc": "JFK Boulevard Jersey City NJ",
+  "lat": 40.73,
+  "lng": -74.07,
+  "time": "Wed Dec23, 2026 ~6:30am EST",
+  "src": "News 12 NJ city spokesperson/CBS NY via ledger Dec23",
+  "url": "https://www.theamericancivicledger.com/article/8310",
+  "sum": "Fire through walls/floors, 25 displaced full building evacuation ordered more may be displaced, 1 firefighter hospitalized non-life-threatening neck burns, JFK Blvd closed Spruce-Route 139 cleanup, Red Cross/OEM assisting. Knocked down/resolved reporting, cause investigating. Exact address/final count unverified.",
+  "changed": "New pin Dec23 evening. Tier2.",
+  "action": "Follow Jersey City FD/OEM.",
+  "prec": "Jersey City NJ"
+},
+{
+  "n": 1002,
+  "tier": 2,
+  "st": "Arizona",
+  "county": "Maricopa County",
+  "cat": "fire",
+  "catLabel": "Dangerous activity \u2014 apartment fire",
+  "level": "WATCH",
+  "lvl": "watch",
+  "conf": "WIDELY REPORTED",
+  "title": "Phoenix apartment fire 9 displaced 7 units no injuries Wed",
+  "loc": "Central Ave/Camelback Road Phoenix AZ",
+  "lat": 33.51,
+  "lng": -112.07,
+  "time": "Wed Dec23, 2026 ~3:15am MST",
+  "src": "Phoenix Fire via FOX 10/AZFamily Dec23",
+  "url": "https://fox10phoenix.com/news/phoenix-apartment-fire-displaces-residents-ahead-christmas-eve",
+  "sum": "Heavy smoke/flames roof small single-story U-shaped complex, 7 units affected 9 displaced no injuries residents out before arrival. Resolved, cause investigating.",
+  "changed": "New pin Dec23 evening. Tier2.",
+  "action": "Follow Phoenix Fire.",
+  "prec": "Phoenix AZ"
+},
+{
+  "n": 1003,
+  "tier": 2,
+  "st": "California",
+  "county": "Alameda County",
+  "cat": "fire",
+  "catLabel": "Dangerous activity \u2014 apartment fire",
+  "level": "WARNING",
+  "lvl": "warn",
+  "conf": "WIDELY REPORTED",
+  "title": "San Leandro apartment fire 12 displaced 1 rescued hospitalized Wed",
+  "loc": "Mission Bell Apartments 112 Garcia Ave San Leandro CA",
+  "lat": 37.72,
+  "lng": -122.16,
+  "time": "Wed Dec23, 2026 ~5:00am PST",
+  "src": "Alameda County Fire via KION/KRON Dec23",
+  "url": "https://kioncentralcoast.com/news/2026/12/23/san-leandro-apartment-fire-displaces-12-people-two-days-before-christmas/",
+  "sum": "Knocked down ~15 minutes, 1 rescued/hospitalized condition unknown, 12 displaced. Cause investigating.",
+  "changed": "New pin Dec23 evening. Tier2.",
+  "action": "Follow Alameda County Fire.",
+  "prec": "San Leandro CA"
+},
+{
+  "n": 1004,
+  "tier": 2,
+  "st": "Michigan",
+  "county": "Muskegon County",
+  "cat": "fire",
+  "catLabel": "Dangerous activity \u2014 house fire",
+  "level": "WATCH",
+  "lvl": "watch",
+  "conf": "WIDELY REPORTED",
+  "title": "Muskegon house fire 5 displaced no injuries Wed",
+  "loc": "966 E Apple Ave Muskegon MI",
+  "lat": 43.23,
+  "lng": -86.25,
+  "time": "Wed Dec23, 2026 ~8:45am EST under control ~9:42am",
+  "src": "City of Muskegon Fire via WZZM/WOOD single aggregator read labeled Dec23",
+  "url": "https://muskegontribune.com/muskegon-house-fire-leaves-5-displaced/",
+  "sum": "Well-advanced house fire under control ~9:42am, 5 displaced no injuries reported. Single aggregator citing two outlets - labeled caveat. Cause investigating.",
+  "changed": "New pin Dec23 evening. Tier2.",
+  "action": "Follow Muskegon Fire.",
+  "prec": "Muskegon MI"
+},
+{
+  "n": 1005,
+  "tier": 2,
+  "st": "Michigan",
+  "county": "Wayne County",
+  "cat": "hazmat",
+  "catLabel": "Hazmat \u2014 carbon monoxide evacuation resolved",
+  "level": "WATCH",
+  "lvl": "watch",
+  "conf": "WIDELY REPORTED",
+  "title": "Detroit CO leak 57 evacuated then returned Wed no injuries",
+  "loc": "19211 Anglin St Detroit MI",
+  "lat": 42.42,
+  "lng": -83.06,
+  "time": "Wed Dec23, 2026 ~6:26-8:30am EST",
+  "src": "Detroit Fire via FOX 2/mayor release Dec23",
+  "url": "https://fox2detroit.com/news/detroit-hazmat-carbon-monoxide-evacuation",
+  "sum": "CO alarms elevated levels hazmat + DTE, boiler shut down, 57 temporarily displaced warming buses, allowed back ~8:30am no injuries. Cause investigating boiler suspected. RESOLVED.",
+  "changed": "New pin Dec23 evening. Tier2.",
+  "action": "Follow Detroit Fire/DTE.",
+  "prec": "Detroit MI"
+},
+{
+  "n": 1006,
+  "tier": 2,
+  "st": "Washington",
+  "county": "King County",
+  "cat": "hazmat",
+  "catLabel": "Hazmat \u2014 gas leak evacuations resolved",
+  "level": "WATCH",
+  "lvl": "watch",
+  "conf": "WIDELY REPORTED",
+  "title": "Seattle First Hill gas leak buildings evacuated secured Wed no injuries",
+  "loc": "Minor Ave/Marion St Seattle WA",
+  "lat": 47.61,
+  "lng": -122.32,
+  "time": "Wed Dec23, 2026 9:21am-11:30am PST",
+  "src": "Seattle Fire/FOX 13 single aggregator read labeled Dec23",
+  "url": "https://explore-seattle.org/posts/first-hill-gas-leak-secured-after-evacuations-near-minor-and-marion",
+  "sum": "Major natural gas leak buildings evacuated except nearby hospital shelter-in-place directed, line secured ~11:20am scene cleared ~11:30am no injuries cause not confirmed. Single aggregator - labeled caveat. RESOLVED.",
+  "changed": "New pin Dec23 evening. Tier2.",
+  "action": "Follow Seattle Fire.",
+  "prec": "Seattle WA"
+},
+{
+  "n": 1007,
+  "tier": 2,
+  "st": "Alaska",
+  "county": "Aleutians West",
+  "cat": "earthquake",
+  "catLabel": "Earthquake \u2014 M4.5",
+  "level": "WATCH",
+  "lvl": "watch",
+  "conf": "CONFIRMED",
+  "title": "M4.5 earthquake 96km south of Adak AK Wed afternoon",
+  "loc": "96km S of Adak AK",
+  "lat": 51.02,
+  "lng": -176.39,
+  "time": "Wed Dec23, 2026 20:58 UTC 3:58pm EST",
+  "src": "USGS-derived listings Dec23",
+  "url": "https://www.volcanodiscovery.com/earthquakes/news/455990/Moderate-magnitude-45-earthquake-60-miles-south-of-Adak-Alaska-United-States.html",
+  "sum": "Depth ~14.4km largest US event Wed listings read. No damage injury tsunami statement found sources read - say plainly, no inferred all-clear beyond that. San Ramon revised M3.3 pin 991.",
+  "changed": "New pin Dec23 evening. Tier2.",
+  "action": "Follow USGS.",
+  "prec": "Adak AK"
 }
 ];
 var SNAPSHOT_COUNT = EVENTS.length;
@@ -23291,7 +23556,7 @@ function applyFilter(){
   var note = document.getElementById('feed-note');
   var liveCount = EVENTS.length - SNAPSHOT_COUNT;
   if (activeFilter === 'all' && !query) {
-    note.innerHTML = 'Showing <b>all ' + EVENTS.length + ' events</b> in the feed — <b>' + SNAPSHOT_COUNT + ' snapshot events (Dec 22)</b>' + (liveCount ? ' plus <b>' + liveCount + ' LIVE events</b> from the NWS &amp; USGS feeds' : '') + '. <b>Filters narrow the feed only — pins never disappear from the map.</b> One report can raise a flag; it never erases another. No pin near you means <b>no report</b>, not “all clear.”';
+    note.innerHTML = 'Showing <b>all ' + EVENTS.length + ' events</b> in the feed — <b>' + SNAPSHOT_COUNT + ' snapshot events (Dec 23)</b>' + (liveCount ? ' plus <b>' + liveCount + ' LIVE events</b> from the NWS &amp; USGS feeds' : '') + '. <b>Filters narrow the feed only — pins never disappear from the map.</b> One report can raise a flag; it never erases another. No pin near you means <b>no report</b>, not “all clear.”';
   } else {
     note.innerHTML = 'Feed is showing <b>' + shown + ' of ' + EVENTS.length + ' events</b> (' + SNAPSHOT_COUNT + ' snapshot + ' + liveCount + ' live). All pins are still on the map — filtering never hides an event from you, it just shortens the reading list.';
   }
@@ -23733,8 +23998,8 @@ document.getElementById('btn-zip').addEventListener('click', function(){
   if (near){
     box.className += ' near';
     box.innerHTML = '<h3>No official alert for ZIP ' + zip + ' in this snapshot</h3>' +
-      '<p>None of the official alerts or federal declarations pinned here covers ' + esc(near.label) + '. There <b>are</b> local events in this Dec 23 morning snapshot near that ZIP (they are not alerts — <b>no official ZIP-level alerts were found in this Dec 23 morning sweep</b>): ' + near.pins.length ? near.pins.map(function(n){ return 'Pin ' + n + ' — ' + esc(EVENTS[n-1].title); }).join('; ') : 'no snapshot pin is in that immediate area in this sweep' + '.</p>' +
-      '<p style="font-size:13.5px">“No alert here” means no alert <b>in this Dec 23 morning snapshot</b> — for the live picture, check the <b>LIVE pins</b> on this board (refreshed every 10 minutes from NWS), weather.gov, and your county emergency management.</p>';
+      '<p>None of the official alerts or federal declarations pinned here covers ' + esc(near.label) + '. There <b>are</b> local events in this Dec 23 evening snapshot near that ZIP (they are not alerts — <b>no official ZIP-level alerts were found in this Dec 23 evening sweep</b>): ' + near.pins.length ? near.pins.map(function(n){ return 'Pin ' + n + ' — ' + esc(EVENTS[n-1].title); }).join('; ') : 'no snapshot pin is in that immediate area in this sweep' + '.</p>' +
+      '<p style="font-size:13.5px">“No alert here” means no alert <b>in this Dec 23 evening snapshot</b> — for the live picture, check the <b>LIVE pins</b> on this board (refreshed every 10 minutes from NWS), weather.gov, and your county emergency management.</p>';
     return;
   }
   box.className += ' clear';
@@ -23754,7 +24019,7 @@ function download(name, text, type){
   setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 400);
 }
 document.getElementById('btn-dl').addEventListener('click', function(){
-  var payload = { snapshot: 'Sheepdog — Dec 23, 2026 (morning sweep ~06:30 EST)', note: 'Public sources only; every event carries its source URL. Allegations are not findings. Live pins are not included — they belong to the live NWS/USGS feeds.', events: EVENTS.slice(0, SNAPSHOT_COUNT) };
+  var payload = { snapshot: 'Sheepdog — Dec 23, 2026 (evening sweep ~18:30 EST)', note: 'Public sources only; every event carries its source URL. Allegations are not findings. Live pins are not included — they belong to the live NWS/USGS feeds.', events: EVENTS.slice(0, SNAPSHOT_COUNT) };
   download('us-local-events-snapshot-2026-12-06.json', JSON.stringify(payload, null, 2), 'application/json');
   var lines = EVENTS.slice(0, SNAPSHOT_COUNT).map(function(ev){ return ev.n + '. [' + ev.level + ' / ' + ev.catLabel + ' / ' + ev.conf + '] ' + ev.title + '\n   ' + ev.loc + ' · ' + ev.time + '\n   ' + ev.sum + '\n   Do: ' + ev.action + '\n   Source: ' + ev.src + ' — ' + ev.url; });
   download('us-local-events-brief-2026-12-12.txt', 'SHEEPDOG — SNAPSHOT DEC 13, 2026 (MORNING SWEEP ~06:30 EST)\nPublic sources only. No pin does not mean all clear. Official warnings win.\n\n' + lines.join('\n\n'), 'text/plain');
